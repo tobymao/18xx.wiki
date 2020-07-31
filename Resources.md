@@ -1,0 +1,48 @@
+# Table of Contents
+
+[Overviews of 18xx](#overviews)  
+[Tutorials](#tutorials)  
+[Game Play Videos](#game-play-videos)  
+[18xx Media](#media)
+[Other](#other)
+
+***
+
+# <a name="overviews">Overviews of 18xx</a>
+## Videos
+* [18xx with Ambie: 18xx Intro](https://youtu.be/XQ6sHb1obD4) ([Full Playlist](https://www.youtube.com/playlist?list=PLOlRvTbmD6tJCzjOr2XGEwFMll79J58zv))
+* [Board Games with Scott 046 - 18xx](https://youtu.be/MM3jFVJVe_w)
+* [The Wonderful and Brutal World of 18xx Games (No Pun Included)](https://youtu.be/QErygzM4W_Y)
+## Text
+* [1830 Strategy Guide](http://www.18xx.net/1830/1830c.htm)
+* [1830 Strategy](https://www.tckroleplaying.com/bg/1830/strategy)
+## Audio
+
+# <a name="tutorials">Tutorials</a>
+## Videos
+* [How to Play: 1830 (Board Game Blitz)](https://youtu.be/4dtNSyjyPgs)
+* [Learn 1846 (Eric Brosius)](https://youtu.be/oUdvVObJ6PU) ([Part 2](https://youtu.be/DBkhwm0j5nI)) ([Part 3](https://youtu.be/pTnZOpLdHhw)) ([Part 4](https://youtu.be/0J6rLLL1MWM)) ([Part 5](https://youtu.be/y3C00HrwtOU))
+## Text
+## Audio
+* [1830 (How to Play Podcast)](http://howtoplaypodcast.com/episodes/episodes-11-20/episode-13-1830/)
+
+# <a name="game-play-videos">Game Play Videos</a>
+* [1830: Railways & Robber Barons - GameNight!](https://youtu.be/uLTFo-xb7ts)
+
+# <a name="media">18xx Media</a>
+## Podcasts
+* [Derailed](https://anchor.fm/derailed18xx)
+* [Driving Trains](https://anchor.fm/driving-trains)
+* [The Train Rush](https://thetrainrush.com/)
+* [Train Shuffling](https://thetrainrush.com/)
+* [Wheel Tapping](https://wheeltapping.libsyn.com/)
+## YouTube
+* [Bankruptcy Club](https://www.youtube.com/channel/UCyCUmzsKByL_-mn_kvVHgTw)
+* [Train Shuffling](https://www.youtube.com/channel/UCylDnpgD1FGAGnaaFnTA7xQ)
+## Blogs
+* [Grand Trunk Games](https://medium.com/grandtrunkgames)
+* [Other Wise (JCL/clearclaw)](https://kanga.nu/~claw/blog/)
+* [Rails on Board](https://www.railsonboards.com/)
+
+# <a name="other">Other</a>
+* [18Mis: The 18xx Musical](https://youtu.be/Moz4jIMkzHc)
