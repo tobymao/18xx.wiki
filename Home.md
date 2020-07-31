@@ -6,4 +6,5 @@ Welcome to the 18xx wiki!
 * [[1836Jr-30]]
 * [[1846]]
 * [[1882]]
+* [[18AL]]
 * [[18Chesapeake]]
