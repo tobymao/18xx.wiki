@@ -1,0 +1,53 @@
+# FAQ
+
+[System](#system)  
+[Stock Rounds](#stock-rounds)  
+[Operating Rounds](#operating-rounds)  
+[Gameplay](#gameplay)  
+[Running Trains](#running-trains)
+
+***
+
+## <a name="system">System</a>
+* Is there an easy way to export the text box for posterity?  
+    * You can clone the game in setup and then load that into your game to view it.  
+* Why didn’t I get an email notification?  
+    * Emails aren’t sent if you have an open tab for the game on your browser.  
+* Can I message other players?  
+    * There is a homepage text chat that shows the previous 2 days/50 messages. Each game also has a log that players can use to chat. There is no direct messaging system within the website, but you can tag @name in the game to send them a direct email.  
+* How do I report an issue with the website?  
+    * The best way to report an issue is to [create an "issue"](https://github.com/tobymao/18xx/issues) on this project’s GitHub. Check it out, you can just post normal questions there, you don’t have to be a coder. Include a copy of the game data for bugs if possible. Use [Gist](http://gist.github.com/) for large pieces of game data.  
+    * Informal questions can also be asked on the [18xx Slack](https://join.slack.com/t/18xxgames/shared_invite/enQtNjcyMTk5MTIyMjYyLTA5MjY0MmY4NmU1MGI2MjE2ZmViNGZlMzc2YWFhZTk1N2VkYWQ0NWY5MzdkMzliYzU0MWFiYzY0MmQwMzhkMGQ) (on the #18xxgames channel)  
+* How can you ping a player to notify that it is their turn?  
+    * You can tag @name them in a message.  
+* How can we support the site?  
+    * [Patreon](https://www.patreon.com/18xxgames).  
+    * [PayPal](http://paypal.me/tmao).  
+
+## <a name="stock-rounds">Stock Rounds</a>
+* Is there a way to see which companies players have sold?  
+    * Yes, it is highlighted and shown with an S.
+
+## <a name="operating-rounds">Operating Rounds</a>
+* How does a corporation buy privates?  
+    * When operating a corporation, once you’re in the appropriate phase (usually phase 3), you may be prompted after train buying to purchase private companies. Scroll down to the bottom of the page and click on a private to set the purchase price and buy the private.
+    * If you want to purchase private companies earlier (say, before laying track) you can still scroll down and click on any available private and get the option to set the price and buy it.
+
+## <a name="gameplay">Gameplay</a>
+* How do I see how much money is left in the bank?  
+    * Cash left in the bank is shown on the Market tab  
+* How do I see the train limit?  
+    * This is now listed in the Info tab.
+* Routing problem: I have two trains. The first routes as I wish. When I specify the second train, it reuses a track segment from the first one. How do I solve this?  
+    * Clicking on the last revenue center of the second route toggles different route options until you see the route you expect.  
+* Where can I meet other players interested in 18xx and online games?  
+    * Join the [18xx Slack](https://join.slack.com/t/18xxgames/shared_invite/zt-8ksy028m-CSZC~G5QtiFv60_jdqqulQ) (then join the #18xxgames channel, which is different than the #general channel)  
+    * Join the [18xx groups.io](https://18xx.groups.io/)  
+* What games can I join?  
+    * In general, games are listed as Private or Open. Please do not join private games but feel free to join any open game. If the description requests a certain number of moves per day, make sure you can keep up. If in doubt, make your own game with the description: “Open - My first online game” and members of the community will join knowing you might need some help or advice.  
+* Is there any etiquette for online play I should be aware of?  
+    * Stock Rounds can sometimes take awhile. If you know you are going to pass the remainder of the round or if you plan to buy x number of stocks in a company, you can announce it in the game’s chat and another player can complete your turn for you.  
+
+## <a name="running-trains">Running Trains</a>
+* Is there a way to quickly go through the final ORs when there is no track laid or route changes? Or do I need to choose every train for each operation?  
+    * The system remembers each train’s last routes and assigns them by default.  
