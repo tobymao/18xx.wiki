@@ -4,6 +4,7 @@
 [Tutorials](#tutorials)  
 [Game Play Videos](#game-play-videos)  
 [18xx Media](#media)  
+[Publishers](#publishers)  
 [Other](#other)
 
 ***
@@ -43,6 +44,12 @@
 * [Grand Trunk Games](https://medium.com/grandtrunkgames)
 * [Other Wise (JCL/clearclaw)](https://kanga.nu/~claw/blog/)
 * [Rails on Board](https://www.railsonboards.com/)
+
+# <a name="publishers">Publishers</a>
+* [All-Aboard Games](https://all-aboardgames.com/)
+* [Grand Trunk Games](https://www.grandtrunkgames.com/)
+* [GMT Games](https://www.gmtgames.com/)
+* [Marflow Games](https://18xx-marflow-games.de/index.html)
 
 # <a name="other">Other</a>
 * [18Mis: The 18xx Musical](https://youtu.be/Moz4jIMkzHc)
