@@ -37,11 +37,11 @@
 * How do I see how much money is left in the bank?  
     * Cash left in the bank is shown on the Market tab  
 * How do I see the train limit?  
-    * This is now listed in the Info tab.
+    * This is listed in the Info tab.
 * Routing problem: I have two trains. The first routes as I wish. When I specify the second train, it reuses a track segment from the first one. How do I solve this?  
     * Clicking on the last revenue center of the second route toggles different route options until you see the route you expect.  
 * Where can I meet other players interested in 18xx and online games?  
-    * Join the [18xx Slack](https://join.slack.com/t/18xxgames/shared_invite/zt-8ksy028m-CSZC~G5QtiFv60_jdqqulQ) (then join the #18xxgames channel, which is different than the #general channel)  
+    * Join the [18xx Slack](https://join.slack.com/t/18xxgames/shared_invite/zt-8ksy028m-CSZC~G5QtiFv60_jdqqulQ) (note that discussion of the 18xx.games site itself is in the #18xxgames and #18xxgamesdev channels)  
     * Join the [18xx groups.io](https://18xx.groups.io/)  
 * What games can I join?  
     * In general, games are listed as Private or Open. Please do not join private games but feel free to join any open game. If the description requests a certain number of moves per day, make sure you can keep up. If in doubt, make your own game with the description: “Open - My first online game” and members of the community will join knowing you might need some help or advice.  
