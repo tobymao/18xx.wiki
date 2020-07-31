@@ -8,7 +8,7 @@
 
 ***
 
-## <a name="system">System</a>
+# <a name="system">System</a>
 * Is there an easy way to export the text box for posterity?  
     * You can clone the game in setup and then load that into your game to view it.  
 * Why didn’t I get an email notification?  
@@ -24,16 +24,16 @@
     * [Patreon](https://www.patreon.com/18xxgames).  
     * [PayPal](http://paypal.me/tmao).  
 
-## <a name="stock-rounds">Stock Rounds</a>
+# <a name="stock-rounds">Stock Rounds</a>
 * Is there a way to see which companies players have sold?  
     * Yes, it is highlighted and shown with an S.
 
-## <a name="operating-rounds">Operating Rounds</a>
+# <a name="operating-rounds">Operating Rounds</a>
 * How does a corporation buy privates?  
     * When operating a corporation, once you’re in the appropriate phase (usually phase 3), you may be prompted after train buying to purchase private companies. Scroll down to the bottom of the page and click on a private to set the purchase price and buy the private.
     * If you want to purchase private companies earlier (say, before laying track) you can still scroll down and click on any available private and get the option to set the price and buy it.
 
-## <a name="gameplay">Gameplay</a>
+# <a name="gameplay">Gameplay</a>
 * How do I see how much money is left in the bank?  
     * Cash left in the bank is shown on the Market tab  
 * How do I see the train limit?  
@@ -48,6 +48,6 @@
 * Is there any etiquette for online play I should be aware of?  
     * Stock Rounds can sometimes take awhile. If you know you are going to pass the remainder of the round or if you plan to buy x number of stocks in a company, you can announce it in the game’s chat and another player can complete your turn for you.  
 
-## <a name="running-trains">Running Trains</a>
+# <a name="running-trains">Running Trains</a>
 * Is there a way to quickly go through the final ORs when there is no track laid or route changes? Or do I need to choose every train for each operation?  
     * The system remembers each train’s last routes and assigns them by default.  
