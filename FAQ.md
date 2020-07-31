@@ -26,7 +26,7 @@
 
 # <a name="stock-rounds">Stock Rounds</a>
 * Is there a way to see which companies players have sold?  
-    * Yes, it is highlighted and shown with an S.
+    * Yes, there's a "Sold" in the player's row on the corporation charter and a red background on the spreadsheet.
 
 # <a name="operating-rounds">Operating Rounds</a>
 * How does a corporation buy privates?  
@@ -35,7 +35,7 @@
 
 # <a name="gameplay">Gameplay</a>
 * How do I see how much money is left in the bank?  
-    * Cash left in the bank is shown on the Market tab  
+    * Cash left in the bank is shown on the Market tab, in stock rounds between players' cards and market, and above the spreadsheet.
 * How do I see the train limit?  
     * This is listed in the Info tab.
 * Routing problem: I have two trains. The first routes as I wish. When I specify the second train, it reuses a track segment from the first one. How do I solve this?  
