@@ -1,4 +1,4 @@
-# FAQ
+# Table of Contents
 
 [System](#system)  
 [Stock Rounds](#stock-rounds)  
