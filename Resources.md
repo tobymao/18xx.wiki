@@ -23,10 +23,9 @@
 ### Videos
 * [How to Play: 1830 (Board Game Blitz)](https://youtu.be/4dtNSyjyPgs)
 * [Learn 1846 (Eric Brosius)](https://youtu.be/oUdvVObJ6PU) ([Part 2](https://youtu.be/DBkhwm0j5nI)) ([Part 3](https://youtu.be/pTnZOpLdHhw)) ([Part 4](https://youtu.be/0J6rLLL1MWM)) ([Part 5](https://youtu.be/y3C00HrwtOU))
-* 18Chesapeake Series by Joe Leone
-  * [Initial Auction Round](https://www.youtube.com/watch?v=WIwesB8TCEs)
-  * [Tabs in 18xx.Games](https://www.youtube.com/watch?v=mRESdzujN34)
-  * [The First Stock Round](https://www.youtube.com/watch?v=s2ADKmmn6E4)
+* [Learn 18Chesapeake with Benjamin Benson](https://www.youtube.com/playlist?list=PLvYNIJ-pO3zOjFsfAuPcSHhbOknEMJulm)
+* [18Chesapeake - Rules & How to Play (Wheel Tapping)](https://www.youtube.com/watch?v=FsE2ruDRdJE)
+* [18Chesapeake Series by Joe Leone](https://www.youtube.com/watch?v=WIwesB8TCEs) ([Tabs in 18xx.Games](https://www.youtube.com/watch?v=mRESdzujN34)) ([The First Stock Round](https://www.youtube.com/watch?v=s2ADKmmn6E4))
 ### Text
 ### Audio
 * [1830 (How to Play Podcast)](http://howtoplaypodcast.com/episodes/episodes-11-20/episode-13-1830/)
