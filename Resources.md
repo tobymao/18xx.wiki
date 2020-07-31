@@ -1,9 +1,13 @@
 # Table of Contents
 
-[Overviews of 18xx](#overviews)  
-[Tutorials](#tutorials)  
-[Game Play Videos](#game-play-videos)  
-[18xx Media](#media)  
+[Overviews of 18xx](#overviews)
+
+[Tutorials](#tutorials)
+
+[Game Play Videos](#game-play-videos)
+
+[18xx Media](#media)
+
 [Other](#other)
 
 ***
