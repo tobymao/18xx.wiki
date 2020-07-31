@@ -1,6 +1,7 @@
 Welcome to the 18xx wiki!
 
 * [[FAQ]]
+* [[Resources]]
 * [[1889]]
 * [[1836Jr-30]]
 * [[1846]]
