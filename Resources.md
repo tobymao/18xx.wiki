@@ -50,8 +50,11 @@
 
 # <a name="publishers">Publishers</a>
 * [All-Aboard Games](https://all-aboardgames.com/)
+* [Fox in the Box](https://foxinthebox.cz/)
 * [Grand Trunk Games](https://www.grandtrunkgames.com/)
 * [GMT Games](https://www.gmtgames.com/)
+* [Lonny Games](https://www.lonny.at/)
+* [Lookout Games](https://lookout-spiele.de/en/news.php)
 * [Marflow Games](https://18xx-marflow-games.de/index.html)
 
 # <a name="other">Other</a>
