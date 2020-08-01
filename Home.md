@@ -8,3 +8,4 @@ Welcome to the 18xx wiki!
 * [[1882]]
 * [[18AL]]
 * [[18Chesapeake]]
+* [[1817]]
