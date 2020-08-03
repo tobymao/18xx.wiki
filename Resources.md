@@ -11,6 +11,7 @@
 
 # <a name="overviews">Overviews of 18xx</a>
 ### Videos
+* [18xx for dummies](https://youtu.be/IgY7zLldgBw)
 * [18xx with Ambie: 18xx Intro](https://youtu.be/XQ6sHb1obD4) ([Full Playlist](https://www.youtube.com/playlist?list=PLOlRvTbmD6tJCzjOr2XGEwFMll79J58zv))
 * [Board Games with Scott 046 - 18xx](https://youtu.be/MM3jFVJVe_w)
 * [The Wonderful and Brutal World of 18xx Games (No Pun Included)](https://youtu.be/QErygzM4W_Y)
