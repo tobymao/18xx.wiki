@@ -7,8 +7,8 @@
 ***
 
 # <a name="general-information">General Information</a>
-* Designed by Scott Peterson  
-* Published by [All Aboard Games](https://all-aboardgames.com/)  
+* Designed by Scott Petersen  
+* Published by [All-Aboard Games](https://all-aboardgames.com/)  
 * [Rules](https://www.dropbox.com/s/x0dsehrxqr1tl6w/18Chesapeake_Rules.pdf)  
 * [BoardGameGeek](https://boardgamegeek.com/boardgame/253608/18chesapeake)  
 
