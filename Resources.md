@@ -44,6 +44,7 @@
 ### YouTube
 * [Bankruptcy Club](https://www.youtube.com/channel/UCyCUmzsKByL_-mn_kvVHgTw)
 * [Train Shuffling](https://www.youtube.com/channel/UCylDnpgD1FGAGnaaFnTA7xQ)
+* [Wheel Tapping](https://www.youtube.com/playlist?list=PLWwyes13o_Btt47c8UAzmNldjY-0JILm7)
 ### Blogs
 * [Grand Trunk Games](https://medium.com/grandtrunkgames)
 * [Other Wise (JCL/clearclaw)](https://kanga.nu/~claw/blog/)
