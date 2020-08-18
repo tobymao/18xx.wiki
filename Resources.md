@@ -1,6 +1,6 @@
 # Table of Contents
 
-[Community](#community)
+[Community](#community)  
 [Overviews of 18xx](#overviews)  
 [Tutorials](#tutorials)  
 [Game Play Videos](#game-play-videos)  
