@@ -10,4 +10,5 @@ Welcome to the 18xx wiki!
 * [[18AL]]
 * [[18Chesapeake]]
 * [[18TN]]
+* [[18GA]]
 * [[Common Rule Interpretations]]
