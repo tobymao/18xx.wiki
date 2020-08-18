@@ -1,5 +1,6 @@
 # Table of Contents
 
+[Community](#community)
 [Overviews of 18xx](#overviews)  
 [Tutorials](#tutorials)  
 [Game Play Videos](#game-play-videos)  
@@ -8,6 +9,15 @@
 [Other](#other)
 
 ***
+
+# <a name="community">Community</a>  
+* [18xx groups.io](https://18xx.groups.io/)  
+* [18xx Slack](https://join.slack.com/t/18xxgames/shared_invite/zt-8ksy028m-CSZC~G5QtiFv60_jdqqulQ)  
+     * [#general 18xx discussion](https://18xxgames.slack.com/archives/C68J3MK2A)  
+     * [#18xxgames discussion of 18xx.games](https://18xxgames.slack.com/archives/CV3R3HPUZ)  
+     * [#18xxgamesdev development of 18xx.games](https://18xxgames.slack.com/archives/C012K0CNY5C)  
+* [18xx Discord](https://discord.gg/n45UM7n)  
+* [18xx on BoardGameGeek](https://boardgamegeek.com/boardgamefamily/19/series-18xx/forums/0)  
 
 # <a name="overviews">Overviews of 18xx</a>
 ### Videos
