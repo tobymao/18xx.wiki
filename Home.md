@@ -13,4 +13,6 @@ Welcome to the 18xx wiki!
 * [[18GA]]
 * [[Common Rule Interpretations]]
 
+***
+
 * [[Developing]]
