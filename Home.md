@@ -15,4 +15,4 @@ Welcome to the 18xx wiki!
 
 ***
 
-* [[Developing for 18xx.games]]
+* [[Developing For 18xx.games]]
