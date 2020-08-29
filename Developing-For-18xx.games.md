@@ -3,7 +3,9 @@ Set up your development environment using the information in [DEVELOPMENT.md](ht
 
 Source of JSON for new games: [18xx-maker](https://github.com/18xx-maker/games/find/master)
 
-## Architecture of Design:
+## Architecture of Design
 - Backend - lib/engine/
 
 - Frontend (UI) - assets/app/
+
+## Submitting Edits
