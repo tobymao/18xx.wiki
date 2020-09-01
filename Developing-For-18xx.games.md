@@ -13,7 +13,7 @@ Source of JSON for new games: [18xx-maker](https://github.com/18xx-maker/games/f
 ## Troubleshooting
 
 ### Weird messages after updating code
-Delete `public/assets/deps.js` and rerun [either `make dev_up_b` or open an .rb-file and save to trigger a rerun]
+Delete `public/assets/deps.js` and rerun [either open any .rb-file and save to trigger a rerun or `make dev_up_b`]
 ### Docker Make not working
 `ERROR: Couldn't connect to Docker daemon at http+docker://localhost - is it running?`
 1. Try running with `sudo` or adding the user to the docker group (+ logout/-in)
