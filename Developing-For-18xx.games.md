@@ -10,12 +10,10 @@ Source of JSON for new games: [18xx-maker](https://github.com/18xx-maker/games/f
 
 ## Submitting Edits
 
-## Tips
-
-If getting weird messages after updating code:
-Try deleting `public/assets/deps.js` and rerunning
-
 ## Troubleshooting
+
+### If getting weird messages after updating code
+Delete `public/assets/deps.js` and rerun
 
 ### Docker Make not working getting following error:
 `ERROR: Couldn't connect to Docker daemon at http+docker://localhost - is it running?`
