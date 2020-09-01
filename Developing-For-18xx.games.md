@@ -14,3 +14,10 @@ Source of JSON for new games: [18xx-maker](https://github.com/18xx-maker/games/f
 
 If getting weird messages after updating code:
 Try deleting `public/assets/deps.js` and rerunning
+
+## Troubleshooting
+
+### Docker Make not working following error:
+`ERROR: Couldn't connect to Docker daemon at http+docker://localhost - is it running?`
+1. Try running with `sudo` or adding the user to the docker group
+2. Try running `systemctl start docker`
