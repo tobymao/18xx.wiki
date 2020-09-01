@@ -19,5 +19,5 @@ Try deleting `public/assets/deps.js` and rerunning
 
 ### Docker Make not working getting following error:
 `ERROR: Couldn't connect to Docker daemon at http+docker://localhost - is it running?`
-1. Try running with `sudo` or adding the user to the docker group
+1. Try running with `sudo` or adding the user to the docker group (+ logout/-in)
 2. Try running `systemctl start docker`
