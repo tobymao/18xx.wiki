@@ -5,7 +5,7 @@ Source of JSON for new games: [18xx-maker](https://github.com/18xx-maker/games/f
 
 ### Developing on Windows
 
-This section will show you how to setup a develop environment on Windows using the Windows Subsystem for Linux (WSL).
+This section will show you how to setup a development environment on Windows using the Windows Subsystem for Linux (WSL).
 
 #### Core tools
 
