@@ -49,4 +49,4 @@ Delete `public/assets/deps.js` and rerun [either open any .rb-file and save to t
 1. Try running with `sudo` or adding the user to the docker group (+ logout/-in)
 2. Try running `systemctl start docker`
 ### Browser not seeing updated code
-You need to completely clear the browser's cache. On Chrome: "<ctrl><shift>R"
+You need to completely clear the browser's cache. On Chrome: `<ctrl><shift>R`
