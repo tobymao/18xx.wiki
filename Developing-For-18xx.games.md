@@ -48,3 +48,5 @@ Delete `public/assets/deps.js` and rerun [either open any .rb-file and save to t
 `ERROR: Couldn't connect to Docker daemon at http+docker://localhost - is it running?`
 1. Try running with `sudo` or adding the user to the docker group (+ logout/-in)
 2. Try running `systemctl start docker`
+### Browser not seeing updated code
+You need to completely clear the browser's cache. On Chrome: "<ctrl><shift>R"
