@@ -43,6 +43,10 @@ Note: There may be a fix for the chown issue that does not require modifications
 * Make sure you run `docker-compose exec rake` before submitting your PR
 * To automatically fix Rubocop violations: `docker-compose exec rack rubocop -a`
 
+## Testing
+
+* To access a pre-alpha game, use `?all` in URL
+
 ## Troubleshooting
 
 ### Weird messages after updating code
