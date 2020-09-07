@@ -10,7 +10,7 @@ Welcome to the 18xx wiki!
 * [[18AL]]
 * [[18Chesapeake]]
 * [[18GA]]
-* [[18MS----The-Railroads-Come-to-Mississippi]]
+* [[18MS]]
 * [[18TN]]
 * [[Common Rule Interpretations]]
 
