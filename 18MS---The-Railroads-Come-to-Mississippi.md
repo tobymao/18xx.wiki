@@ -9,9 +9,10 @@
 ***
 
 # <a name="general-information">General Information</a>
+* The implemented version is based on version 2 of the 18MS - The Railroads Come to Mississippi, from 2020
 * Designed by Mark Derrick  
 * Published by [All-Aboard Games](https://all-aboardgames.com/) 
-* Rules: [Preliminary version] (https://docs.google.com/document/d/1SrPoE5YuNQHEaPYibMOVW53n7SDnaUu6lSyFZggv7Qk/edit)
+* Rules: [Preliminary version](https://docs.google.com/document/d/1SrPoE5YuNQHEaPYibMOVW53n7SDnaUu6lSyFZggv7Qk/edit)
 * [BoardGameGeek](https://boardgamegeek.com/boardgame/313129/18ms-railroads-come-mississippi)  
 
 # <a name="rules-highlights">Rules Highlights</a>
