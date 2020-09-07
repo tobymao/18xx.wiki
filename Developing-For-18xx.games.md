@@ -45,7 +45,7 @@ Note: There may be a fix for the chown issue that does not require modifications
 
 ## Testing
 
-* To access a pre-alpha game, use `?all` in URL
+* To access a pre-alpha game, use `?all` in URL [e.g. `http://localhost:9292/new_game?all`]
 
 ## Troubleshooting
 
