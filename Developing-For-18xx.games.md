@@ -15,23 +15,11 @@ Next, install Docker Desktop and configure it to use WSL 2 by following this [gu
 
 At this point, you can develop directly in your preferred Linux distro or in VSCode using the "Remote - WSL" extension.
 
-#### Modifications for Postgres
+#### Additional configuration
 
-The Postgres image will not work out of the box. Docker Desktop for Windows expects the path for volumes to be /c/<path to code>; however, by default, WSL uses /mnt/c/<path to code>. Nick Janetakis has an excellent [guide](https://nickjanetakis.com/blog/setting-up-docker-for-windows-and-wsl-to-work-flawlessly#ensure-volume-mounts-work) on how to resolve this. Also, it is very important that you use an absolute path to the hard drive when building and running the docker images; not your default Linux home directory (e.g. use /c/code and not /home/username).
+Docker Desktop for Windows expects the path for volumes to be /c/<path to code>; however, by default, WSL uses /mnt/c/<path to code>. Nick Janetakis has an excellent [guide](https://nickjanetakis.com/blog/setting-up-docker-for-windows-and-wsl-to-work-flawlessly#ensure-volume-mounts-work) on how to resolve this issue.
 
-Finally, db/Dockerfile contains commands to create a db user. The chown command will generate an error in the Windows environment, which causes the db image to prematurely exit. Thankfully, the db user is not needed to run in the Windows environment. Simply remove the following lines from the Dockerfile.
-
-```
-# use uid 1000 to (hopefully) match host user (ie, you)
-RUN useradd --uid 1000 --user-group --create-home --home-dir /home/db db
-
-RUN chown db:db /var/lib/postgresql/data && \
-    chown db:db /var/run/postgresql
-
-USER db:db</code>
-```
-
-Note: There may be a fix for the chown issue that does not require modifications to the Dockerfile, but this has not been investigated further.
+And that's it! If you want the web server to automatically pick-up code changes, make sure to run out of your Linux home directory. A known issue with WSL 2 is that changes on the Windows file system will not be detected.
 
 ## Architecture of Design
 ### Backend - `lib/engine/`
