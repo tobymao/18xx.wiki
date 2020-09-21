@@ -45,3 +45,8 @@ Delete `public/assets/deps.js` and rerun [either open any .rb-file and save to t
 2. Try running `systemctl start docker`
 ### Browser not seeing updated code
 You need to completely clear the browser's cache. On Chrome: `<ctrl><shift>R`
+### Hotseat: Made an illegal move and want to remove it
+* `a=JSON.parse(window.localStorage['hs_fhsvpepp_1599508832'])`
+* `a.actions.pop()`
+* `window.localStorage['hs_fhsvpepp_1599508832']=JSON.stringify(a)`
+* Refresh your browser
