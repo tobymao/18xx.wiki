@@ -25,6 +25,7 @@ Here are some highlights of rules in 18AL (with references to the rule book):
 * During Phase 2 and 3 corporations can only buy one train per OR from the bank. (§4.2.5 f)
 * 4D trains are like a 4 train but count cities/off-board revenue double. (§4.2.3.1)
 * The 4 trains are phased out, not rusted, when the 7 train is purchased. (§4.2.5.1)
+* A major corporation that starts its OR with at least one train receives mail to its treasurey. The mail is the current revenue for their home city for the current phase. The mail is received at the very beginning of the corporation's OR - that is, before the tile lay/upgrade. (§4.3.1)
 * If private companies are purchased by corporations during Phase 3 and 4, the price is 50%-150% of face value. (§4.6)
 * Besides bankruptcy and bank broken, the game can also end if any corporation's market value reach $200. In case of bank
 broken or market value max the game ends in the current OR. (§5)
@@ -39,8 +40,9 @@ broken or market value max the game ends in the current OR. (§5)
         * They always pay 50%-50%, with half going to minor treasury and half going to the president
         * Minors cannot be sold, and have no shares - the private represent the control of the minor
         * Then the first 3½ is bought the minors are closed, their home tokens removed, its treasury is merged into the corresponding major corporation (A and B -> NdM, C -> UdY), and the owners receive trade-in shares in compensation (A and B -> 5% NdM, C -> 10% UdY) while the corresponding private is closed.
+See §5.2 for details.
 * NdM has some special rules:
-    * Shares cannot be bought/sold in the stock market until phase 3½.
+    * Shares cannot be bought/sold in the stock market until phase 3½. (§5.1)
     * Its train limit is one higher than all other major corporations.
     * Trains bought from or sold to other corporations must be bought/sold at face value.
     * If NdM has floated, when the first 5 train is bought, there will be an NdM merge which might merge one corporation into NdM. See §5.3 for details.
