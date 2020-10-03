@@ -25,6 +25,7 @@ Here are some highlights of rules in 18AL (with references to the rule book):
 * During Phase 2 and 3 corporations can only buy one train per OR from the bank. (§4.2.5 f)
 * 4D trains are like a 4 train but count cities/off-board revenue double. (§4.2.3.1)
 * The 4 trains are phased out, not rusted, when the 7 train is purchased. (§4.2.5.1)
+* Major corporations may lay up to 2 yellow tiles, or do an upgrade. (§4.3c)
 * A major corporation that starts its OR with at least one train receives mail to its treasurey. The mail is the current revenue for their home city for the current phase. The mail is received at the very beginning of the corporation's OR - that is, before the tile lay/upgrade. (§4.3.1)
 * If private companies are purchased by corporations during Phase 3 and 4, the price is 50%-150% of face value. (§4.6)
 * Besides bankruptcy and bank broken, the game can also end if any corporation's market value reach $200. In case of bank
@@ -43,8 +44,8 @@ broken or market value max the game ends in the current OR. (§5)
 See §5.2 for details.
 * NdM has some special rules:
     * Shares cannot be bought/sold in the stock market until phase 3½. (§5.1)
-    * Its train limit is one higher than all other major corporations.
-    * Trains bought from or sold to other corporations must be bought/sold at face value.
+    * Its train limit is one higher than all other major corporations. (Table I)
+    * Trains bought from or sold to other corporations must be bought/sold at face value. (§4.3.4d)
     * If NdM has floated, when the first 5 train is bought, there will be an NdM merge which might merge one corporation into NdM. See §5.3 for details.
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
