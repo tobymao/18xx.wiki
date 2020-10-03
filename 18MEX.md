@@ -28,6 +28,22 @@ Here are some highlights of rules in 18AL (with references to the rule book):
 * If private companies are purchased by corporations during Phase 3 and 4, the price is 50%-150% of face value. (§4.6)
 * Besides bankruptcy and bank broken, the game can also end if any corporation's market value reach $200. In case of bank
 broken or market value max the game ends in the current OR. (§5)
+* Minors (A, B, C) are part of the private company sale during the initial auction. Some special rules:
+    * They always have a 2 train and cannot buy any more.
+    * In an OR the privates act first (revenue), then minors and finally majors.
+    * During an OR a minor acts like a major:
+        * It only has one token, its home token
+        * It can only lay one yellow tile or an upgrade
+        * They cannot buy or sell train
+        * They cannot buy private companies
+        * They always pay 50%-50%, with half going to minor treasury and half going to the president
+        * Minors cannot be sold, and have no shares - the private represent the control of the minor
+        * Then the first 3½ is bought the minors are closed, their home tokens removed, its treasury is merged into the corresponding major corporation (A and B -> NdM, C -> UdY), and the owners receive trade-in shares in compensation (A and B -> 5% NdM, C -> 10% UdY) while the corresponding private is closed.
+* NdM has some special rules:
+    * Shares cannot be bought/sold in the stock market until phase 3½.
+    * Its train limit is one higher than all other major corporations.
+    * Trains bought from or sold to other corporations must be bought/sold at face value.
+    * If NdM has floated, when the first 5 train is bought, there will be an NdM merge which might merge one corporation into NdM. See §5.3 for details.
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
 * None
