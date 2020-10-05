@@ -21,7 +21,8 @@ book.
 
 Here are some highlights of rules in 18MEX (with references to the rule book):
 * Players may use their Buy action during an SR turn to buy a private company from another players. (§3.2.c.4)
-* Trains count towns for revenue but not for distance. (§4.2.3)
+* Trains count towns for revenue but not for distance. That means that any legal route including up to a max number of cities/off-board 
+ maybe include any number of towns, both before, after and inbetween. (§4.2.3)
 * During Phase 2 and 3 corporations can only buy one train per OR from the bank. (§4.2.5 f)
 * 4D trains are like a 4 train, that is it counts towns for revenue but not for distance. The difference compared to a regular 4 train is that it counts cities/off-board revenue double. (§4.2.3.1)
 * The 4 trains are phased out, not rusted, when the 7 train is purchased. (§4.2.5.1)
