@@ -37,9 +37,9 @@ broken or market value max the game ends in the current OR. (§5)
     * During an OR a minor acts like a major:
         * It only has one token, its home token
         * It can only lay one yellow tile or an upgrade
-        * They cannot buy or sell train
+        * They cannot buy or sell trains
         * They cannot buy private companies
-        * They always pay 50%-50%, with half going to minor treasury and half going to the president
+        * They always pay 50%-50%, with half going to minor's treasury and half going to the president
         * Minors cannot be sold, and have no shares - the private represent the control of the minor
         * Then the first 3½ is bought the minors are closed, their home tokens removed, its treasury is merged into the corresponding major corporation (A and B -> NdM, C -> UdY), and the owners receive trade-in shares in compensation (A and B -> 5% NdM, C -> 10% UdY) while the corresponding private is closed.
 See §5.2 for details.
