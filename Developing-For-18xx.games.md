@@ -28,7 +28,7 @@ And that's it! If you want the web server to automatically pick-up code changes,
 
 ## Submitting Edits
 
-* Make sure you run `docker-compose exec rake` before submitting your PR
+* Make sure you run `docker-compose exec rack rake` before submitting your PR
 * To automatically fix Rubocop violations: `docker-compose exec rack rubocop -a`
 
 ## Testing
