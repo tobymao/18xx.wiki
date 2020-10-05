@@ -24,7 +24,7 @@ Here are some highlights of rules in 18MEX (with references to the rule book):
 * Trains count towns for revenue but not for distance. That means that any legal route including up to a max number of cities/off-board 
  maybe include any number of towns, both before, after and in-between. (§4.2.3)
 * During Phase 2 and 3 corporations can only buy one train per OR from the bank. (§4.2.5 f)
-* 4D trains are like a 4 train, that is it counts towns for revenue but not for distance. The difference compared to a regular 4 train is that it counts cities/off-board revenue double. (§4.2.3.1)
+* 4D trains are like a 4 train, that is it counts towns for revenue but not for distance. The difference compared to a regular 4 train is that it counts cities/off-board revenue double. **Note! The 18MEX 4D works as the 18AL 4D, and not as the 18MS one.** (§4.2.3.1)
 * The 4 trains are phased out, not rusted, when the second 6 train (named 6' in this implementation) is purchased. (§4.2.5.1)
 * Major corporations may lay up to 2 yellow tiles, or do an upgrade. (§4.3c)
 * A major corporation that starts its OR with at least one train receives mail to its treasury. The mail is the current revenue for their home city for the current phase. The mail is received at the very beginning of the corporation's OR - that is, before the tile lay/upgrade. (§4.3.1)
