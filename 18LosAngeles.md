@@ -1,0 +1,29 @@
+# Table of Contents
+
+[General Information](#general-information)  
+[Rules Clarifications](#rules-clarifications)  
+[Implementation Notes](#implementation-notes)  
+[Open Issues](#open-issues)  
+
+***
+
+# <a name="general-information">General Information</a>
+* Designed by Anthony Fryer  
+* Self published  
+* [1846 Rules](https://s3-us-west-2.amazonaws.com/gmtwebsiteassets/1846/1846-RULES-GMT.pdf)  
+* [18 Los Angeles-specific](https://drive.google.com/file/d/1G_fLbak96VWQ0Vfvg7-Qh2gXgv7r0BQi/view)  
+* [BoardGameGeek](https://boardgamegeek.com/boardgameexpansion/306257/18-los-angeles)
+* [1846 Differences from 1830](https://18xx.hcarver.com/?game_1=1830%20v3&game_2=1846)
+
+# <a name="rules-clarifications">Rules Clarifications</a>  
+* 18 Los Angeles is based on 1846. All 1846 rules apply except as noted in the 18 Los Angeles rules document.  
+* See the [BoardGameGeek Rules Forum](https://boardgamegeek.com/bboardgameexpansion/306257/18-los-angeles/forums/66) for more information.  
+
+# <a name="implementation-notes">Implementation Notes</a>  
+* Alpha release, still being tested, games may break.  
+* The LA Citrus private company currently uses the meat-packing tokens from 1846.  
+* The optional private companies are not yet playable.  
+
+# <a name="open-issues">Open Issues</a>  
+* [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18+Los+Angeles)
+
