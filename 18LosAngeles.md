@@ -17,7 +17,7 @@
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
 * 18 Los Angeles is based on 1846. All 1846 rules apply except as noted in the 18 Los Angeles rules document.  
-* See the [BoardGameGeek Rules Forum](https://boardgamegeek.com/bboardgameexpansion/306257/18-los-angeles/forums/66) for more information.  
+* See the [BoardGameGeek Rules Forum](https://boardgamegeek.com/forum/3272163/18-los-angeles/rules) for more information.  
 
 # <a name="implementation-notes">Implementation Notes</a>  
 * Alpha release, still being tested, games may break.  
