@@ -17,6 +17,7 @@
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
 * 18 Los Angeles is based on 1846. All 1846 rules apply except as noted in the 18 Los Angeles rules document.  
+* Note that the Independent Railroads may be purchased by corporations for their full value. This is a change to the 1846 rules that is not documented in the 18 Los Angeles rules, but only appears on the printed game components.  
 * See the [BoardGameGeek Rules Forum](https://boardgamegeek.com/forum/3272163/18-los-angeles/rules) for more information.  
 
 # <a name="implementation-notes">Implementation Notes</a>  
