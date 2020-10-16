@@ -12,12 +12,13 @@
 * Self published  
 * [1846 Rules](https://s3-us-west-2.amazonaws.com/gmtwebsiteassets/1846/1846-RULES-GMT.pdf)  
 * [18 Los Angeles-specific Rules](https://drive.google.com/file/d/1G_fLbak96VWQ0Vfvg7-Qh2gXgv7r0BQi/view)  
-* [BoardGameGeek](https://boardgamegeek.com/boardgameexpansion/306257/18-los-angeles)
+* [BoardGameGeek](https://boardgamegeek.com/boardgameexpansion/306257/18-los-angeles)  
 * [1846 Differences from 1830](https://18xx.hcarver.com/?game_1=1830%20v3&game_2=1846)
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
 * 18 Los Angeles is based on 1846. All 1846 rules apply except as noted in the 18 Los Angeles rules document.  
 * Note that the Independent Railroads may be purchased by corporations for their full value. This is a change to the 1846 rules that is not documented in the 18 Los Angeles rules, but only appears on the printed game components.  
+* Note that all the private companies that grant track lays or token placement are "teleport-style." The playing corporation does not need a connection to the hex.  
 * See the [BoardGameGeek Rules Forum](https://boardgamegeek.com/forum/3272163/18-los-angeles/rules) for more information.  
 
 # <a name="implementation-notes">Implementation Notes</a>  
