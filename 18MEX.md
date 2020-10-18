@@ -14,41 +14,45 @@
 * [BoardGameGeek](https://boardgamegeek.com/boardgame/18485/18mex)  
 
 # <a name="rules-highlights">Rules Highlights</a>
-[Compare 18MEX to another 18xx](https://18xx.hcarver.com/?game_1=18MEX#)
+[Compare 18MEX to another 18xx game.](https://18xx.hcarver.com/?game_1=18MEX#)
 
-If you want an Q&A about the differences of 18MEX to "standard" 18xx, check out Appendix 1 in the rule
-book.
+There is a Q&A about the differences of 18MEX to "standard" 18xx in Appendix 1 in the rules.
 
 Here are some highlights of rules in 18MEX (with references to the rule book):
-* Players may use their Buy action during an SR turn to buy a company from another player. (§3.2.c.4)
-* Trains count towns for revenue but not for distance. That means that any legal route including up to a max number of cities/off-board 
- may include any number of towns, both before, after, and in-between. (§4.2.3)
+* Players may buy companies from other players (but not minors). Buying a company counts as the player's purchase action, thus they may not purchase a share in the same action. Both players must agree to the transaction. (§3.2.c.4)
+* Two 5% shares of the NdM are reserved for the owners of minors A and B. A 10% share of the UdY is reserved for the owner of minor C. A 10% share of the NdM is reserved for the merger.
+* A corporation that starts its OR with at least one train receives mail revenue equal to the current value of its home city, which is paid to its treasury at the beginning of the OR (before laying track). (§4.3.1)
+* Corporations may lay up to two yellow tiles or one upgrade. (§4.3c)
+* Trains count towns for revenue but not for distance. A route only counts cities and may include any number of towns before, in-between, or after them. (§4.2.3)
+* A 4D trains is like a 4 train that doubles city revenue. Cities may not be skipped. Town revenue is included but not doubled. **Note! The 18MEX 4D works like the 18AL 4D, and not like the 18MS 4D.** (§4.2.3.1)
 * During Phase 2 and 3 corporations can only buy one train per OR from the bank. (§4.2.5 f)
-* 4D trains are like a 4 train, that is it counts towns for revenue but not for distance. The difference compared to a regular 4 train is that it counts cities/off-board revenue double. Town revenue is not doubled. **Note! The 18MEX 4D works as the 18AL 4D, and not as the 18MS one.** (§4.2.3.1)
-* The 4 trains are phased out, not rusted, when the second 6 train (named 6' in this implementation) is purchased. (§4.2.5.1)
-* Major corporations may lay up to two yellow tiles, or do one upgrade. (§4.3c)
-* A major corporation that starts its OR with at least one train receives mail revenue to its treasury. The mail revenue is the current value of their home city. Mail revenue is received at the very beginning of the corporation's OR - that is, before the tile lay/upgrade. (§4.3.1)
+* 4 trains are phased out, not rusted, at the beginning of phase 6'. Phased out trains operate one more time, do not count against the train limit, and may not be purchased by other corporations. (§4.2.5.1)
 * Companies may be purchased by corporations for 50%-150% of face value. (§4.6)
-* Besides bankruptcy and bank broken, the game can also end if any corporation's market value reach $200. In case of bank
-broken or market value max the game ends at the end of the current OR. (§5)
-* Minors (A, B, C) are purchased during the initial auction. Some special rules:
-    * They always have a 2 train (and thus can run for revenue in the first OR) and cannot buy any more.
-    * In an OR the companies act first (revenue), then minors, and finally corporations.
-    * During an OR a minor acts like a corporation, with the following exceptions:
-        * They only has one token
-        * They can only lay one yellow tile or an upgrade
-        * They cannot buy or sell trains or companies
-        * They always pay 50%-50%, with half going to minor's treasury and half going to the president
-        * Minors cannot be sold, and have no shares
-        * When the fifth 3 train (which is the first 3' in this implementation) is bought the minors are closed, their home tokens removed and their treasury is given to the corresponding major corporation (A and B -> NdM, C -> UdY). The minor's owner receive a trade-in share in compensation (A and B -> 5% NdM, C -> 10% UdY) while the corresponding company is closed.
+* The game ends if the bank breaks, a player goes bankrupt, or any corporation's market value reach $200. If the bank
+breaks or a corporation reaches $200, the game ends following the completion of the current OR, not the set of ORs. (§5)
+* Minors (A, B, C) have some special rules:
+    * They are purchased during the initial auction and cannot be sold.  
+    * They start with a 2 train, and thus can run for revenue in the first OR.
+    * They operate in alphabetical order after companies pay revenue and before corporations operate.
+    * They can only lay one yellow tile or one green upgrade
+    * They only have one token
+    * They always half pay, with 50% of dividends paid the minor's treasury and 50% to the president
+    * They cannot buy or sell trains or companies
+    * At the beginning of phase 3' they are closed, their home tokens removed, and their treasury given to the corresponding corporation (A and B -> NdM, C -> UdY). Their owners receive a trade-in share in compensation (A and B -> 5% NdM, C -> 10% UdY). Their trains, which are printed on their charters, are removed from the game.
 See §5.2 for details.
-* NdM has some special rules:
-    * Players cannot buy or sell shares until phase 3½, that is until after the minors have closed. (§5.1)
-    * Its train limit is one higher than all other major corporations. (Table I)
+* The NdM has some special rules:
+    * Players cannot buy or sell shares until phase 3', that is until after the minors have closed. (§5.1)
+    * There are two 5% shares
+      * They are reserved for the owners of minors A and B.
+      * They do not count toward the certificate limit, even if a single player owns both.
+      * Sales of the 5% shares do not affect the stock price, even if both are sold in a single stock action.
+      * Their market value and revenue are equal to half of a 10% NdM share, rounded up to the nearest dollar.
+    * Its train limit is one higher than all other corporations. (Table I)
     * It may buy or sell trains only at face value. (§4.3.4d)
-    * If it has floated when the first 5 train is bought, there will be an NdM merge event which **might** result in one corporation merging into NdM. See §5.3 for details.
-      * Note! PAC and TEX, as US companies, cannot merge into NdM. Also, the president of the NdM may not merge a corporation they control into the NdM.
-* The 5% shares in NdM do not affect stock price when sold. They are also not counted towards the certificate limit, even if a single player owns both. Their market value and revenue are equal to half of a 10% NdM share, rounded up to the nearest dollar.
+    * If it has floated at the start of phase 5, there will be an NdM merge event which **might** result in one corporation merging into NdM. See §5.3 for details.
+      * A 10% share of NdM is reserved for the merger. If no corporation is merged into the NdM, it is available for purchase from the IPO in the following stock round.
+      * The US corporations PAC and TEX cannot merge into NdM.
+      * The president of the NdM may not merge a corporation they control into the NdM. 
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
 * None
@@ -68,9 +72,9 @@ tile. Note! Guadalajara can be upgraded to gray as other normal brown cities tha
 * How do I place the Copper Canyon?
   * When operating the corporation that own this company, click on the Kansas City, Mexico, & Orient Railroad ability in the top part of the screen (not on the corporation charter), and then lay the tile in the highlighted F5 hex in the preferred orientation. Note that it does not have to connect to existing track, and the owning corporation does not need to have connection to the tile. If you change your mind you can always click on the ability again to do normal tile lay.
 * Is "soft rust" or "hard rust" used?
-  * The base rules "soft" rust (phase out) 4 trains, which may be used one more time after the 6' train is bought. Phased out trains may not be purchased by other corporations and do not count against the train limit. The optional rule to "hard" rust has not been implemented on 18xx.games.
+  * The base rules "soft rust" (phase out) 4 trains. The optional rule to "hard rust" 4 trains has not been implemented.
 * What about buying/selling companies between players?
-  * 18xx.games only support doing a **Buy** of  companies during the Stock Round. If you look below the Player charters you should see available companies to buy. It is expected that you have reached an agreement about the buy, and the price, when you do buy a company. This counts as your Buy action during your Stock turn. If this is done without agreement, use the Undo tool to roll back the game. Supporting Sell during your SR turn is not planned to be implemented, but as Buy is supported it might be good enough. (Note: As a practical matter, players almost never sell companies to each other.) Note that minors may not be sold to other players./
+  * 18xx.games only allows players to transact companies during the buying player's stock action. If you look below the Player charters you should see available companies to buy. There are no plans to implement company transactions during the selling player's stock action. (Note: As a practical matter, players almost never sell companies to each other.)
 * Where do the specific 18MEX icons come from?
   * They are icons copied from the [18xx-maker](https://github.com/18xx-maker/18xx-maker) project.
 
