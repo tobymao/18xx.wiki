@@ -41,7 +41,7 @@ broken or market value max the game ends in the current OR. (§5)
         * They cannot buy private companies
         * They always pay 50%-50%, with half going to minor's treasury and half going to the president
         * Minors cannot be sold, and have no shares - the private represent the control of the minor
-        * Then the first 3½ is bought the minors are closed, their home tokens removed, its treasury is merged into the corresponding major corporation (A and B -> NdM, C -> UdY), and the owners receive trade-in shares in compensation (A and B -> 5% NdM, C -> 10% UdY) while the corresponding private is closed.
+        * Then the fifth 3 train (which is the first 3' in this implementation) is bought the minors are closed, their home tokens removed, its treasury is merged into the corresponding major corporation (A and B -> NdM, C -> UdY), and the owners receive trade-in shares in compensation (A and B -> 5% NdM, C -> 10% UdY) while the corresponding private is closed.
 See §5.2 for details.
 * NdM has some special rules:
     * Shares cannot be bought/sold in the stock market until phase 3½. (§5.1)
