@@ -38,7 +38,7 @@ breaks or a corporation reaches $200, the game ends following the completion of 
     * They only have one token
     * They always half pay, with 50% of dividends paid the minor's treasury and 50% to the president
     * They cannot buy or sell trains or companies
-    * At the beginning of phase 3' they are closed, their home tokens removed, and their treasury given to the corresponding corporation (A and B -> NdM, C -> UdY). Their owners receive a trade-in share in compensation (A and B -> 5% NdM, C -> 10% UdY). Their trains, which are printed on their charters, are removed from the game.
+    * At the beginning of phase 3' they are closed, their home tokens are removed from the game (not replaced), their trains (which are printed on their charters) are removed from the game, and their treasury is given to the corresponding corporation (A and B -> NdM, C -> UdY). Their owners receive trade-in shares in compensation (A and B -> 5% NdM, C -> 10% UdY). 
 See §5.2 for details.
 * The NdM has some special rules:
     * Players cannot buy or sell shares until phase 3', that is until after the minors have closed. (§5.1)
