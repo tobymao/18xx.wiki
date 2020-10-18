@@ -44,7 +44,7 @@ broken or market value max the game ends in the current OR. (§5)
         * Then the fifth 3 train (which is the first 3' in this implementation) is bought the minors are closed, their home tokens removed and their treasury is merged into the corresponding major corporation (A and B -> NdM, C -> UdY). The minor's owner receive a trade-in share in compensation (A and B -> 5% NdM, C -> 10% UdY) while the corresponding private is closed.
 See §5.2 for details.
 * NdM has some special rules:
-    * Shares cannot be bought/sold in the stock market until phase 3', that is until the minors have closed. (§5.1)
+    * Shares cannot be bought/sold in the stock market until phase 3½, that is until the minors have closed. (§5.1)
     * Its train limit is one higher than all other major corporations. (Table I)
     * Trains bought from or sold to another corporations must be bought/sold at exactly face value. (§4.3.4d)
     * If NdM has floated, when the first 5 train is bought, there will be an NdM merge event which **might** merge one corporation into NdM. See §5.3 for details.
