@@ -34,7 +34,7 @@ breaks or a corporation reaches $200, the game ends following the completion of 
     * They are purchased during the initial auction and cannot be sold.  
     * They start with a 2 train, and thus can run for revenue in the first OR.
     * They operate in alphabetical order after companies pay revenue and before corporations operate.
-    * They can only lay one yellow tile or one green upgrade
+    * They can only lay one yellow tile
     * They only have one token
     * They always half pay, with 50% of dividends paid the minor's treasury and 50% to the president
     * They cannot buy or sell trains or companies
