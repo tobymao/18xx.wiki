@@ -26,7 +26,7 @@ Here are some highlights of rules in 18MEX (with references to the rule book):
 * Trains count towns for revenue but not for distance. A route only counts cities and may include any number of towns before, in-between, or after them. (§4.2.3)
 * A 4D trains is like a 4 train that doubles city revenue. Cities may not be skipped. Town revenue is included but not doubled. **Note! The 18MEX 4D works like the 18AL 4D, and not like the 18MS 4D.** (§4.2.3.1)
 * During Phase 2 and 3 corporations can only buy one train per OR from the bank. (§4.2.5 f)
-* 4 trains are phased out, not rusted, at the beginning of phase 6'. Phased out trains operate one more time, do not count against the train limit, and may not be purchased by other corporations. (§4.2.5.1)
+* 4 trains are phased out, not rusted, at the beginning of phase 6½. Phased out trains operate one more time, do not count against the train limit, and may not be purchased by other corporations. (§4.2.5.1)
 * Companies may be purchased by corporations for 50%-150% of face value. (§4.6)
 * The game ends if the bank breaks, a player goes bankrupt, or any corporation's market value reach $200. If the bank
 breaks or a corporation reaches $200, the game ends following the completion of the current OR, not the set of ORs. (§5)
@@ -38,10 +38,10 @@ breaks or a corporation reaches $200, the game ends following the completion of 
     * They only have one token
     * They always half pay, with 50% of dividends paid the minor's treasury and 50% to the president
     * They cannot buy or sell trains or companies
-    * At the beginning of phase 3' they are closed, their home tokens are removed from the game (not replaced), their trains (which are printed on their charters) are removed from the game, and their treasury is given to the corresponding corporation (A and B -> NdM, C -> UdY). Their owners receive trade-in shares in compensation (A and B -> 5% NdM, C -> 10% UdY). 
+    * At the beginning of phase 3½ they are closed, their home tokens are removed from the game (not replaced), their trains (which are printed on their charters) are removed from the game, and their treasury is given to the corresponding corporation (A and B -> NdM, C -> UdY). Their owners receive trade-in shares in compensation (A and B -> 5% NdM, C -> 10% UdY). 
 See §5.2 for details.
 * The NdM has some special rules:
-    * Players cannot buy or sell shares until phase 3', that is until after the minors have closed. (§5.1)
+    * Players cannot buy or sell shares until phase 3½, that is until after the minors have closed. (§5.1)
     * There are two 5% shares
       * They are reserved for the owners of minors A and B.
       * They do not count toward the certificate limit, even if a single player owns both.
@@ -72,7 +72,7 @@ tile. Note! Guadalajara can be upgraded to gray as other normal brown cities tha
 * How do I place the Copper Canyon?
   * When operating the corporation that own this company, click on the Kansas City, Mexico, & Orient Railroad ability in the top part of the screen (not on the corporation charter), and then lay the tile in the highlighted F5 hex in the preferred orientation. The Copper Canyon does not have to connect to existing track, and the owning corporation does not need to have connection to the tile. If you change your mind you can always click on the ability again to go back to the normal tile lay dialog. The company must be purchased by the corporation prior to the tile laying step. If the corporation buys the Copper Canyon company after it has already laid a tile, the ability will not be available.  
 * Is "soft rust" or "hard rust" used?
-  * The base rules "soft rust" (phase out) 4 trains. The optional rule to "hard rust" 4 trains has not been implemented.
+  * The base rules "soft rust" (phase out) 4 trains. If you want that standard "hard rust" 4 trains add the optional rule for that when creating the game.
 * What about buying/selling companies between players?
   * 18xx.games only allows players to transact companies during the buying player's stock action. If you look below the Player charters you should see available companies to buy. There are no plans to implement company transactions during the selling player's stock action. (Note: As a practical matter, players almost never sell companies to each other.)
 * Where do the specific 18MEX icons come from?
