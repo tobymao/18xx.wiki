@@ -3,6 +3,7 @@
 [General Information](#general-information)   
 [Rules Highlights](#rules-highlights)   
 [Rules Clarifications](#rules-clarifications)   
+[Variants and Optional Rules](#variants)
 [Implementation Notes](#implementation-notes)   
 [Known Problems](#known-problems)   
 
@@ -56,6 +57,16 @@ See §5.2 for details.
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
 * None
+
+# <a name="variants">Variants and Optional Rules</a>  
+Variants and optional rules may be selected when creating a game (with references to the rule book, if appropriate).
+* Implemented:  
+    * Three yellow tiles on first operation (§8.1)  
+    * Hard rusting 4 trains (§8.4)  
+* Not implemented:  
+    * Buy KCM&O private company in phase 2 (§8.2)  
+    * Delayed minor company exchange (§8.3) 
+    * [Baja-Copper Connection])(https://drive.google.com/file/d/1baWG1n3FYxG5FGA_OeTK64btf6zwt5mx/view)  
 
 # <a name="implementation-notes">Implementation Notes</a>
 * Why can't I sell 5% NdM at the same time as 10% NdM?
