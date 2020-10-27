@@ -2,6 +2,7 @@
 
 [General Information](#general-information)  
 [Rules Clarifications](#rules-clarifications)  
+[Variants and Optional Rules](#variants)   
 [Implementation Notes](#implementation-notes)  
 [Open Issues](#open-issues)  
 
@@ -20,6 +21,13 @@
 * The Independent Railroads may be purchased by corporations for their full value. This is a change to the 1846 rules that is not documented in the 18 Los Angeles rules, but only appears on the printed game components.  
 * All the private companies that grant track lays or token placement are teleport-style. The playing corporation does not need a connection to the hex. The $60 and $100 reserved token spots are teleport-style, while the $40 reserved spots require a connection.
 * See the [BoardGameGeek Rules Forum](https://boardgamegeek.com/forum/3272163/18-los-angeles/rules) for more information.  
+
+# <a name="variants">Variants and Optional Rules</a>  
+Variants and optional rules may be selected when creating a game (with references to the rule book, if appropriate).  
+* Implemented:  
+    * Los Angeles Title: add a private company which can lay an Open City token; 3+ players (rules p3)
+* Not Implemented:  
+    * Dewey, Cheatham, and Howe: add a private company that allows placement of a station token in a full city; 3+ players (rules p3)  
 
 # <a name="implementation-notes">Implementation Notes</a>  
 * Alpha release, still being tested, games may break.  
