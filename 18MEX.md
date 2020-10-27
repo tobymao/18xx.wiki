@@ -66,7 +66,7 @@ Variants and optional rules may be selected when creating a game (with reference
 * Not implemented:  
     * Buy KCM&O private company in phase 2 (§8.2)  
     * Delayed minor company exchange (§8.3) 
-    * [Baja-Copper Connection])(https://drive.google.com/file/d/1baWG1n3FYxG5FGA_OeTK64btf6zwt5mx/view)  
+    * [Baja-Copper Connection])(https://boardgamegeek.com/filepage/143159/18mex-variant-1-baja-copper-connection)  
 
 # <a name="implementation-notes">Implementation Notes</a>
 * Why can't I sell 5% NdM at the same time as 10% NdM?
