@@ -63,9 +63,9 @@ Variants and optional rules may be selected when creating a game (with reference
 * Implemented:  
     * Three yellow tiles on first operation (§8.1)  
     * Hard rusting 4 trains (§8.4)  
-* Not implemented:  
     * Buy KCM&O private company in phase 2 (§8.2)  
     * Delayed minor company exchange (§8.3) 
+* Not implemented:  
     * [Baja-Copper Connection])(https://boardgamegeek.com/filepage/143159/18mex-variant-1-baja-copper-connection)  
 
 # <a name="implementation-notes">Implementation Notes</a>
@@ -92,5 +92,4 @@ tile. Note! Guadalajara can be upgraded to gray as other normal brown cities tha
 # <a name="known-problems">Known Problems</a>  
 * It is not yet possible to swap a 10% NdM for a 5% NdM in the open market (i.e. you can't sell half of a 10% share), and vice versa.
 * If a player owns both 5% shares, the interface presents this as if they owned a single 10% share. The player may still sell one 5% share, and selling either or both does not change the stock price.
-* Optional rules b and c from chapter 8 in the rule book are not yet supported.
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18MEX)
