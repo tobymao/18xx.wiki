@@ -62,9 +62,9 @@ See §5.2 for details.
 Variants and optional rules may be selected when creating a game (with references to the rule book, if appropriate).
 * Implemented:  
     * Three yellow tiles on first operation (§8.1)  
-    * Hard rusting 4 trains (§8.4)  
     * Buy KCM&O private company in phase 2 (§8.2)  
     * Delayed minor company exchange (§8.3) 
+    * Hard rusting 4 trains (§8.4)  
 * Not implemented:  
     * [Baja-Copper Connection])(https://boardgamegeek.com/filepage/143159/18mex-variant-1-baja-copper-connection)  
 
