@@ -52,7 +52,7 @@ See §5.2 for details.
     * It may buy or sell trains only at face value. (§4.3.4d)
     * If it has floated at the start of phase 5, there will be an NdM merge event which **might** result in one corporation merging into NdM. See §5.3 for details.
       * A 10% share of NdM is reserved for the merger. If no corporation is merged into the NdM, it is available for purchase from the IPO in the following stock round.
-      * The US corporations PAC and TEX cannot merge into NdM.
+      * The US corporations FCP (or PAC) and TEX cannot merge into NdM.
       * The president of the NdM may not merge a corporation they control into the NdM. 
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
