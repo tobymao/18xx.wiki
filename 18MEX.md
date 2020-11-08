@@ -56,8 +56,9 @@ See §5.2 for details.
       * The president of the NdM may not merge a corporation they control into the NdM. 
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
-* Note that tile 470 (Copper Canyon) has a short piece of track extending from one side of the town that is shared between two tracks going to different edges of the tile. If one of these tracks is used by a train, the other cannot be used by the same or a different train.
-![](https://github.com/tobymao/18xx/blob/master/public/images/CC_illegal.png)
+* Note that tile 470 (Copper Canyon) has a short piece of track extending from one side of the town that is shared between two tracks going to different edges of the tile. If one of these tracks is used by a train, the other cannot be used by the same or a different train. The figure below shows an illegal pair of routes (each train is represented by a different color).
+
+![Illegal Route](https://github.com/tobymao/18xx/blob/master/public/images/CC_illegal.png)
 
 # <a name="variants">Variants and Optional Rules</a>  
 Variants and optional rules may be selected when creating a game (with references to the rule book, if appropriate).
