@@ -69,6 +69,7 @@ Variants and optional rules may be selected when creating a game (with reference
     * Hard rusting 4 trains (§8.4)  
 * Not implemented:  
     * [Baja-Copper Connection])(https://boardgamegeek.com/filepage/143159/18mex-variant-1-baja-copper-connection)  
+    * Variant #2: Forbidden Time Travel Research
 
 # <a name="implementation-notes">Implementation Notes</a>
 * Why can't I sell 5% NdM at the same time as 10% NdM?
