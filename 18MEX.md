@@ -75,15 +75,15 @@ Variants and optional rules may be selected when creating a game (with reference
 # <a name="implementation-notes">Implementation Notes</a>
 * Why can't I sell 5% NdM at the same time as 10% NdM?
     * It is an implementation simplification. But as 5% shares does not affect stock price it should not be a practical problem as you can sell any number of shares. Just remember to sell them in correct order as selling the 10% share(s) might lower the price you get for selling the 5%.
-* How do you upgrade the Puebla hex?
-    * In the physical game the Mexico City tiles are double hexes printed on a single piece of paper. On 18xx.games when you upgrade the Mexico City hex, the Puebla hex will automatically be upgraded with the corresponding tile.
+* How do you upgrade the Mexico City double hex?
+    * In the physical game the Mexico City tiles are double hexes printed on a single piece of paper. On 18xx.games when you upgrade the Mexico City or Puebla hex, the other hex in the double hex will automatically be upgraded with the corresponding (same number but different letter) tile.
 * Los Mochos does not have an L label despite there being special green and brown tiles for it?
     * It is upgraded to yellow with a standard yellow city tile. When upgrading to green only the L labeled tile is allowed.
 * Guadalajara has a special brown tile. How it it used?
     * Guadalajara uses standard city tiles for yellow and green. But when upgrading to brown it only allows the G labeled
 tile. Note! Guadalajara can be upgraded to gray as other normal brown cities that use the brown "spider" tile, even though this does not increase the value of the city.
 * What is tile 470 labeled CC?
-    * It is the Copper Canyon tile, and is placed using the Kansas City, Mexico, & Orient Railroad company. Once placed it cannot be upgraded.
+    * It is the Copper Canyon tile, and is placed using the Kansas City, Mexico, & Orient Railroad company. Once placed it cannot be upgraded. If another tile is used in hex F5 the Copper Canyon tile cannot be used in the game.
 * How do I place the Copper Canyon?
   * When operating the corporation that own this company, click on the Kansas City, Mexico, & Orient Railroad ability in the top part of the screen (not on the corporation charter), and then lay the tile in the highlighted F5 hex in the preferred orientation. The Copper Canyon does not have to connect to existing track, and the owning corporation does not need to have connection to the tile. If you change your mind you can always click on the ability again to go back to the normal tile lay dialog. The company must be purchased by the corporation prior to the tile laying step. If the corporation buys the Copper Canyon company after it has already laid a tile, the ability will not be available.  
 * Is "soft rust" or "hard rust" used?
