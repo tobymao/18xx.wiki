@@ -97,5 +97,5 @@ tile. Note! Guadalajara can be upgraded to gray as other normal brown cities tha
 
 # <a name="known-problems">Known Problems</a>  
 * It is not yet possible to swap a 10% NdM for a 5% NdM in the open market (i.e. you can't sell half of a 10% share), and vice versa.
-* If a player owns both 5% shares, the interface presents this as if they owned a single 10% share. The player may still sell one 5% share, and selling either or both does not change the stock price.
+* If a player owns both 5% shares, the interface presents this as if they owned a single 10% share. The player may still sell one 5% share at a time, but this does not change the stock price.
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18MEX)
