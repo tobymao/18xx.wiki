@@ -57,6 +57,7 @@ See §5.2 for details.
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
 * Note that tile 470 (Copper Canyon) has a short piece of track extending from one side of the town that is shared between two tracks going to different edges of the tile. If one of these tracks is used by a train, the other cannot be used by the same or a different train. The figure below shows an illegal pair of routes (each train is represented by a different color).
+* According to recent errata (see [Errata posting at BGG](https://www.boardgamegeek.com/filepage/206976/18mex-errata) and [designer's comment from May 5th 2020](https://boardgamegeek.com/thread/535347/error-kcmo-private-company)) the KCM&O private should close then used. This has been reported as an issue and will be corrected.
 
 ![Illegal Route](https://github.com/tobymao/18xx/blob/master/public/images/CC_illegal.png)
 
