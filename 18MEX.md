@@ -57,7 +57,7 @@ See §5.2 for details.
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
 * Note that tile 470 (Copper Canyon) has a short piece of track extending from one side of the town that is shared between two tracks going to different edges of the tile. If one of these tracks is used by a train, the other cannot be used by the same or a different train. The figure below shows an illegal pair of routes (each train is represented by a different color).
-* According to recent errata (see [Errata posting at BGG](https://www.boardgamegeek.com/filepage/206976/18mex-errata) and [designer's comment from May 5th 2020](https://boardgamegeek.com/thread/535347/error-kcmo-private-company)) the KCM&O private should close then used. This has been reported as an issue and will be corrected.
+* According to recent errata (see [Errata posting at BGG](https://www.boardgamegeek.com/filepage/206976/18mex-errata) and [designer's comment from May 5th 2020](https://boardgamegeek.com/thread/535347/error-kcmo-private-company)) the KCM&O private should close then used. It was corrected 2020-11-22 in 18xx.games.
 
 ![Illegal Route](https://github.com/tobymao/18xx/blob/master/public/images/CC_illegal.png)
 
@@ -92,6 +92,8 @@ tile. Note! Guadalajara can be upgraded to gray as other normal brown cities tha
   * 18xx.games only allows players to transact companies during the buying player's stock action. If you look below the Player charters you should see available companies to buy. There are no plans to implement company transactions during the selling player's stock action. (Note: As a practical matter, players almost never sell companies to each other.)
 * Where do the specific 18MEX icons come from?
   * They are icons copied from the [18xx-maker](https://github.com/18xx-maker/18xx-maker) project.
+* What does any bought/floated Minor do in case everyone passes during initial auction, when not all privates have been sold?
+  * According to the rules all privates should give revenue, and bought/floated Minors should do an OR. And then the auction continues, possibly lowering the price of the cheapest private. But to simplify the Minors just pay revenue as if they had run - which means $15 to its treasury and $15 to the owner. Even if this is repeated the Minors wont lay any tiles in these simplified ORs. But as soon as private auctions are completed, and the first SR has been done, all three Minors will operate in the usual way during the ORs until they are closed.
 
 # <a name="known-problems">Known Problems</a>  
 * It is not yet possible to swap a 10% NdM for a 5% NdM in the open market (i.e. you can't sell half of a 10% share), and vice versa.
