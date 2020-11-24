@@ -48,8 +48,8 @@ See §5.2 for details.
       * They do not count toward the certificate limit, even if a single player owns both.
       * Sales of the 5% shares do not affect the stock price, even if both are sold in a single stock action.
       * Their market value and revenue are equal to half of a 10% NdM share, rounded up to the nearest dollar.
-      * If there is a 5% NdM share in the market, it is possible to sell one or more 10% NdM shares and take the 5% NdM share as a partial payment, reducing the amount you receive. This will also decrease the impact of the stock market price for selling. For example: If selling 30% Ndm when Ndm price is $90, if you swap in a 5% NdM share, you will receive $270 - $45 = $225. And the stock price will drop at most two, instead of at most three, as 25% is sold instead of 30%.
-      * If you own a 5% NdM share, and you buy a 10% NdM share from IPO or market, you can swap in your 5% NdM share (to market) and just pay half the price of the 10% NdM share.
+      * If there is a 5% NdM share in the market, it is possible to sell one or more 10% NdM shares and take the 5% NdM share as a partial payment, reducing the amount you receive. This will also decrease the impact of the stock market price for selling. For example: If selling 30% Ndm when Ndm price is $90, if you swap in a 5% NdM share, you will receive $270 - $45 = $225. And the stock price will drop at most two, instead of at most three, as 25% is sold instead of 30%. (§3.2.a.6)
+      * If you own a 5% NdM share, and you buy a 10% NdM share from IPO or market, you can swap in your 5% NdM share (to market) and just pay half the price of the 10% NdM share. (§3.2.c.5)
     * Its train limit is one higher than all other corporations. (Table I)
     * It may buy or sell trains only at face value. (§4.3.4d)
     * If it has floated at the start of phase 5, there will be an NdM merge event which **might** result in one corporation merging into NdM. See §5.3 for details.
