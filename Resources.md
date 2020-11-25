@@ -29,6 +29,7 @@
 * [1830 Strategy Guide](http://www.18xx.net/1830/1830c.htm)
 * [1830 Strategy](https://www.tckroleplaying.com/bg/1830/strategy)
 ### Audio
+* [Train Shuffling Ep. 17 - Beginner Special](https://anchor.fm/trainshuffling/episodes/Episode-17---Beginner-Special-em9cej)
 
 # <a name="tutorials">Tutorials</a>
 ### Videos
