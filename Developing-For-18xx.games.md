@@ -38,7 +38,8 @@ And that's it! If you want the web server to automatically pick-up code changes,
 ## Troubleshooting
 
 ### Weird messages after updating code
-Delete `public/assets/deps.js` and rerun [either open any .rb-file and save to trigger a rerun or `make dev_up_b`]
+Run `make clean` to force a rebuild of frontend javascript files under `public/assets/`, then rerun [either open any .rb-file and save to trigger a rerun or `make dev_up_b`]
+
 ### Docker Make not working
 `ERROR: Couldn't connect to Docker daemon at http+docker://localhost - is it running?`
 1. Try running with `sudo` or adding the user to the docker group (+ logout/-in)
