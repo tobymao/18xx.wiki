@@ -14,6 +14,7 @@ Welcome to the 18xx wiki!
 * [[18MEX]]
 * [[18MS]]
 * [[18TN]]
+* [[1860]]
 * [[Common Rule Interpretations]]
 
 ***
