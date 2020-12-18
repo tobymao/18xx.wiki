@@ -26,6 +26,11 @@ And that's it! If you want the web server to automatically pick-up code changes,
 
 ### Frontend (UI) - `assets/app/`
 
+## Advice
+
+Try and avoid massive PRs they're very difficult to review
+Be careful of floating point numbers the ruby code tends to run as ints, the javascript code runs as floats
+
 ## Submitting Edits
 
 * Make sure you run `docker-compose exec rack rake` before submitting your PR
