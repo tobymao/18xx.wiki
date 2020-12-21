@@ -23,15 +23,15 @@
 * Salt Lake City is intentionally slightly adapted compared to the original printed map to allow for a smaller map size. It has a trivial impact on gameplay.
 
 # <a name="rules-highlights">Rules Highlights</a> 
-* Moving Bid Auction allows players the option of escalating their already placed bid to a higher value private
-* Incremental Capitalization in varied Par Zones based on 3 Corporation Classifications
-* Corporations can buy and sell shares of other Corporations, as well as itself
-* Corporations owning the Presidency of another Corporation perform a Takeover
-* Presidents can buy shares from their Corporations
-* Tile lay prevents a third-party Corporation from accessing play track
-* Some Green towns may be upgraded to Brown cities, which may help or hurt
-* A bonus jump based on revenue pushes a stock price up, not further right
-* Failing corporations are actioned for Takeover by other Corporations
+* Moving Bid Auction allows players the option of escalating their already placed bid to a higher value private.
+* Incremental Capitalization in varied Par Zones based on 3 Corporation Classifications.
+* Corporations can buy and sell shares of other Corporations, as well as itself.
+* Corporations owning the Presidency of another Corporation perform a Takeover.
+* Presidents can buy shares from their Corporations.
+* Tile lay prevents a third-party Corporation from accessing play track.
+* Some Green towns may be upgraded to Brown cities, which may help or hurt.
+* A bonus jump based on revenue pushes a stock price up, not further right.
+* Failing corporations are actioned for Takeover by other Corporations.
 
 # <a name="gameplay-notes">Gameplay Notes</a> 
 * There is a lot of cash flowing in this game, unlike 1830-based games.
