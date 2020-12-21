@@ -11,7 +11,7 @@ Welcome to the 18xx wiki!
 * [[1889]]
 * [[18AL]]
 * [[18Chesapeake]]
-* [[https://github.com/tobymao/18xx/wiki/18CO:-Rock-&-Stock](18CO: Rock & Stock)]
+* [[18CO: Rock & Stock]]
 * [[18GA]]
 * [[18MEX]]
 * [[18MS]]
