@@ -27,7 +27,8 @@
 * The company auction continues until all players choose to pass (an "everyone is happy" auction). Companies that are not purchased are placed in the open market and may be purchased as a stock action in future stock rounds.
 * Players may move previously placed bids to another company if they add at least $5 to the amount of the bid (and the new bid must be the highest bid on the selected company).
 * The DSNG president certificate is auctioned with the D&RGRSB company. The DSNG floats with 20% (automatically) and the par value must be set in the green zone at 75. The DSNG begins the game with a permanent 2 train, which in all other respects is a normal 2 train.
-* Corporations started in the green zone at 40, 50, 60, or 75 float with 40% sold. Corporations started in the purple zone at 80, 90, 100, or 110 float with 50% sold. Corporations started in the brown zone at 120, 135, 145, or 160 float with 60% sold.  
+* Corporations started in the blue zone at 40, 50, 60, or 75 float with 40% sold. Corporations started in the purple zone at 80, 90, 100, or 110 float with 50% sold. Corporations started in the brown zone at 120, 135, 145, or 160 float with 60% sold.  
+* The DSNG must start at 75 (blue). The CS, DPAC, DSL, and KPAC may be started in blue, purple, or brown. The ATSF and DRG may be started in purple or brown. The CBQ, ROCK, and UP may only be started in brown.  
 ![Stock market](http://gesserit.net/misc/18COMarket.png)  
 * Incremental capitalization. Shares are always bought and sold at current market value. Shares in the treasury pay dividends to the corporation; shares in the market do not pay dividends.  
 * Only the president of the owning corporation may buy third-party shares from a corporation. (e.g. if corporation A owns shares of corporation B, only the president of corporation A may buy those shares. Any player or corporation may buy shares of corporation A from corporation A.)
