@@ -3,7 +3,7 @@
 [General Information](#general-information)  
 [Implementation Notes](#implementation-notes)  
 [Rules Highlights](#rules-highlights)  
-[Gameplay Notes](#gameplay-notes)  
+[Designer Game Play Notes](#designer-notes)  
 [Open Issues](#open-issues)  
 
 ***
@@ -32,7 +32,7 @@
 * A bonus jump based on revenue pushes a stock price up (vertically), not further right.
 * Corporations in the red zone of the stock market are auctioned for takeover by other corporations.
 
-# <a name="gameplay-notes">Gameplay Notes</a> 
+# <a name="designer-notes">Designer Game Play Notes</a> 
 * There is a lot of cash flowing in this game, unlike 1830-based games.
 * Not all corporations are created equal, intentionally.
 * Corporations owning shares open up a lot of game play possibilities that can be missed if you ignore them.
