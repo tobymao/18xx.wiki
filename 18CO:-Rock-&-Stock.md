@@ -28,10 +28,10 @@
 * The DSNG president certificate is auctioned with the D&RGRSB company. The DSNG floats with 20% (automatically) and the par value must be set in the green zone at 75.
 * Corporations started in the green zone at 40, 50, 60, or 75 float with 40% sold. Corporations started in the purple zone at 80, 90, 100, or 110 float with 50% sold. Corporations started in the brown zone at 120, 135, 145, or 160 float with 60% sold.  
 ![Stock market](http://gesserit.net/misc/18COMarket.png)  
-* Incremental capitalization. Shares are always bought and sold at current market value. Shares in the treasury pay dividends to the corporation; shares in the market do not pay dividends.
+* Incremental capitalization. Shares are always bought and sold at current market value. Shares in the treasury pay dividends to the corporation; shares in the market do not pay dividends.  
+* Only the president of the owning corporation may buy third-party shares from a corporation. (e.g. if corporation A owns shares of corporation B, only the president of corporation A may buy those shares. Any player or corporation may buy shares of corporation A from corporation A.)
 * At the beginning of its operating turn, a corporation may redeem its own shares from the market, and may buy shares of other corporations from their treasuries or the market.  
 * If a corporation becomes president of another corporation (because it has the most shares), a takeover is immediately performed.
-* Corporation owned shares pay dividends to the corporation treasury. They may only be purchased during stock rounds by the president of the owning corporation.  
 * At the end of its operating turn, a corporation may issue its own shares to the market, and may sell shares of other corporations to the market.
 * Corporations must be able to 'see' existing track on a plain track tile in order to connect to it. This prevents corporations from branching into a line that they cannot currently access. Note that corporations may upgrade a tile to create a "bridge" that does not connect to existing track, and may always upgrade cities, towns, and villages.
 * Green towns (but not villages) may be upgraded to brown cities. Towns are marked with an "upward arrow in a circle" icon.
