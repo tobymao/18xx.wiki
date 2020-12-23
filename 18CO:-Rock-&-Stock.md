@@ -27,10 +27,13 @@
 * Players may move previously placed bids to another company if they add at least $5 to the amount of the bid (and the new bid must be the highest bid on the selected company).
 * The DSNG president certificate is auctioned with the D&RGRSB company. The DSNG floats with 20% (automatically) and the par value must be set in the green zone at 75.
 * Corporations started in the green zone at 40, 50, 60, or 75 float with 40% sold. Corporations started in the purple zone at 80, 90, 100, or 110 float with 50% sold. Corporations started in the brown zone at 120, 135, 145, or 160 float with 60% sold.  
-![Stock market](http://gesserit.net/misc/18COMarket.png)
-* Corporations can buy and sell shares of other corporations, as well as their own shares. Corporation owned shares pay dividends to treasury. They may only be purchased by the president of the owning corporation.
+![Stock market](http://gesserit.net/misc/18COMarket.png)  
+* Incremental capitalization. Shares are always bought and sold at current market value. Shares in the treasury pay dividends to the corporation; shares in the market do not pay dividends.
+* At the beginning of its operating turn, a corporation may redeem its own shares from the market, and may buy shares of other corporations from their treasuries or the market.  
 * If a corporation becomes president of another corporation (because it has the most shares), a takeover is immediately performed.
-* Corporations must be able to 'see' existing track on plain track tiles in order to connect to it. This prevents corporations from branching into a line that they cannot currently access. Note that corporations may upgrade a tile to create a "bridge" that does not connect to existing track, and may always upgrade cities, towns, and villages.
+* Corporation owned shares pay dividends to the corporation treasury. They may only be purchased during stock rounds by the president of the owning corporation.  
+* At the end of its operating turn, a corporation may issue its own shares to the market, and may sell shares of other corporations to the market.
+* Corporations must be able to 'see' existing track on a plain track tile in order to connect to it. This prevents corporations from branching into a line that they cannot currently access. Note that corporations may upgrade a tile to create a "bridge" that does not connect to existing track, and may always upgrade cities, towns, and villages.
 * Green towns (but not villages) may be upgraded to brown cities. Towns are marked with an "upward arrow in a circle" icon.
 * Corporations may lay two yellow tiles OR one yellow tile and one upgrade tile per operation round.
 * Corporations gain mine tokens for laying track in mine hexes. Each mine token grants a $10 discount on the track cost of tile tile lays (cannot be used the same turn the token is acquired).
