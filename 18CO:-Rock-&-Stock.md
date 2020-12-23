@@ -23,12 +23,14 @@
 * Salt Lake City is intentionally slightly adapted compared to the original printed map to allow for a smaller map size. It has a trivial impact on game play.
 
 # <a name="rules-highlights">Rules Highlights</a> 
-* Moving bid auction allows players the option of escalating their already placed bid to a higher valued private.
+* The company auction continues until all players choose to pass (an "everyone is happy" auction). Companies that are not purchased are placed in the open market and may be purchased as a stock action in future stock rounds.
+* Players may move previously placed bids to another company if they add at least $5 to the amount of the bid (and the new bid must be the highest bid on the selected company).
+* The DSNG president certificate is auctioned with the D&RGRSB company. The DSNG floats with 20% (automatically).
 * Incremental capitalization in varied par zones based on three corporation classifications. (The presentation of this on the market will be improved soon.)
 * Corporations can buy and sell shares of other corporations, as well as their own shares. Corporation owned shares pay dividends to treasury. They may only be purchased by the president of the owning corporation.
 * If a corporation becomes president of another corporation (because it has the most shares), a takeover is immediately performed.
-* Corporations must be able to 'see' some of the existing track in order to upgrade a tile. This prevents corporations from upgrading into a line that they cannot currently access.
-* Green towns (but not villages) may be upgraded to brown cities.
+* Corporations must be able to 'see' existing track on plain track tiles in order to connect to it. This prevents corporations from branching into a line that they cannot currently access. Note that corporations may upgrade a tile to create a "bridge" that does not connect to existing track, and may always upgrade cities, towns, and villages.
+* Green towns (but not villages) may be upgraded to brown cities. Towns are marked with an "upward arrow in a circle" icon.
 * Corporations may lay two yellow tiles OR one yellow tile and one upgrade tile per operation round.
 * Corporations gain mine tokens for laying track in mine hexes. Each mine token grants a $10 discount on the track cost of tile tile lays (cannot be used the same turn the token is acquired).
 * A bonus jump based on revenue pushes a stock price up (vertically), not further right.
