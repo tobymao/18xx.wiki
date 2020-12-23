@@ -29,6 +29,8 @@
 * If a corporation becomes president of another corporation (because it has the most shares), a takeover is immediately performed.
 * Corporations must be able to 'see' some of the existing track in order to upgrade a tile. This prevents corporations from upgrading into a line that they cannot currently access.
 * Some green towns may be upgraded to brown cities. This may or may not be desirable to the corporations running trains on said track.
+* Corporations may lay two yellow tiles OR one yellow tile and one upgrade tile per operation round.
+* Corporations gain mine tokens for laying track in mine hexes. Each mine token grants a $10 discount on the track cost of tile tile lays (cannot be used the same turn the token is acquired).
 * A bonus jump based on revenue pushes a stock price up (vertically), not further right.
 * Corporations in the red zone of the stock market are auctioned for takeover by other corporations.
 
