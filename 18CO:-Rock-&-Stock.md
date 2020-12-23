@@ -26,7 +26,7 @@
 * The company auction continues until all players choose to pass (an "everyone is happy" auction). Companies that are not purchased are placed in the open market and may be purchased as a stock action in future stock rounds.
 * Players may move previously placed bids to another company if they add at least $5 to the amount of the bid (and the new bid must be the highest bid on the selected company).
 * The DSNG president certificate is auctioned with the D&RGRSB company. The DSNG floats with 20% (automatically) and the par value must be set in the green zone at 75.
-* Corporations floated in the green zone at 40, 50, 60, or 75 float with 40% sold. Corporations floated in the purple zone at 80, 90, 100, or 110 float with 50% sold. Corporations floated in the brown zone at 120, 135, 145, or 160 float with 60% sold.  
+* Corporations floated in the green zone at 40, 50, 60, or 75 with 40% sold. Corporations floated in the purple zone at 80, 90, 100, or 110 with 50% sold. Corporations floated in the brown zone at 120, 135, 145, or 160 with 60% sold.  
 ![Stock market](http://gesserit.net/misc/18COMarket.png)
 * Corporations can buy and sell shares of other corporations, as well as their own shares. Corporation owned shares pay dividends to treasury. They may only be purchased by the president of the owning corporation.
 * If a corporation becomes president of another corporation (because it has the most shares), a takeover is immediately performed.
