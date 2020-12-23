@@ -26,7 +26,7 @@
 # <a name="rules-highlights">Rules Highlights</a> 
 * The company auction continues until all players choose to pass (an "everyone is happy" auction). Companies that are not purchased are placed in the open market and may be purchased as a stock action in future stock rounds.
 * Players may move previously placed bids to another company if they add at least $5 to the amount of the bid (and the new bid must be the highest bid on the selected company).
-* The DSNG president certificate is auctioned with the D&RGRSB company. The DSNG floats with 20% (automatically) and the par value must be set in the green zone at 75.
+* The DSNG president certificate is auctioned with the D&RGRSB company. The DSNG floats with 20% (automatically) and the par value must be set in the green zone at 75. The DSNG begins the game with a permanent 2 train, which in all other respects is a normal 2 train.
 * Corporations started in the green zone at 40, 50, 60, or 75 float with 40% sold. Corporations started in the purple zone at 80, 90, 100, or 110 float with 50% sold. Corporations started in the brown zone at 120, 135, 145, or 160 float with 60% sold.  
 ![Stock market](http://gesserit.net/misc/18COMarket.png)  
 * Incremental capitalization. Shares are always bought and sold at current market value. Shares in the treasury pay dividends to the corporation; shares in the market do not pay dividends.  
@@ -37,12 +37,13 @@
 * Corporations must be able to 'see' existing track on a plain track tile in order to connect to it. This prevents corporations from branching into a line that they cannot currently access. Note that corporations may upgrade a tile to create a "bridge" that does not connect to existing track, and may always upgrade cities, towns, and villages.
 * Green towns (but not villages) may be upgraded to brown cities. Towns are marked with an "upward arrow in a circle" icon.
 * Corporations may lay two yellow tiles OR one yellow tile and one upgrade tile per operation round.
-* Corporations gain mine tokens for laying track in mine hexes. Mine tokens pay $10 to the treasury of the owning corporation if the corporation ran a train on a route (whether withheld or paid as dividends).
+* Corporations gain mine tokens for laying track in mine hexes. Each mine token pays $10 to the treasury of the owning corporation if the corporation ran a train on a route (whether withheld or paid as dividends).
 * Towns and villages do not count against the length of a route.
 * D trains double the value of the cities they run, but may not score towns or villages.
-* Routes from an Eastern red offboard to Salt Lake City gain a 100 bonus, added to revenue (to be withheld or paid as dividends).
+* Routes from an Eastern red city to Salt Lake City gain a 100 bonus, added to revenue (to be withheld or paid as dividends).
 * If dividends are paid, move the stock market token right. If dividends paid equal at least double current market value of the corporation, additionally move the stock market token up (vertically, not further right).
 * Corporations in the red zone of the stock market are auctioned for takeover by other corporations.
+* Corporations must own a train at the end of their turn. Emergency money raising is a) corporation issues shares; b) president contributes cash; c) president sells shares. Third party shares may not be sold during emergency money raising. Player bankruptcy does not end the game. Note that a corporation that owns the permanent 2 train may never enter emergency money raising.
 
 # <a name="designer-notes">Designer Game Play Notes</a> 
 * There is a lot of cash flowing in this game, unlike 1830-based games.
