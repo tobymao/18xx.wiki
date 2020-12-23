@@ -23,21 +23,20 @@
 * Salt Lake City is intentionally slightly adapted compared to the original printed map to allow for a smaller map size. It has a trivial impact on game play.
 
 # <a name="rules-highlights">Rules Highlights</a> 
-* Moving Bid Auction allows players the option of escalating their already placed bid to a higher value private.
-* Incremental Capitalization in varied Par Zones based on 3 Corporation Classifications. (The presentation of this on the market will be improved soon)
-* Corporations can buy and sell shares of other Corporations, as well as itself. They'll receive dividends appropriately.
-* Corporations owning the Presidency of another Corporation perform a Takeover.
-* Presidents can buy shares from their Corporations.
-* Tile lay prevents a third-party Corporation from accessing play track.
-* Some Green towns may be upgraded to Brown cities, which may help or hurt.
-* A bonus jump based on revenue pushes a stock price up, not further right.
-* Failing corporations are auctioned for Takeover by other Corporations.
+* Moving bid auction allows players the option of escalating their already placed bid to a higher valued private.
+* Incremental capitalization in varied par zones based on three corporation classifications. (The presentation of this on the market will be improved soon.)
+* Corporations can buy and sell shares of other corporations, as well as their own shares. Corporation owned shares pay dividends to treasury. They may only be purchased by the president of the owning corporation.
+* If a corporation becomes president of another corporation (because it has the most shares), a takeover is immediately performed.
+* Corporations must be able to 'see' some of the existing track in order to upgrade a tile. This prevents corporations from upgrading into a line that they cannot currently access.
+* Some green towns may be upgraded to brown cities. This may or may not be desirable to the corporations running trains on said track.
+* A bonus jump based on revenue pushes a stock price up (vertically), not further right.
+* Corporations in the red zone of the stock market are auctioned for takeover by other corporations.
 
 # <a name="gameplay-notes">Gameplay Notes</a> 
 * There is a lot of cash flowing in this game, unlike 1830-based games.
 * Not all corporations are created equal, intentionally.
-* Corporations owning shares open up a lot of gameplay possibilities that can be missed if you ignore them.
-* Players often forget the tile lay rule for upgrading plain track tiles from yellow to green/green to brown.
+* Corporations owning shares open up a lot of game play possibilities that can be missed if you ignore them.
+* Players often forget the tile lay rule for upgrading plain track tiles from yellow to green/green to brown. It is easy to build a "wall" of track to prevent other corporations from accessing part of the track network.
 * Use the unique track lay rules to keep opponents from using important track, such as a route to Salt Lake City.
 * Be careful on competing for a route you won't be able to access. Consider investing in corporations likely to complete such routes.
 
