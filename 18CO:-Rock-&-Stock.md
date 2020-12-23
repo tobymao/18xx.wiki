@@ -21,6 +21,7 @@
 * Do not expect a perfect experience. If you encounter a bug, please report at [18xx.games New Issues](https://github.com/tobymao/18xx/issues/new/choose)
 * The designer (Ryan) watches the #18xxgames channel at https://18xxgames.slack.com/, not the chat box on the 18xx.games home page.
 * Salt Lake City is intentionally slightly adapted compared to the original printed map to allow for a smaller map size. It has a trivial impact on game play.
+* The rules make reference to mine tokens granting a terrain discount. This was removed during playtest. Mines do not grant terrain discounts.
 
 # <a name="rules-highlights">Rules Highlights</a> 
 * The company auction continues until all players choose to pass (an "everyone is happy" auction). Companies that are not purchased are placed in the open market and may be purchased as a stock action in future stock rounds.
@@ -36,7 +37,7 @@
 * Corporations must be able to 'see' existing track on a plain track tile in order to connect to it. This prevents corporations from branching into a line that they cannot currently access. Note that corporations may upgrade a tile to create a "bridge" that does not connect to existing track, and may always upgrade cities, towns, and villages.
 * Green towns (but not villages) may be upgraded to brown cities. Towns are marked with an "upward arrow in a circle" icon.
 * Corporations may lay two yellow tiles OR one yellow tile and one upgrade tile per operation round.
-* Corporations gain mine tokens for laying track in mine hexes. Each mine token grants a $10 discount on the track cost of future tile lays. A mine token may be used twice in one turn (in two different hexes). Mine tokens cannot be used for terrain discounts in the turn they are acquired. In addition, mine tokens pay $10 to the treasury of the owning corporation if the corporation ran trains (whether withheld or paid as dividends).
+* Corporations gain mine tokens for laying track in mine hexes. Mine tokens pay $10 to the treasury of the owning corporation if the corporation ran a train on a route (whether withheld or paid as dividends).
 * Towns and villages do not count against the length of a route.
 * D trains double the value of the cities they run, but may not score towns or villages.
 * Routes from an Eastern red offboard to Salt Lake City gain a 100 bonus, added to revenue (to be withheld or paid as dividends).
