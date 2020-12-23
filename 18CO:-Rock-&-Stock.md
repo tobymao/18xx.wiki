@@ -36,7 +36,7 @@
 * At the end of its operating turn, a corporation may issue its own shares to the market, and may sell shares of other corporations to the market.
 * Corporations must be able to 'see' existing track on a plain track tile in order to connect to it. This prevents corporations from branching into a line that they cannot currently access. Note that corporations may upgrade a tile to create a "bridge" that does not connect to existing track, and may always upgrade cities, towns, and villages.
 * Green towns (but not villages) may be upgraded to brown cities. Towns are marked with an "upward arrow in a circle" icon.
-* Corporations may lay two yellow tiles OR one yellow tile and one upgrade tile per operation round.
+* Corporations may lay two yellow tiles OR one yellow tile and one upgrade tile per turn. After the first E train is purchased, each corporation may only lay one tile per turn.
 * Corporations gain mine tokens for laying track in mine hexes. Each mine token pays $10 to the treasury of the owning corporation if the corporation ran a train on a route (whether withheld or paid as dividends).
 * Towns and villages do not count against the length of a route.
 * D trains double the value of the cities they run, but may not score towns or villages. E trains have unlimited range and do score towns and villages.
