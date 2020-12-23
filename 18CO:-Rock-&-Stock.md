@@ -39,7 +39,7 @@
 * Corporations may lay two yellow tiles OR one yellow tile and one upgrade tile per operation round.
 * Corporations gain mine tokens for laying track in mine hexes. Each mine token pays $10 to the treasury of the owning corporation if the corporation ran a train on a route (whether withheld or paid as dividends).
 * Towns and villages do not count against the length of a route.
-* D trains double the value of the cities they run, but may not score towns or villages.
+* D trains double the value of the cities they run, but may not score towns or villages. E trains have unlimited range and do score towns and villages.
 * Routes from an Eastern red city to Salt Lake City gain a 100 bonus, added to revenue (to be withheld or paid as dividends).
 * If dividends are paid, move the stock market token right. If dividends paid equal at least double current market value of the corporation, additionally move the stock market token up (vertically, not further right).
 * Corporations in the red zone of the stock market are auctioned for takeover by other corporations.
