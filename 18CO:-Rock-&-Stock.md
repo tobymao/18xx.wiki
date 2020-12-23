@@ -11,7 +11,7 @@
 # <a name="general-information">General Information</a>
 * Designed and Implemented by R. Ryan Driskel
 * 3-6 players
-* Location: Colorado
+* Location: Colorado, USA
 * [Rules](https://drive.google.com/open?id=0B3lRHMrbLMG_eEp4elBZZ0toYnM)  
 * [BoardGameGeek](https://boardgamegeek.com/thread/1526930/18co-rock-stock-playtesting-files-available)
 
