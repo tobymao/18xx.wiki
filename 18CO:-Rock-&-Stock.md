@@ -44,6 +44,7 @@
 * If dividends are paid, move the stock market token right. If dividends paid equal at least double current market value of the corporation, additionally move the stock market token up (vertically, not further right).
 * Corporations in the red zone of the stock market are auctioned for takeover by other corporations.
 * Corporations must own a train at the end of their turn. Emergency money raising is a) corporation issues shares; b) president contributes cash; c) president sells shares. Third party shares may not be sold during emergency money raising. Player bankruptcy does not end the game. Note that a corporation that owns the permanent 2 train may never enter emergency money raising.
+* When a corporation takes over another corporation, the treasury of the acquired corporation is distributed to shareholders, along with the bid, if any. The acquiring corporation may replace two of the acquired corporation's tokens, the rest are removed from the game. The acquiring corporation receives all remaining assets and its train limit is increased by 1. The acquired corporation is removed from the game and may not be restarted.
 
 # <a name="designer-notes">Designer Game Play Notes</a> 
 * There is a lot of cash flowing in this game, unlike 1830-based games.
