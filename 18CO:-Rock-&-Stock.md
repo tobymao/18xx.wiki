@@ -36,8 +36,8 @@
 * Corporations must be able to 'see' existing track on a plain track tile in order to connect to it. This prevents corporations from branching into a line that they cannot currently access. Note that corporations may upgrade a tile to create a "bridge" that does not connect to existing track, and may always upgrade cities, towns, and villages.
 * Green towns (but not villages) may be upgraded to brown cities. Towns are marked with an "upward arrow in a circle" icon.
 * Corporations may lay two yellow tiles OR one yellow tile and one upgrade tile per operation round.
-* Corporations gain mine tokens for laying track in mine hexes. Each mine token grants a $10 discount on the track cost of future tile lays. A mine token may be used twice in one turn (in two different hexes). Mine tokens cannot be used the turn they are acquired.
-* A bonus jump based on revenue pushes a stock price up (vertically), not further right.
+* Corporations gain mine tokens for laying track in mine hexes. Each mine token grants a $10 discount on the track cost of future tile lays. A mine token may be used twice in one turn (in two different hexes). Mine tokens cannot be used the turn they are acquired. In addition, mine tokens pay $10 to the treasury of the owning corporation if the corporation ran trains (whether withheld or paid as dividends).
+* If dividends are paid, move the stock market token right. If dividends paid equal at least double current market value of the corporation, additionally move the stock market token up (vertically, not further right).
 * Corporations in the red zone of the stock market are auctioned for takeover by other corporations.
 
 # <a name="designer-notes">Designer Game Play Notes</a> 
