@@ -34,7 +34,7 @@
 * Only the president of the owning corporation may buy third-party shares from a corporation. (e.g. if corporation A owns shares of corporation B, only the president of corporation A may buy those shares. Any player or corporation may buy shares of corporation A from corporation A.)
 * At the beginning of its operating turn, a corporation may redeem its own shares from the market, and may buy shares of other corporations from their treasuries or the market.  
 * If a corporation becomes president of another corporation (because it has the most shares), a takeover is immediately performed.
-* At the end of its operating turn, a corporation may issue its own shares to the market, and may sell shares of other corporations to the market.
+* Corporations may buy companies from players for 50-150% beginning in phase 3.
 * Corporations must be able to 'see' existing track on a plain track tile in order to connect to it. This prevents corporations from branching into a line that they cannot currently access. Note that corporations may upgrade a tile to create a "bridge" that does not connect to existing track, and may always upgrade cities, towns, and villages.
 * Green towns (but not villages) may be upgraded to brown cities. Towns are marked with an "upward arrow in a circle" icon.
 * Corporations may lay two yellow tiles OR one yellow tile and one upgrade tile per turn. After the first E train is purchased, each corporation may only lay one tile per turn.
@@ -47,6 +47,7 @@
 * Discarded trains in the market may be purchased at half price. If the permanent 2 train is discarded, it is removed from the game.
 * 4D trains are available after the first 5 train is purchased. 5D and E trains are available after the first 6 train is purchased.
 * Corporations must own a train at the end of their turn, unless there are no trains left in the bank or market. The cheapest train in the bank or market must be purchased. Emergency money raising is a) corporation issues shares; b) president contributes cash; c) president sells shares. Third party shares may not be sold during emergency money raising. Player bankruptcy does not end the game. Note that a corporation that owns the permanent 2 train may never enter emergency money raising.
+* * At the end of its operating turn, a corporation may issue its own shares to the market, and may sell shares of other corporations to the market.
 * When a corporation takes over another corporation, the treasury of the acquired corporation is distributed to shareholders, along with the bid, if any. The acquiring corporation may replace two of the acquired corporation's tokens, the rest are removed from the game. The acquiring corporation receives all remaining assets and its train limit is increased by 1. The acquired corporation is removed from the game and may not be restarted.
 
 # <a name="designer-notes">Designer Game Play Notes</a> 
