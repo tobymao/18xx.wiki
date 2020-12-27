@@ -19,7 +19,7 @@
 * 18CO is in **alpha** and is available for play.
 * _**Alpha games can be deleted at any time**_, so we highly suggest LIVE play only.
 * Do not expect a perfect experience. If you encounter a bug, please report at [18xx.games New Issues](https://github.com/tobymao/18xx/issues/new/choose)
-* The designer (Ryan) watches the #18xxgames channel at https://18xxgames.slack.com/, not the chat box on the 18xx.games home page.
+* The designer (Ryan) watches the #18xxgames channel at https://18xxgames.slack.com/, and occasionally the chat box on the 18xx.games home page.
 * Salt Lake City is intentionally slightly adapted compared to the original printed map to allow for a smaller map size. It has a trivial impact on game play.
 * The rules make reference to mine tokens granting a terrain discount. This was removed during playtest. Mines do not grant terrain discounts.
 
