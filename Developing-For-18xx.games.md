@@ -13,6 +13,8 @@ First, install WSL 2 using this [guide](https://docs.microsoft.com/en-us/windows
 
 Next, install Docker Desktop and configure it to use WSL 2 by following this [guide](https://docs.docker.com/docker-for-windows/wsl/).
 
+Make sure you add your non privileged user on your WIN10 System to the docker users group in WIN10 via the Computer Management -> User Management otherwise if you use a non privileged user account on your machine (which you should for day to day work) the Docker for Desktop APP will not start.
+
 At this point, you can develop directly in your preferred Linux distro or in VSCode using the "Remote - WSL" extension.
 
 #### Additional configuration
