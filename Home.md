@@ -3,6 +3,7 @@ Welcome to the 18xx wiki!
 * [[FAQ]]
 * [[Resources]]
 * [[1817]] & [[1817NA]] & [[1817WO]]
+* [[1824]]
 * [[1828.Games]]
 * [[1836Jr-30]]
 * [[1846]]
@@ -14,6 +15,7 @@ Welcome to the 18xx wiki!
 * [[18Chesapeake]]
 * [18CO: Rock & Stock](https://github.com/tobymao/18xx/wiki/18CO:-Rock-&-Stock)
 * [[18GA]]
+* [[18 Los Angeles]]
 * [[18MEX]]
 * [[18MS]]
 * [[18TN]]
