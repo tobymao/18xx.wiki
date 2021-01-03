@@ -15,7 +15,7 @@ Welcome to the 18xx wiki!
 * [[18Chesapeake]]
 * [18CO: Rock & Stock](https://github.com/tobymao/18xx/wiki/18CO:-Rock-&-Stock)
 * [[18GA]]
-* [[18 Los Angeles]]
+* [[18LosAngeles]]
 * [[18MEX]]
 * [[18MS]]
 * [[18TN]]
