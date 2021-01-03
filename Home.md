@@ -18,6 +18,7 @@ Welcome to the 18xx wiki!
 * [[18LosAngeles]]
 * [[18MEX]]
 * [[18MS]]
+* [[18SJ]]
 * [[18TN]]
 * [[Common Rule Interpretations]]
 
