@@ -30,9 +30,9 @@ And that's it! If you want the web server to automatically pick-up code changes,
 
 ## Advice
 
-Try and avoid massive PRs they're very difficult to review
-Be careful of floating point numbers the ruby code tends to run as ints, the javascript code runs as floats
-Keep performance in mind when implementing games. Use your browser performance tracker to find hotspots in your code. The ruby -> opal bridge is not optimized so some methods cause a lot of GC like any? vs empty?.
+* Try and avoid massive PRs. They're very difficult to review.
+* Be careful of floating point numbers the ruby code tends to run as ints, the javascript code runs as floats.
+* Keep performance in mind when implementing games. Use your browser performance tracker to find hotspots in your code. The ruby -> opal bridge is not optimized so some methods cause a lot of GC like `any?` vs `empty?`.
 
 ## Submitting Edits
 
@@ -42,6 +42,10 @@ Keep performance in mind when implementing games. Use your browser performance t
 ## Testing
 
 * To access a pre-alpha game, use `?all` in URL [e.g. `http://localhost:9292/new_game?all`]
+
+## Image files
+
+Optimize image files before submitting them. Inkscape: `Optimized SVG` when saving (depends on [scour](https://github.com/scour-project/scour)). For batch optimization check out [image_optim](https://github.com/toy/image_optim).
 
 ## Troubleshooting
 
