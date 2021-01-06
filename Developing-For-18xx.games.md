@@ -46,6 +46,7 @@ And that's it! If you want the web server to automatically pick-up code changes,
 ## Image files
 
 Optimize image files before submitting them. Inkscape: `Optimized SVG` when saving (depends on [scour](https://github.com/scour-project/scour)). For batch optimization check out [image_optim](https://github.com/toy/image_optim).
+If you need to export multiple icons from one svg file try [multipage export](https://github.com/olibia/inkscape-multipage-export).
 
 ## Troubleshooting
 
