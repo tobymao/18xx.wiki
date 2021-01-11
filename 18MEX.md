@@ -62,7 +62,7 @@ See §5.2 for details.
 
 ![Illegal Route](https://github.com/tobymao/18xx/blob/master/public/images/CC_illegal.png)
 
-* According to recent errata (see [Errata posting at BGG](https://www.boardgamegeek.com/filepage/206976/18mex-errata) and [designer's comment from May 5th 2020](https://boardgamegeek.com/thread/535347/error-kcmo-private-company)) the KCM&O private should close then used. It was corrected 2020-11-22 in 18xx.games.
+* According to recent errata (see [Errata posting at BGG](https://www.boardgamegeek.com/filepage/206976/18mex-errata) and [designer's comment from May 5th 2020](https://boardgamegeek.com/thread/535347/error-kcmo-private-company)) the KCM&O private should close when used. It was corrected 2020-11-22 in 18xx.games.
 
 # <a name="variants">Variants and Optional Rules</a>  
 Variants and optional rules may be selected when creating a game (with references to the rule book, if appropriate).
