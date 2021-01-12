@@ -72,3 +72,4 @@
 
 # <a name="other">Other</a>
 * [18Mis: The 18xx Musical](https://youtu.be/Moz4jIMkzHc)
+* [Board Game Blitz: Ep. 121 - Interview with Toby Mao](http://www.boardgameblitz.com/posts/266/episode-121-interview-with-toby-mao)
