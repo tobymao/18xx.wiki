@@ -41,7 +41,7 @@ You will find 18Mag substantially different from most 18xx games. Please read th
 
 # <a name="variants">Variants and Optional Rules</a>
 
-* The plan is to eventually implement 1 and 2 player game.
+* The plan is to eventually implement the 1 and 2 player games.
 
 # <a name="implementation-notes">Implementation Notes</a>
 
