@@ -16,6 +16,7 @@ Welcome to the 18xx wiki!
 * [18CO: Rock & Stock](https://github.com/tobymao/18xx/wiki/18CO:-Rock-&-Stock)
 * [[18GA]]
 * [[18LosAngeles]]
+* [[18Mag]]
 * [[18MEX]]
 * [[18MS]]
 * [[18SJ]]
