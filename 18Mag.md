@@ -39,7 +39,7 @@ You will find 18Mag substantially different from most 18xx games. Please read th
 
 # <a name="rules-clarifications">Rules Clarifications</a>
 
-* Possibly starting values for the share companies are 60, 65, 70, 75, or 80 Ft.
+* Possible starting values for the share companies are 60, 65, 70, 75, or 80 Ft.
 * The RABA railcar bonus pays +20 Ft in the Yellow and Green phases, and +30 Ft in the Brown and Gray phases.
 
 # <a name="variants">Variants and Optional Rules</a>
