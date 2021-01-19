@@ -1,0 +1,49 @@
+# Table of Contents
+
+[General Information](#general-information)   
+[Rules Highlights](#rules-highlights)   
+[Rules Clarifications](#rules-clarifications)   
+[Variants and Optional Rules](#variants)  
+[Implementation Notes](#implementation-notes)   
+[Known Problems](#known-problems)   
+
+***
+
+# <a name="general-information">General Information</a>
+* Designed by Leonhard (Lonny) Orgler
+* 1-6 Players (3-6 currently implemented)
+* Location: Hungary
+* [Rules](https://www.lonny.at/app/download/10098693984/18Mag_rulesKS_Jan21.pdf) 
+* [BoardGameGeek](https://boardgamegeek.com/boardgame/325191/18mag-hungarian-railway-history)
+
+# <a name="rules-highlights">Rules Highlights</a>
+
+You will find 18Mag substantially different from most 18xx games. Please read the rules thoroughly.
+* Some track tiles are double-sided.
+* All trains are available at the start.
+* No trains ever rust.
+* 13 player-owned Minor companies are the only entities that build track, run routes, and buy trains.
+* Share companies sell "services" to the minors (additional tile lays, terrain costs, token costs, trains, route upgrades).
+* Share companies all effectively start in receivership with a randomized share price. The first player to own two share of a share company become president.
+* During the OR, share companies only token (if they have a president) and pay dividends (controlled by president).
+* Share company tokens add 10Ft to revenue of city. They block as normal.
+* Player start with no cash, minors start with 50 Ft and a 2 train.
+* Players choose minors and a subset of stock for free during initial draft round.
+* Minors can scrap trains prior to running route. They are not required to own a train.
+* Minors always split dividends with owner 50/50
+* Each new train type purchased advances the game phase.
+* Game end triggered after 4th train type has been purchased. Last SR will take place after OR where last train type was bought. Then there will be three last ORs before the game ends.
+
+# <a name="rules-clarifications">Rules Clarifications</a>
+
+# <a name="variants">Variants and Optional Rules</a>
+
+* The plan is to eventually implement 1 and 2 player game.
+
+# <a name="implementation-notes">Implementation Notes</a>
+
+* Only the 3-5 player rules and map are implemented.
+
+# <a name="known-problems">Known Problems</a>
+
+* https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18Mag
