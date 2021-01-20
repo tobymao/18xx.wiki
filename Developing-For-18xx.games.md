@@ -45,8 +45,9 @@ And that's it! If you want the web server to automatically pick-up code changes,
 
 ## Image files
 
-Optimize image files before submitting them. Inkscape: `Optimized SVG` when saving (depends on [scour](https://github.com/scour-project/scour)). For batch optimization check out [image_optim](https://github.com/toy/image_optim).
-If you need to export multiple icons from one svg file try [multipage export](https://github.com/olibia/inkscape-multipage-export).
+* Optimize image files before submitting them. Inkscape: `Optimized SVG` when saving (depends on [scour](https://github.com/scour-project/scour)). Usually best compression rate: [nano](https://vecta.io/nano). For batch optimization check out [image_optim](https://github.com/toy/image_optim).
+* If you only have jpg or png files you can use inkscape's autotrace or an online tool like [pngtosvg](https://www.pngtosvg.com/) to convert to svg.
+* If you need to export multiple icons from one svg file try [multipage export](https://github.com/olibia/inkscape-multipage-export).
 
 ## Troubleshooting
 
