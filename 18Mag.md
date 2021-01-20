@@ -49,6 +49,8 @@ You will find 18Mag substantially different from most 18xx games. Please read th
 # <a name="implementation-notes">Implementation Notes</a>
 
 * Only the 3-5 player rules and map are implemented.
+* When you use a terrain token, it will automatically apply to the next tile you place.
+* When you buy a rail-car benefit, it will automatically apply to the first route possible.
 
 # <a name="known-problems">Known Problems</a>
 
