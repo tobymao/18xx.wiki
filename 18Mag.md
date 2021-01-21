@@ -35,7 +35,7 @@ You will find 18Mag substantially different from most 18xx games. Please read th
 * Players choose minors and a subset of stock for free during an initial draft round.
 * Minors can scrap trains prior to running route. They are not required to own a train.
 * Minors always split dividends with owner 50/50
-* Each new train type purchased advances the game phase. The OR in which this occurs will always be following by a SR.
+* Each new train type purchased advances the game phase. The OR in which this occurs will always be followed by a SR.
 * Game end triggered after 4th train type has been purchased. Then there will be three last ORs after the next SR.
 
 # <a name="rules-clarifications">Rules Clarifications</a>
