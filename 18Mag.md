@@ -20,6 +20,7 @@
 # <a name="rules-highlights">Rules Highlights</a>
 
 You will find 18Mag substantially different from most 18xx games. Please read the rules thoroughly.
+* **New Rule:** If three consecutive ORs occur where no train was purchased, the phase will advance
 * Some track tiles are double-sided.
 * All trains are available at the start.
 * No trains ever rust.
