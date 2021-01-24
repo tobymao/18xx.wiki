@@ -17,6 +17,6 @@
 * The game rules separate the "private company auction" from the first stock round. I.e., this auction occurs and is completed before the first stock round commences. The 18xx.games implementation is that stock sales in the first "normal" stock round are allowed if all players passed consecutively at some point during the private company auction.
 
 # <a name="implementation-notes">Implementation Notes</a>  
-* Once the Chesapeake and Ohio Canal private is owned by a corporation, Berlin (D2) will be shown as an available track lay during the corporation's track laying step. To also place a token there, click the city during the corporation's token laying step. Despite this tile being greyed out, the token will be placed there. _Known [issue](https://github.com/tobymao/18xx/issues/1520) related to token teleport privates._
+* Once the Chesapeake and Ohio Canal private is owned by a corporation, Berlin (D2) will be shown as an available track lay during the corporation's track laying step. To also place a token there, click the city during the corporation's token laying step. Despite this tile being greyed out, the token will be placed there. 
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18Chesapeake)  
 
