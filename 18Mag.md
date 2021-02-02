@@ -53,6 +53,7 @@ You will find 18Mag substantially different from most 18xx games. Please read th
 * Only the 3-5 player rules and map are implemented.
 * When you use a terrain token, it will automatically apply to the next tile you place.
 * When you buy a rail-car benefit, it will automatically apply to the first route possible.
+* For the 2 player game, the RABA rail-car will try to convert a train to a plus-train first if there are too many stops for a conventional train, and if not, will give the off-board bonus. Note that only one is possible.
 
 # <a name="known-problems">Known Problems</a>
 
