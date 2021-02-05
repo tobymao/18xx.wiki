@@ -42,6 +42,7 @@ You will find 18Mag substantially different from most 18xx games. Please read th
 
 * Possible starting values for the share companies are 60, 65, 70, 75, or 80 Ft.
 * The RABA off-board bonus pays +20 Ft in the Yellow and Green phases, and +30 Ft in the Brown and Gray phases.
+* Once paid for, a rail-car benefit **must** be used.
 * **New Rule:** If neither train company had income (no train was sold during the current OR) put one token (you may use the station tokens of a minor company which is not in play) onto one of the train card stacks. If no train was bought for three consecutive Operating Rounds (the third token is put onto a train card stack) the game advances to the next phase. The Round Indicator tile showing the next phase is put on the round indicator space on the map board. Put the Round Indicator token onto the red circled OR space, no matter how many ORs were played. The game continues with the current OR, and after all Major Companies had their turn the game continues with a Share Round.
 
 # <a name="variants">Variants and Optional Rules</a>
@@ -50,7 +51,7 @@ You will find 18Mag substantially different from most 18xx games. Please read th
 
 # <a name="implementation-notes">Implementation Notes</a>
 
-* Only the 3-5 player rules and map are implemented.
+* The 3-5 player rules and map and the 2 player rules and map are implemented.
 * When you use a terrain token, it will automatically apply to the next tile you place.
 * When you buy a rail-car benefit, it will automatically apply to the first route possible.
 * For the 2 player game, the RABA rail-car will try to convert a train to a plus-train first if there are too many stops for a conventional train, and if not, will give the off-board bonus. Note that only one is possible.
