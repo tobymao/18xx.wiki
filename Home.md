@@ -13,6 +13,7 @@ Welcome to the 18xx wiki!
 * [[1877]]
 * [[1882]]
 * [[1889]]
+* [[1893]]
 * [[18AL]]
 * [[18Chesapeake]]
 * [18CO: Rock & Stock](https://github.com/tobymao/18xx/wiki/18CO:-Rock-&-Stock)
