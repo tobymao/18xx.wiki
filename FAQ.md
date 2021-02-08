@@ -8,7 +8,9 @@
 
 ***
 
-# <a name="system">System</a>
+# <a name="system">System</a>  
+* What games are you planning to add to the site?
+    * We only add games for which we have permission from the rights holders. If a title you want is not on the [list of games](https://docs.google.com/spreadsheets/d/1ndWr805MZ8pIzSgh94bb6C3zr3Noh4Xpc3Gl2FN_-6g/edit), ask about it on [Slack](https://join.slack.com/t/18xxgames/shared_invite/zt-8ksy028m-CSZC~G5QtiFv60_jdqqulQ) in the [#18xxgames](https://18xxgames.slack.com/archives/CV3R3HPUZ) channel.
 * Is there an easy way to export the text box for posterity?  
     * You can clone the game in setup and then load that into your game to view it.  
 * Why didn’t I get an email notification?  
