@@ -16,7 +16,7 @@
 * Is there an easy way to export the text box for posterity?  
     * You can clone the game in setup and then load that into your game to view it.  
 * Why didn’t I get an email notification?  
-    * Emails aren’t sent if you have an open tab for the game on your browser.  
+    * Emails aren’t sent if you have an open tab for the game on your browser. Check your spam filter too.   
 * Can I message other players?  
     * There is a homepage text chat that shows the previous 2 days/50 messages. Each game also has a log that players can use to chat. There is no direct messaging system within the website, but you can tag @name in the game to send them a direct email.  
 * How do I report an issue with the website?  
