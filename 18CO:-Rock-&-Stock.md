@@ -34,6 +34,7 @@
 ![Stock market](http://gesserit.net/misc/18COMarket.png)  
 * Incremental capitalization. Shares are always bought and sold at current market value. Shares in the treasury pay dividends to the corporation; shares in the market do not pay dividends. 
 * Only the president of the owning corporation may buy third-party shares from a corporation. (e.g. if corporation A owns shares of corporation B, only the president of corporation A may buy those shares. Any player or corporation may buy shares of corporation A from corporation A.)
+* Corporations in the red zone of the stock market are auctioned for takeover by other corporations.
 
 ## Operating Round
 * At the beginning of its operating turn, a corporation may redeem its own shares from the market, and may buy shares of other corporations from its president or the market. 
@@ -43,7 +44,6 @@
 * Corporations may lay two yellow tiles OR one yellow tile and one upgrade tile per turn. After the first E train is purchased, each corporation may only lay one tile per turn.
 * Corporations gain mine tokens for laying track in mine hexes. Each mine token pays $10 to the treasury of the owning corporation if the corporation ran a train on a route (whether withheld or paid as dividends).
 * If dividends are paid, move the stock market token right. If dividends paid equal at least double current market value of the corporation, additionally move the stock market token up (vertically, not further right).
-* Corporations in the red zone of the stock market are auctioned for takeover by other corporations.
 * At the end of its operating turn, a corporation may issue its own shares to the market, and may sell shares of other corporations to the market.
 
 ## Trains
