@@ -24,7 +24,7 @@ Welcome to the 18xx wiki!
 * [[18MS]]
 * [[18SJ]]
 * [[18TN]]
-* [[Harzbahn-1873]]
+* [Harzbahn 1873](https://github.com/tobymao/18xx/wiki/Harzbahn-1873)
 * [[Common Rule Interpretations]]
 
 ***
