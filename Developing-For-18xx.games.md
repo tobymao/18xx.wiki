@@ -61,8 +61,27 @@ Run `make clean` to force a rebuild of frontend javascript files under `public/a
 2. Try running `systemctl start docker`
 ### Browser not seeing updated code
 You need to completely clear the browser's cache. On Chrome: `<ctrl><shift>R`
+
 ### Hotseat: Made an illegal move and want to remove it
 * `a=JSON.parse(window.localStorage['hs_fhsvpepp_1599508832'])`
 * `a.actions.pop()`
 * `window.localStorage['hs_fhsvpepp_1599508832']=JSON.stringify(a)`
 * Refresh your browser
+### Hotseat: Push a move (be careful)
+```
+hotseat='hs_fhsvpepp_1599508832'
+a=JSON.parse(window.localStorage[hotseat])
+new_action = {
+      "type": "program_buy_shares",
+      "entity": "Player 3",
+      "entity_type": "player",
+      "id": 8,
+      "created_at": 1613076234,
+      "corporation": "AR",
+      "until_condition": "float"
+    }
+new_action.id=a.actions[a.actions.length-1].id
+a.actions.push(new_action)
+window.localStorage[hotseat]=JSON.stringify(a)
+```
+*
