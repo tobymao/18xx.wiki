@@ -11,7 +11,7 @@
 
 # <a name="system">System</a>  
 * What games are you planning to add to the site?
-    * We only add games for which we have permission from the rights holders. If a title you want is not on the [list of games](https://docs.google.com/spreadsheets/d/1ndWr805MZ8pIzSgh94bb6C3zr3Noh4Xpc3Gl2FN_-6g/edit), forward an email to Toby with the written permission of the rights holder.
+    * We only add games for which we have permission from the rights holders. If a title you want is not on the [list of games](https://docs.google.com/spreadsheets/d/1ndWr805MZ8pIzSgh94bb6C3zr3Noh4Xpc3Gl2FN_-6g/edit), forward an email to Toby with the written permission of the rights holder. You can message @toby on the [18xx Slack](https://join.slack.com/t/18xxgames/shared_invite/enQtNjcyMTk5MTIyMjYyLTA5MjY0MmY4NmU1MGI2MjE2ZmViNGZlMzc2YWFhZTk1N2VkYWQ0NWY5MzdkMzliYzU0MWFiYzY0MmQwMzhkMGQ) if you need his contact information.
    * As the implementation are done as a community effort the order they are implemented tends to be personal choice
    * We're always looking for more people to help out
 * Is there an easy way to export the text box for posterity?  
