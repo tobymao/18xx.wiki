@@ -1,7 +1,7 @@
 # Table of Contents
 
-[System](#system)
-[Search](##search)
+[System](#system)  
+[Search](##search)  
 [Stock Rounds](#stock-rounds)  
 [Operating Rounds](#operating-rounds)  
 [Gameplay](#gameplay)  
