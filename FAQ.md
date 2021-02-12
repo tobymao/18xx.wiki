@@ -43,7 +43,7 @@ Searchable columns:
 |turn|5|D|
 |optional rules|Short Squeeze, Modern Trains|D|
 
-All queries are _case insensitive_. Available operators are `&` [and], `|` [or] and `!` [not] as well as `()` for grouping and `:*` for trailing wildcards. It’s possible to limit search terms to specific columns/weights by using `term:ABCD` or in combination with wildcard: `term:*ABCD`. Stop words are ignored. [For more details cf. [Text Search Functions and Operators](https://www.postgresql.org/docs/13/functions-textsearch.html) and [Text Search Controls](https://www.postgresql.org/docs/13/textsearch-controls.html).
+All queries are _case insensitive_. Available operators are `&` [and], `|` [or] and `!` [not] as well as `()` for grouping and `:*` for trailing wildcards. It’s possible to limit search terms to specific columns/weights by using `term:ABCD` or in combination with wildcard: `term:*ABCD`. Stop words are ignored. [For more details cf. [Text Search Functions and Operators](https://www.postgresql.org/docs/13/functions-textsearch.html) and [Text Search Controls](https://www.postgresql.org/docs/13/textsearch-controls.html).]
 Simple search queries without any operators are expanded: `mik han` => `mik:* & han:*`. The input is updated accordingly.
 Results are sorted by last update (descending).
 
