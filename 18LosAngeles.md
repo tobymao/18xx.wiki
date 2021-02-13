@@ -15,6 +15,7 @@
     * [1846 Rules](https://s3-us-west-2.amazonaws.com/gmtwebsiteassets/1846/1846-RULES-GMT.pdf)  
     * [18 Los Angeles-specific Rules](https://drive.google.com/file/d/1G_fLbak96VWQ0Vfvg7-Qh2gXgv7r0BQi/view)  
 * [Map](https://18xx.games/map/18%20Los%20Angeles)  
+* [Tiles](https://18xx.games/tiles/18%20Los%20Angeles)
 * [Market](https://18xx.games/market/18%20Los%20Angeles)  
 * [BoardGameGeek](https://boardgamegeek.com/boardgameexpansion/306257/18-los-angeles)  
 * [1846 Differences from 1830](https://18xx.hcarver.com/?game_1=1830%20v3&game_2=1846)
