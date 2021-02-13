@@ -12,6 +12,9 @@
 # <a name="general-information">General Information</a>
 * Designed by Mark Derrick 
 * [Rules](https://secure.deepthoughtgames.com/games/18MEX/rules.pdf)  
+* [Map](https://18xx.games/map/18MEX)  
+* [Tiles](https://18xx.games/tiles/18MEX)
+* [Market](https://18xx.games/market/18MEX)  
 * [BoardGameGeek](https://boardgamegeek.com/boardgame/18485/18mex)  
 
 # <a name="rules-highlights">Rules Highlights</a>
