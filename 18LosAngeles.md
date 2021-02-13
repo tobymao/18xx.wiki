@@ -5,6 +5,7 @@
 [Variants and Optional Rules](#variants)   
 [Implementation Notes](#implementation-notes)  
 [Open Issues](#open-issues)  
+[Map and Market](#map-market)
 
 ***
 
@@ -37,3 +38,6 @@ Variants and optional rules may be selected when creating a game (with reference
 # <a name="open-issues">Open Issues</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18+Los+Angeles)
 
+# <a name="map-market">Map and Market</a>  
+![18 Los Angeles Map](https://18xx.games/map/18%20Los%20Angeles)
+![18 Los Angeles Market](https://18xx.games/market/18%20Los%20Angeles)
