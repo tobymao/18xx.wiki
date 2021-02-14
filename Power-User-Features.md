@@ -1,5 +1,5 @@
 ## <a name="hotkeys">Hotkeys</a>
-History
+### History
 - [←] previous action
 - [→] next action
 - [PageUp/fn + ↑] jump to beginning of round/previous round
@@ -7,7 +7,9 @@ History
 - [Home/fn + ←] jump to beginning of game
 - [End/fn + →] jump to end of game
 
-Tabs
+### Tabs
+
+_Typing the tab's letter when already on the tab brings the interface back to the "Game" tab. This facilitates a "quick look" feature. For example, type "m" two times to see the Map and toggle back to the Game tab._
 - [G]ame
 - [E]ntities
 - [M]ap
@@ -17,7 +19,7 @@ Tabs
 - [S]preadsheet
 - T[o]ols
 
-Chat
+### Chat
 - [c] chat
 - [esc] exit chat
 
