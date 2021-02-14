@@ -1,12 +1,18 @@
+# Table of Contents
+
 Welcome to the 18xx.games wiki!
 
-Resources
+[Resources](#resources)   
+[Games](#games)   
+[Developers](#developers)   
+
+# <a name="resources">Resources</a>
 * [[Power User Features]]
 * [[FAQ]]
 * [[18xx Online Communities, Media, and Resources]] 
 * [[Common Rule Interpretations]]
 
-Games Implemented on 18xx.games
+# <a name="games">Games</a>
 * [[1817]] & [[1817NA]] & [[1817WO]]
 * [[1824]]
 * [[1828.Games]]
@@ -33,5 +39,7 @@ Games Implemented on 18xx.games
 * [Harzbahn 1873](https://github.com/tobymao/18xx/wiki/Harzbahn-1873)
 
 ***
+
+# <a name="devlopers">Developers</a>
 
 * [[Developing For 18xx.games]]
