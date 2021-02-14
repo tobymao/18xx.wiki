@@ -19,7 +19,7 @@ _Typing the tab's letter when already on the tab brings the interface back to th
 - T[o]ols
 
 ### Chat
-- [c] chat
+- [c] activate chat input
 - [esc] exit chat
 
 ### Map
