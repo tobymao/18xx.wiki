@@ -1,0 +1,52 @@
+## <a name="hotkeys">Hotkeys</a>
+History
+- [←] previous action
+- [→] next action
+- [PageUp] jump to beginning of round/previous round
+- [PageDown] jump to next round
+- [⌘/Ctrl + ←] jump to beginning of game
+- [⌘/Ctrl + →] jump to end of game
+
+Tabs
+- [G]ame
+- [E]ntities
+- [M]ap
+- Mar[K]et
+- [I]nfo
+- [T]iles
+- [S]preadsheet
+- T[O]ols
+
+Chat
+- [c] chat
+- [esc] exit chat
+
+## <a name="search">Search</a>
+**[PR is not reviewed yet. Things may change.]**
+
+Searchable columns:
+|Column|Examples|Weight|
+|---|---|---|
+|full title|18Chesapeake, 1849|A|
+|short title|Chesapeake, 49|A|
+|users|Francis, 1830-Lover|B|
+|description|open async game|C|
+|round|Stock Round|D|
+|turn|5|D|
+|optional rules|Short Squeeze, Modern Trains|D|
+
+All queries are _case insensitive_. Available operators are `&` [and], `|` [or] and `!` [not] as well as `()` for grouping and `:*` for trailing wildcards. It’s possible to limit search terms to specific columns/weights by using `term:ABCD` or in combination with wildcard: `term:*ABCD`. Stop words are ignored. [For more details cf. [Text Search Functions and Operators](https://www.postgresql.org/docs/13/functions-textsearch.html) and [Text Search Controls](https://www.postgresql.org/docs/13/textsearch-controls.html).]
+Simple search queries without any operators are expanded: `mik han` => `mik:* & han:*`. The input is updated accordingly.
+Results are sorted by last update (descending).
+
+Examples:
+* `Francis` is expanded to `francis:*` and finds games with `Francis` in the description or a user of that name, but also longer names or descriptions like `FrancisT`.
+* `frAncis:b` finds user `FranCis` (`:B` => weight B = users; no * => exact match)
+* `francis:BC` finds games with `Francis` in description _or_ users.
+* `60 Fran Tom stock 5` is expanded to `60:* & fran:* & tom:* & stock:* & 5:*` and would e.g. match 1860 games with Francis and Tom in Stock Round 5, but also a game of any title with description "ICE 606 Frankfurt Stockholm 5pm tomorrow". 
+`60:a & fran:*b & tom:*b & stock:d & 5:d` is more restrictive. This would also find the first game, but not the latter.
+* `ches:* & alice & bob & !(carol | eve)` would list 18Chesapeake games with users Alice and Bob without Carol or Eve. The same query would also match games of any title with the same cast of characters, but with a description of "we love Cheshire Cat!" or a third user named ChessMaster.
+* `ches:*a & !rails:a` would find 18Chesapeake games and reject 18Chesapeake: Off the Rails games.
+
+There’s no search for Hotseat Games (yet).
+If you encounter any bugs please ask on [Slack](https://18xxgames.slack.com/archives/CV3R3HPUZ) or [file an issue](https://github.com/tobymao/18xx/issues).
