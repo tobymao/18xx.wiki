@@ -43,3 +43,4 @@ Welcome to the 18xx.games wiki!
 # <a name="devlopers">Developers</a>
 
 * [[Developing For 18xx.games]]
+* [[Developing: FAQ]]
