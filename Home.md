@@ -7,8 +7,8 @@ Welcome to the 18xx.games wiki!
 [Developers](#developers)   
 
 # <a name="resources">Resources</a>
-* [[Power User Features]]
 * [[FAQ]]
+* [[Power User Features]]
 * [[18xx Online Communities, Media, and Resources]] 
 * [[Common Rule Interpretations]]
 
