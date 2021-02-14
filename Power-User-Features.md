@@ -4,8 +4,8 @@ History
 - [→] next action
 - [PageUp] jump to beginning of round/previous round
 - [PageDown] jump to next round
-- [fn/Ctrl + ←] jump to beginning of game
-- [fn/Ctrl + →] jump to end of game
+- [Home/fn + ←] jump to beginning of game
+- [End/fn + →] jump to end of game
 
 Tabs
 - [G]ame
