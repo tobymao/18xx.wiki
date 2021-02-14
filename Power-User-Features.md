@@ -11,11 +11,11 @@ Tabs
 - [G]ame
 - [E]ntities
 - [M]ap
-- Mar[K]et
+- Mar[k]et
 - [I]nfo
 - [T]iles
 - [S]preadsheet
-- T[O]ols
+- T[o]ols
 
 Chat
 - [c] chat
