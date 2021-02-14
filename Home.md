@@ -1,9 +1,9 @@
 Welcome to the 18xx.games wiki!
 
 Resources
-* [[Site Usage]]
+* [[Power User Features]]
 * [[FAQ]]
-* [[18xx Media/Resources]] 
+* [[18xx Online Communities, Media, and Resources]] 
 * [[Common Rule Interpretations]]
 
 Games Implemented on 18xx.games
