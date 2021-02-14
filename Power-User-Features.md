@@ -2,8 +2,8 @@
 History
 - [←] previous action
 - [→] next action
-- [PageUp] jump to beginning of round/previous round
-- [PageDown] jump to next round
+- [PageUp/fn + ↑] jump to beginning of round/previous round
+- [PageDown/fn + ↓] jump to next round
 - [Home/fn + ←] jump to beginning of game
 - [End/fn + →] jump to end of game
 
