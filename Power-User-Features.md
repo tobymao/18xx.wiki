@@ -8,7 +8,6 @@
 - [End/fn + →] jump to end of game
 
 ### Tabs
-
 _Typing the tab's letter when already on the tab brings the interface back to the "Game" tab. This facilitates a "quick look" feature. For example, type "m" two times to see the Map and toggle back to the Game tab._
 - [G]ame
 - [E]ntities
@@ -22,6 +21,11 @@ _Typing the tab's letter when already on the tab brings the interface back to th
 ### Chat
 - [c] chat
 - [esc] exit chat
+
+### Map
+- [-] zoom out
+- [0] reset zoom
+- [+] zoom in
 
 ## <a name="search">Search</a>
 **[PR is not reviewed yet. Things may change.]**
