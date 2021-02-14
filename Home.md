@@ -13,7 +13,9 @@ Welcome to the 18xx.games wiki!
 * [[Common Rule Interpretations]]
 
 # <a name="games">Games</a>
-* [[1817]] & [[1817NA]] & [[1817WO]]
+* [[1817]]
+* [[1817NA]]
+* [[1817WO]]
 * [[1824]]
 * [[1828.Games]]
 * [[1830]]
