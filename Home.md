@@ -1,7 +1,12 @@
-Welcome to the 18xx wiki!
+Welcome to the 18xx.games wiki!
 
+Resources
+* [[Site Usage]]
 * [[FAQ]]
-* [[Resources]]
+* [[18xx Media/Resources]] 
+* [[Common Rule Interpretations]]
+
+Games Implemented on 18xx.games
 * [[1817]] & [[1817NA]] & [[1817WO]]
 * [[1824]]
 * [[1828.Games]]
@@ -26,7 +31,6 @@ Welcome to the 18xx wiki!
 * [[18SJ]]
 * [[18TN]]
 * [Harzbahn 1873](https://github.com/tobymao/18xx/wiki/Harzbahn-1873)
-* [[Common Rule Interpretations]]
 
 ***
 
