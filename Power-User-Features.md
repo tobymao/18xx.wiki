@@ -2,10 +2,10 @@
 ### History
 - [←] previous action
 - [→] next action
-- [PageUp/fn + ↑] jump to beginning of round/previous round
-- [PageDown/fn + ↓] jump to next round
-- [Home/fn + ←] jump to beginning of game
-- [End/fn + →] jump to end of game
+- [PageUp / fn+↑] jump to beginning of round/previous round
+- [PageDown / fn+↓] jump to next round
+- [Home / fn+←] jump to beginning of game
+- [End / fn+→] jump to current action / end of game
 
 ### Tabs
 _Typing the tab's letter when already on the tab brings the interface back to the "Game" tab. This facilitates a "quick look" feature. For example, type "m" two times to see the Map and toggle back to the Game tab._
