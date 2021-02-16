@@ -1,4 +1,4 @@
-## <a name="hotkeys">Hotkeys & Shortcuts</a>
+## <a name="hotkeys">Hotkeys and Shortcuts</a>
 ### History
 - [←] previous action
 - [→] next action
