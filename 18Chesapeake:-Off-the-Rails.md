@@ -1,3 +1,3 @@
-18Chesapeake: Off the Rails is in alpha on 18xx.games.
+18Chesapeake: Off the Rails is in beta on 18xx.games.
 
 Wiki page coming soon.
