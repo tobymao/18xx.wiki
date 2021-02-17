@@ -1,5 +1,7 @@
 # Table of Contents
 
+18CO: Rock & Stock is in beta on 18xx.games.
+
 [General Information](#general-information)  
 [Implementation Notes](#implementation-notes)  
 [Rules Highlights](#rules-highlights)  
