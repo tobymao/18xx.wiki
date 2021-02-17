@@ -1,5 +1,7 @@
 # Table of Contents
 
+18Mag is in beta on 18xx.games.
+
 [General Information](#general-information)   
 [Rules Highlights](#rules-highlights)   
 [Rules Clarifications](#rules-clarifications)   
