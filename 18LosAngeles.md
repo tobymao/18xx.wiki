@@ -13,7 +13,7 @@
 * Self published  
 * Rules  
     * [1846 Rules](https://s3-us-west-2.amazonaws.com/gmtwebsiteassets/1846/1846-RULES-GMT.pdf)  
-    * [18 Los Angeles-specific Rules](https://drive.google.com/file/d/1I1G0ly8EpQyJ9hPCqItb2pZPERunKhwh/view)  
+    * [18 Los Angeles-specific Rules](https://drive.google.com/file/d/16di_KBlGYnmdAMvjl2ZiqvyeB7wTAJ_4/view?usp=sharing)  
 * [Map](https://18xx.games/map/18%20Los%20Angeles)  
 * [Tiles](https://18xx.games/tiles/18%20Los%20Angeles)
 * [Market](https://18xx.games/market/18%20Los%20Angeles)  
