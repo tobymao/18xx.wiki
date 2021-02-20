@@ -1,4 +1,5 @@
 ## <a name="hotkeys">Hotkeys and Shortcuts</a>
+At least on Firefox you need to click once to focus the game area for hotkeys to work ([details](https://github.com/tobymao/18xx/pull/3811#issue-572563297)).
 ### History
 - [←] previous action
 - [→] next action
