@@ -16,7 +16,7 @@ Welcome to the 18xx.games wiki!
 * [[1817]]
 * [[1817NA]]
 * [[1817WO]]
-* [[1824]]
+* [[1824]] (pre-alpha)
 * [[1828.Games]] (beta)
 * [[1830]] (alpha)
 * [[1836Jr-30]]
@@ -28,7 +28,7 @@ Welcome to the 18xx.games wiki!
 * [[1877]] (alpha)
 * [[1882]]
 * [[1889]]
-* [[1893]]
+* [[1893]] (pre-alpha)
 * [[18AL]]
 * [[18Chesapeake]]
 * [18Chesapeake: Off the Rails](https://github.com/tobymao/18xx/wiki/18Chesapeake:-Off-the-Rails) (beta)
@@ -39,7 +39,7 @@ Welcome to the 18xx.games wiki!
 * [[18Mag]] (beta)
 * [[18MEX]]
 * [[18MS]]
-* [[18SJ]] (alpha)
+* [[18SJ]] (alpha, prototype)
 * [[18TN]]
 * [Harzbahn 1873](https://github.com/tobymao/18xx/wiki/Harzbahn-1873)
 
