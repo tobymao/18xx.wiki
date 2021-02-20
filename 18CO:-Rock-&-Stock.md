@@ -18,7 +18,7 @@
 * [Map](https://18xx.games/map/18CO)  
 * [Tiles](https://18xx.games/tiles/18CO)
 * [Market](https://18xx.games/market/18CO) 
-* [BoardGameGeek](https://boardgamegeek.com/thread/1526930/18co-rock-stock-playtesting-files-available)
+* [BoardGameGeek](https://boardgamegeek.com/boardgame/327295/18co-rock-stock)
 
 # <a name="implementation-notes">Implementation Notes</a>  
 * 18CO is in **beta** and is available for play.
