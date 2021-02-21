@@ -20,6 +20,7 @@ _Typing the tab's letter when already on the tab brings the interface back to th
 - [T]iles
 - [S]preadsheet
 - T[o]ols
+- [A]sync
 
 ### Chat
 - [c] activate chat input
