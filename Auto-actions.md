@@ -11,5 +11,5 @@ Reasons why it'll disable itself:
 * Someone PARs a new corporation (and shares can be sold)
 * Someone sells any shares
 * Someone buys in an corporation where the presidency is unsecure (i.e. doesn't have 50%/60%)
-* Someone is buying in the corporation and there are shares available* that can make them the president.
+* Someone is buying in the corporation and there are shares available that can make them the president.
 (Please note this does not know the game specific rules to buy these shares such as 1849)
