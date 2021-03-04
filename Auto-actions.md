@@ -1,0 +1,15 @@
+## <a name="auto">Auto actions</a>
+
+Auto actions will try to operate in a fail-safe way as possible.
+
+This means that can be over-cautiously disable itself, it is intentional to ensure that the behaviour is as safe as possible.
+
+# Stock rounds:
+
+Reasons why it'll disable itself:
+* An unknown action was performed. These may be improved in future (1822 bid passes)
+* Someone PARs a new corporation (and shares can be sold)
+* Someone sells any shares
+* Someone buys in an corporation where the presidency is unsecure (i.e. doesn't have 50%/60%)
+* Someone is buying in the corporation and there are shares available* that can make them the president.
+(Please note this does not know the game specific rules to buy these shares such as 1849)
