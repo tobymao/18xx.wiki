@@ -7,7 +7,7 @@ This means that can be over-cautiously disable itself, it is intentional to ensu
 # Stock rounds:
 
 Reasons why it'll disable itself:
-* An unknown action was performed. These may be improved in future (1822 bid passes)
+* An action other than Buy, Sell or PAR was performed. These may be improved in future (1822 bid passes)
 * Someone PARs a new corporation (and shares can be sold)
 * Someone sells any shares
 * Someone buys in an corporation where the presidency is unsecure (i.e. doesn't have 50%/60%)
