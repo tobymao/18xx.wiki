@@ -7,9 +7,10 @@ This means that can be over-cautiously disable itself, it is intentional to ensu
 # Stock rounds:
 
 Reasons why it'll disable itself:
-* An action other than Buy, Sell or PAR was performed. These may be improved in future (1822 bid passes)
+* An action other than Buy, Sell, Shorts or PAR was performed. These may be improved in future (1822 bid passes)
 * Someone PARs a new corporation (and shares can be sold)
 * Someone sells any shares
+* Someone shorts a share
 * Someone buys in an corporation where the presidency is unsecure (i.e. doesn't have 50%/60%)
 * Someone is buying in the corporation and there there is one share they could buy that would make them the president.
 (Please note this does not know the game specific rules to buy these shares such as 1849)
