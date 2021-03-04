@@ -1,10 +1,11 @@
 ## <a name="auto">Auto actions</a>
 
-Auto actions will try to operate in a fail-safe way as possible.
-
-This means that can be over-cautiously disable itself, it is intentional to ensure that the behaviour is as safe as possible.
 
 # Stock rounds:
+
+On the Buy and Passes there is shenanigan protection built in.
+This will try to operate in a fail-safe way as possible. This means that can be over-cautiously disable itself, it is intentional to ensure that the behaviour is as safe as possible.
+
 
 Reasons why it'll disable itself:
 * An action other than Buy, Sell, Shorts or PAR was performed. These may be improved in future (1822 bid passes)
