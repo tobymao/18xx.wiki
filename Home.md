@@ -16,6 +16,7 @@ Welcome to the 18xx.games wiki!
 * [[1817]]
 * [[1817NA]]
 * [[1817WO]]
+* [[1822]] (alpha)
 * [[1824]] (pre-alpha)
 * [[1828.Games]] (beta)
 * [[1830]] (beta)
