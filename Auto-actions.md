@@ -15,3 +15,5 @@ Reasons why it'll disable itself:
 * Someone buys in an corporation where the presidency is unsecure (i.e. doesn't have 50%/60%)
 * Someone is buying in the corporation you're buying in and there there is one share they could buy that would make them the president.
 (Please note this does not know the game specific rules to buy these shares such as 1849)
+
+WARNING: The code ignores 1822 bid passes at present, don't activate it.
