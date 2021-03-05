@@ -9,6 +9,7 @@ Welcome to the 18xx.games wiki!
 # <a name="resources">Resources</a>
 * [[FAQ]]
 * [[Power User Features]]
+* [[Auto actions]]
 * [[18xx Online Communities, Media, and Resources]]
 * [[Common Rule Interpretations]]
 
