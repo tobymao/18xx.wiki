@@ -14,5 +14,3 @@ Auto actions will disable themselves if:
 * Someone buys in an corporation where the presidency is not secure (i.e., doesn't have 50%/60%)
 * Someone is buying in the corporation you're buying in and they could become the president with one more buy action.
 * 1822: Someone out bids you
-
-WARNING: The code ignores 1822 bid passes at present; don't activate it.
