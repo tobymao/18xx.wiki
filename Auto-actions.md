@@ -12,6 +12,6 @@ Auto actions will disable themselves if:
 * Someone sells any shares
 * Someone shorts a share
 * Someone buys in an corporation where the presidency is not secure (i.e., doesn't have 50%/60%)
-* Someone is buying in the corporation you're buying in and they could become the president with one more buy action.
-* 1849: The 20% Last share is purchasable of any corporation
-* 1822: Someone out bids you
+* Someone is buying in the corporation you're buying in and they could become the president with one more buy action
+* 1849: The 20% last share of any corporation is purchasable
+* 1822: Someone outbids you
