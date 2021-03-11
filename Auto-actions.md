@@ -15,3 +15,4 @@ Auto actions will disable themselves if:
 * Someone is buying in the corporation you're buying in and they could become the president with one more buy action
 * 1849: The 20% last share of any corporation is purchasable
 * 1822: Someone outbids you
+* It is the end of the round in which they are turned on. 
