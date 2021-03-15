@@ -18,7 +18,7 @@
 * [Publisher Page](https://www.lonny.at/games/18magyarorsz%C3%A1g/)
 * [Rules](https://www.lonny.at/app/download/10098693984/18Mag_rulesKS_Jan21.pdf) 
 * [Map](https://18xx.games/map/18Mag)  
-* [Tiles](https://18xx.games/tiles/18Mag)
+* [Tiles](https://18xx.games/tiles/18Mag/all)
 * [Market](https://18xx.games/market/18Mag)  
 * [BoardGameGeek](https://boardgamegeek.com/boardgame/325191/18mag-hungarian-railway-history)
 
