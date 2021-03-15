@@ -11,7 +11,7 @@
 * Published by [All-Aboard Games](https://all-aboardgames.com/)  
 * [Rules](https://www.dropbox.com/s/x0dsehrxqr1tl6w/18Chesapeake_Rules.pdf)  
 * [Map](https://18xx.games/map/18Chesapeake)  
-* [Tiles](https://18xx.games/tiles/18Chesapeake)
+* [Tiles](https://18xx.games/tiles/18Chesapeake/all)
 * [Market](https://18xx.games/market/18Chesapeake) 
 * [BoardGameGeek](https://boardgamegeek.com/boardgame/253608/18chesapeake)  
 
