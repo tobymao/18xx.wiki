@@ -16,7 +16,7 @@
 * Location: Colorado, USA
 * [Rules](https://drive.google.com/open?id=0B3lRHMrbLMG_eEp4elBZZ0toYnM)  
 * [Map](https://18xx.games/map/18CO)  
-* [Tiles](https://18xx.games/tiles/18CO)
+* [Tiles](https://18xx.games/tiles/18CO/all)
 * [Market](https://18xx.games/market/18CO) 
 * [BoardGameGeek](https://boardgamegeek.com/boardgame/327295/18co-rock-stock)
 
