@@ -2,10 +2,10 @@
 
 Welcome to the 18xx.games wiki!
 
-[Resources](#resources)
-[Caveats](#caveats)     
+[Resources](#resources)     
 [Games](#games)   
-[Developers](#developers)   
+[Developers](#developers)    
+[Caveats](#caveats)     
 
 # <a name="resources">Resources</a>
 * [[FAQ]]
@@ -14,11 +14,6 @@ Welcome to the 18xx.games wiki!
 * [[18xx Online Communities, Media, and Resources]]
 * [[Common Rule Interpretations]]
 
-# <a name="caveats">Caveats</a>
-In come cases it may be possible to play in ways that violate the rules. Players should be aware of these cases and check their actions to confirm that they are legal. A few examples:
-* Track loops may not be recognized as traversing the same track twice, so that it may be possible to illegally place a tile by extending the loop with track that is unreachable. In [the example](https://github.com/tobymao/18xx/issues/4287) below from 18Chesapeake, the loop running J4 > I3 > H2 > G1 > F2 > G3 > H4  > H2 > I3 (gray arrows) makes it possible for the C&A to extend from I3 into I5 (e.g., with tile 4, rotation 0) even though that hex is not reachable.
-
-  <img src="https://user-images.githubusercontent.com/757327/111218198-cde2e400-85ac-11eb-8538-8cf6dceabdb1.png" width=400>
 
 # <a name="games">Games</a>
 * [[1817]]
@@ -58,3 +53,9 @@ In come cases it may be possible to play in ways that violate the rules. Players
 
 * [[Developing for 18xx.games]]
 * [[Developing FAQ]]
+
+# <a name="caveats">Caveats</a>
+In come cases it may be possible to play in ways that violate the rules. Players should be aware of these cases and check their actions to confirm that they are legal. A few examples:
+* Track loops may not be recognized as traversing the same track twice, so that it may be possible to illegally place a tile by extending the loop with track that is unreachable. In [the example](https://github.com/tobymao/18xx/issues/4287) below from 18Chesapeake, the loop running J4 > I3 > H2 > G1 > F2 > G3 > H4  > H2 > I3 (gray arrows) makes it possible for the C&A to extend from I3 into I5 (e.g., with tile 4, rotation 0) even though that hex is not reachable.
+
+  <img src="https://user-images.githubusercontent.com/757327/111218198-cde2e400-85ac-11eb-8538-8cf6dceabdb1.png" width=400>
