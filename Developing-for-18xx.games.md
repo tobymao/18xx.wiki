@@ -6,10 +6,10 @@ Set up your development environment using the information in [DEVELOPMENT.md](ht
 Source of JSON for new games: [18xx-maker](https://github.com/18xx-maker/games/find/master)
 
 Directory structure
-meta.rb - Metadata, player count etc
-game.rb - Main game code
-map.rb - Tiles and maps constants needed for the game (just constants)
-entities.rb - Corporations and companies needed for the game (just constants)
+* meta.rb - Metadata, player count etc
+* game.rb - Main game code
+* map.rb - Tiles and maps constants needed for the game (just constants)
+* entities.rb - Corporations and companies needed for the game (just constants)
 
 ### Developing on Windows
 
