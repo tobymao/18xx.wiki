@@ -16,9 +16,9 @@
 * Location: Harz Mountains (in Germany)
 * [Rules](https://www.dropbox.com/s/zvsl1fpt57wdh72/1873%20rules%20R7.pdf?dl=0)
 * [Player's Guide](https://www.dropbox.com/s/jy3tm8rt5vwdk1o/1873%20Players%20Guide%20R6.pdf?dl=0)  
-* [Map](https://18xx.games/map/1873)  
-* [Tiles](https://18xx.games/tiles/1873/all)
-* [Market](https://18xx.games/market/1873) 
+* [Map](https://18xx.games/map/Harzbahn)  
+* [Tiles](https://18xx.games/tiles/Harzbahn/all)
+* [Market](https://18xx.games/market/Harzbahn) 
 * [BoardGameGeek](https://boardgamegeek.com/boardgame/28944/harzbahn-1873)
 
 # <a name="rules-highlights">Rules Highlights</a>
