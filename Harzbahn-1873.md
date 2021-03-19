@@ -16,9 +16,9 @@
 * Location: Harz Mountains (in Germany)
 * [Rules](https://boardgamegeek.com/thread/2602329/2021-edition-rules-review)
 * [Player's Guide](https://boardgamegeek.com/thread/2602329/2021-edition-rules-review)  
-* [Map](https://18xx.games/map/Harzbahn)  
-* [Tiles](https://18xx.games/tiles/Harzbahn/all)
-* [Market](https://18xx.games/market/Harzbahn) 
+* [Map](https://18xx.games/map/1873)  
+* [Tiles](https://18xx.games/tiles/1873/all)
+* [Market](https://18xx.games/market/1873) 
 * [BoardGameGeek](https://boardgamegeek.com/boardgame/28944/harzbahn-1873)
 
 # <a name="rules-highlights">Rules Highlights</a>
