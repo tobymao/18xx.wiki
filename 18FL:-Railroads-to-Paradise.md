@@ -19,7 +19,7 @@
 
 
 # <a name="implementation-notes">Implementation Notes</a>  
-* [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18FL)
 * The following rule is not enforced by the site; it is up to the players to enforce it: _7.2.1: Tiles may not be placed or upgraded in such a fashion as to preclude any Corporation that has not yet operated from creating a legal route using available tiles and upgrades_
+* [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18FL)
 
 
