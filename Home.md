@@ -38,6 +38,7 @@ Welcome to the 18xx.games wiki!
 * [18Chesapeake: Off the Rails](https://github.com/tobymao/18xx/wiki/18Chesapeake:-Off-the-Rails) (beta)
 * [18CO: Rock & Stock](https://github.com/tobymao/18xx/wiki/18CO:-Rock-&-Stock)
 * [[18CZ]] (alpha)
+* [[18FL]] (alpha)
 * [[18GA]]
 * [[18Ireland]] (prealpha)
 * [[18LosAngeles]]
