@@ -13,7 +13,7 @@
 
 # <a name="general-information">General Information</a>
 * Designed by Leonhard (Lonny) Orgler
-* 1-6 Players (3-6 currently implemented)
+* 1-6 Players (2-6 currently implemented)
 * Location: Hungary
 * [Publisher Page](https://www.lonny.at/games/18magyarorsz%C3%A1g/)
 * [Rules](https://www.lonny.at/app/download/10098693984/18Mag_rulesKS_Jan21.pdf) 
