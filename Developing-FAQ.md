@@ -3,6 +3,7 @@
 docker-compose exec rack rspec spec/lib/x_spec.rb -e 'desc'
 docker-compose exec rack rspec spec/lib/x_spec.rb:5:10
 docker-compose exec rack rspec spec/lib/x_spec.rb:134
+docker-compose exec rack rspec --only-failures
 ```
 
 More RSpec CLI documentation: https://relishapp.com/rspec/rspec-core/docs/command-line
