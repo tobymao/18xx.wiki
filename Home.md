@@ -21,11 +21,11 @@ Welcome to the 18xx.games wiki!
 * [[1817WO]]
 * [[1822]] (alpha)
 * [[1824]] (pre-alpha)
-* [[1828.Games]] (beta)
+* [[1828.Games]]
 * [[1830]] (beta)
 * [[1836Jr-30]]
 * [[1846]]
-* [[1849]] (beta)
+* [[1849]]
 * [[1860]]
 * [[1861]]
 * [[1867]]
@@ -36,19 +36,19 @@ Welcome to the 18xx.games wiki!
 * [[1893]] (pre-alpha)
 * [[18AL]]
 * [[18Chesapeake]]
-* [18Chesapeake: Off the Rails](https://github.com/tobymao/18xx/wiki/18Chesapeake:-Off-the-Rails) (beta)
+* [18Chesapeake: Off the Rails](https://github.com/tobymao/18xx/wiki/18Chesapeake:-Off-the-Rails)
 * [18CO: Rock & Stock](https://github.com/tobymao/18xx/wiki/18CO:-Rock-&-Stock)
-* [[18CZ]] (alpha)
+* [[18CZ]] (beta)
 * [[18FL]] (alpha)
 * [[18GA]]
-* [[18Ireland]] (prealpha)
+* [[18Ireland]] (pre-alpha)
 * [[18LosAngeles]]
 * [[18Mag]] (beta)
 * [[18MEX]]
 * [[18MS]]
 * [[18SJ]] (alpha, prototype)
 * [[18TN]]
-* [Harzbahn 1873](https://github.com/tobymao/18xx/wiki/Harzbahn-1873)
+* [Harzbahn 1873](https://github.com/tobymao/18xx/wiki/Harzbahn-1873) (alpha)
 
 ***
 
