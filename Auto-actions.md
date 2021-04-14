@@ -8,7 +8,7 @@ They will try to operate in a fail-safe way as possible. This means that they ca
 
 Auto actions will disable themselves if:
 * An action other than Buy, Sell, Short or Par is performed. These may be improved in future (e.g., 1822 bid passes)
-* Someone pars a new corporation (and shares can be sold)
+* Someone pars a new corporation (and it is currently legal for shares in that corporation to be sold by players)
 * Someone sells any shares
 * Someone shorts a share
 * Someone buys in an corporation where the presidency is not secure (i.e., doesn't have 50%/60%)
