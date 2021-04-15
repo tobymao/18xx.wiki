@@ -17,6 +17,7 @@ Welcome to the 18xx.games wiki!
 
 # <a name="games">Games</a>
 * [[1817]]
+* [[1817DE]]
 * [[1817NA]]
 * [[1817WO]]
 * [[1822]] (alpha)
