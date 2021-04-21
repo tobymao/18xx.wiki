@@ -18,10 +18,10 @@ Auto actions will disable themselves if:
 * 1822: Someone outbids you
 * It is the end of the round in which they are turned on. 
 
-Note that auto actions are canceled if a triggering event occurred since your last action. Thus, for exmaple:
+Note that auto actions are canceled if a triggering event occurred since your last action. Thus, for example:
 
 * Sally buys a share of stock.
 * George sells a share and buys another.
-* After George's action, Sally sets auto-pass.
+* Sally sets auto-pass.
 
 When Sally's next turn comes up, the auto-pass is canceled due to George's stock sale - even though Sally set the auto-pass after George's action.
