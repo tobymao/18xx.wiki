@@ -1,6 +1,3 @@
-## <a name="auto">Auto actions</a>
-
-
 # Stock rounds:
 
 Auto Buy and Auto Pass have shenanigan protection built in.
