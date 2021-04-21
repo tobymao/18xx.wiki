@@ -25,3 +25,7 @@ Note that auto actions are canceled if a triggering event occurred since your la
 * Sally sets auto-pass.
 
 When Sally's next turn comes up, the auto-pass is canceled due to George's stock sale - even though Sally set the auto-pass after George's action.
+
+# Merger and Acquisition Rounds
+
+_need text here_
