@@ -51,7 +51,7 @@
 * What games can I join?  
     * In general, games are listed as Private or Open. Please do not join private games but feel free to join any open game. If the description requests a certain number of moves per day, make sure you can keep up. If in doubt, make your own game with the description: “Open - My first online game” and members of the community will join knowing you might need some help or advice.  
 * Is there any etiquette for online play I should be aware of?  
-    * Stock Rounds can sometimes take awhile. If you know you are going to pass the remainder of the round or if you plan to buy x number of stocks in a company, you can announce it in the game’s chat and another player can complete your turn for you.  
+    * Stock Rounds can sometimes take awhile. Try to use the auto-actions so that you can speed up the stock rounds.
 * Why doesn't the site ask my permission when another player buys my company's train?
     * The site assumes that cross-purchases are agreed upon between players, and requires the purchaser to click through a dialogue stating "I have permission from the owner". If an accidental purchase occurs, please 'Undo' the action.
 
