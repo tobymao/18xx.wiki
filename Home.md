@@ -17,7 +17,6 @@ Welcome to the 18xx.games wiki!
 
 # <a name="games">Games</a>
 * [[1817]]
-* [[18DE]]
 * [[1817NA]]
 * [[1817WO]]
 * [[1822]] (alpha)
@@ -40,6 +39,7 @@ Welcome to the 18xx.games wiki!
 * [18Chesapeake: Off the Rails](https://github.com/tobymao/18xx/wiki/18Chesapeake:-Off-the-Rails)
 * [18CO: Rock & Stock](https://github.com/tobymao/18xx/wiki/18CO:-Rock-&-Stock)
 * [[18CZ]] (beta)
+* [[18DE]] (alpha)
 * [[18FL]] (alpha)
 * [[18GA]]
 * [[18Ireland]] (pre-alpha)
