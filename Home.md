@@ -50,6 +50,7 @@ Welcome to the 18xx.games wiki!
 * [[18SJ]] (alpha, prototype)
 * [[18TN]]
 * [Harzbahn 1873](https://github.com/tobymao/18xx/wiki/Harzbahn-1873) (alpha)
+* [[18ZOO]] (pre-alpha)
 
 ***
 
