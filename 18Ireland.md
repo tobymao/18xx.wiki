@@ -11,8 +11,12 @@
 
 # <a name="rules-clarifications">Rules Highlights</a>
 
+* Very limited amount of money
+* Hex trains
+* Downgraded trains on rusting
+* Aggressive mergers, merges are done via vote and can cause it to be merged against the presidents desire.
+* Narrow gauge provides bonuses, but cannot be run on. Please read Page 9 of the rules
 
 # <a name="implementation-notes">Implementation Notes</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18Ireland)
 * 5 share corporations are refered to as "minor", 10 share corporations are referred to as "major"
-* Due to the potential for laying the offboard at Londonderry at G-1, all hexes are moved down compared with the physical game by 1 to make it G0.
