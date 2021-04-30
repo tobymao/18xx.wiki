@@ -16,6 +16,7 @@
 * Very limited amount of money
 * Minor (technically 5 share) and Majors (10 share) corporations
 * Start of minors by auction
+* Selling only allow buys afterwards on that turn, not starting a new corporation
 * Minor is removed at end of stock round if no minor is setup
 * 60% ownership limit on minors, 70% on major. Both 50% in the bank.
 * Hex trains (number of boundaries crossed, so a 2H train can cover 3 tiles)
