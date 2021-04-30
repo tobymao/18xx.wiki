@@ -11,10 +11,16 @@
 
 # <a name="rules-clarifications">Rules Highlights</a>
 
+* Semi-Random selection of privates and minors
+* Part cap
 * Very limited amount of money
-* Hex trains
-* Downgraded trains on rusting
-* Aggressive mergers, merges are done via vote and can cause it to be merged against the presidents desire.
+* Minor (technically 5 share) and Majors (10 share) corporations
+* Start of minors by auction
+* Minor is removed at end of stock round if no minor is setup
+* 60% ownership limit on minors, 70% on major. Both 50% in the bank.
+* Hex trains (number of boundaries crossed, so a 2H train can cover 3 tiles)
+* Downgraded trains on rusting (2H's become 1H)
+* Aggressive mergers, mergers are done via vote and can cause it to be merged against the presidents desire.
 * Narrow gauge provides bonuses, but cannot be run on. Please read Page 9 of the rules
 
 # <a name="implementation-notes">Implementation Notes</a>  
