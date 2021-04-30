@@ -26,3 +26,4 @@
 # <a name="implementation-notes">Implementation Notes</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18Ireland)
 * 5 share corporations are refered to as "minor", 10 share corporations are referred to as "major"
+* Neither of the optional rules are implemented at present
