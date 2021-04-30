@@ -19,7 +19,7 @@ Welcome to the 18xx.games wiki!
 * [[1817]]
 * [[1817NA]]
 * [[1817WO]]
-* [[1822]] (alpha)
+* [[1822]] (beta)
 * [[1824]] (pre-alpha)
 * [[1828.Games]]
 * [[1830]] (beta)
@@ -42,7 +42,7 @@ Welcome to the 18xx.games wiki!
 * [[18DE]] (alpha)
 * [[18FL]] (alpha)
 * [[18GA]]
-* [[18Ireland]] (pre-alpha)
+* [[18Ireland]] (-alpha)
 * [[18LosAngeles]]
 * [[18Mag]] (beta)
 * [[18MEX]]
