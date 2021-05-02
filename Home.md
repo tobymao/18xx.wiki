@@ -28,6 +28,7 @@ Welcome to the 18xx.games wiki!
 * [[1849]]
 * [[1860]]
 * [[1861]]
+* [[1862]] (pre-alpha)
 * [[1867]]
 * [[1870]] (alpha)
 * [[1877]] (alpha)
