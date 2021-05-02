@@ -45,7 +45,7 @@ Welcome to the 18xx.games wiki!
 * [[18GA]]
 * [[18Ireland]] (-alpha)
 * [[18LosAngeles]]
-* [[18Mag]] (beta)
+* [[18Mag]]
 * [[18MEX]]
 * [[18MS]]
 * [[18SJ]] (alpha, prototype)
