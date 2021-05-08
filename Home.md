@@ -13,6 +13,7 @@ Welcome to the 18xx.games wiki!
 * [[Auto actions]]
 * [[18xx Online Communities, Media, and Resources]]
 * [[Common Rule Interpretations]]
+* [[Notifications]]
 
 
 # <a name="games">Games</a>
