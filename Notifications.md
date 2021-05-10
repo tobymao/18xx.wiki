@@ -2,6 +2,10 @@ We support Email and Slack/Discord notifications. If you want another service ad
 
 The default webhook notification service is the 18xx games slack in the channel #18xxgamesnotifications. You can add a custom webhook URL if you want the notifications to be sent to your own slack or discord server. You need to enter your user id which is not your display name. It is possible to setup your only private [Discord Server](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks).
 
+**DO NOT PUT IN YOUR DISPLAY NAME!**
+Slack User IDs look like U67A______
+Discord User IDs look like 63713_________
+
 For more info on how to get a Slack User Id check [here](https://www.workast.com/help/articles/61000165203/).
 
 For more info on how to get a Discord User Id check [here](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-). 
