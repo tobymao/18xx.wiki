@@ -5,6 +5,7 @@ The default webhook notification service is the 18xx games slack in the channel 
 **DO NOT PUT IN YOUR DISPLAY NAME!**
 
 Slack User IDs look like U67A______
+
 Discord User IDs look like 63713_________
 
 For more info on how to get a Slack User Id check [here](https://www.workast.com/help/articles/61000165203/).
