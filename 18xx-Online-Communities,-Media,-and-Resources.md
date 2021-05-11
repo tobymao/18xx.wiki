@@ -16,8 +16,10 @@
      * [#general 18xx discussion](https://18xxgames.slack.com/archives/C68J3MK2A)  
      * [#18xxgames discussion of 18xx.games](https://18xxgames.slack.com/archives/CV3R3HPUZ)  
      * [#18xxgamesdev development of 18xx.games](https://18xxgames.slack.com/archives/C012K0CNY5C)  
-* [18xx Discord](https://discord.gg/n45UM7n)  
-* [18xx on BoardGameGeek](https://boardgamegeek.com/boardgamefamily/19/series-18xx/forums/0)  
+* [18xx Discord](https://discord.gg/n45UM7n)
+* [Online 18xx Friends](https://discord.gg/Ydqy6DT) - very active Discord server
+* [18xx on BoardGameGeek](https://boardgamegeek.com/boardgamefamily/19/series-18xx/forums/0)
+* [18xx subreddit](https://www.reddit.com/r/18XX/)  
 
 # <a name="overviews">Overviews of 18xx</a>
 ### Videos
