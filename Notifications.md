@@ -13,3 +13,5 @@ For more info on how to get a Slack User Id check [here](https://www.workast.com
 For more info on how to get a Discord User Id check [here](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-). 
 
 Webhooks can only go to channels and not PM's so they are noisy. You can choose to mute a channel for all notifications except direct tags.
+
+![example inputs for Discord webhooks](https://user-images.githubusercontent.com/13439722/117834522-38c73900-b245-11eb-88c9-c8bbf0411d2b.png)
