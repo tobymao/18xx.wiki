@@ -14,4 +14,4 @@ For more info on how to get a Discord User Id check [here](https://support.disco
 
 Webhooks can only go to channels and not PM's so they are noisy. You can choose to mute a channel for all notifications except direct tags.
 
-![example inputs for Discord webhooks](https://user-images.githubusercontent.com/13439722/117834522-38c73900-b245-11eb-88c9-c8bbf0411d2b.png)
+![example inputs for Discord webhooks](https://user-images.githubusercontent.com/13439722/117835166-c3a83380-b245-11eb-9187-8e49db5a7e63.png)
