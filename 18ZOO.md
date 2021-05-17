@@ -7,7 +7,7 @@
 
 ***
 
-**This is still under development and has not yet reached alpha**
+**This is still under development and has not yet reached beta**
 
 # <a name="general-information">General Information</a>
 * Designed by Paolo Russo
