@@ -11,17 +11,17 @@
 
 # <a name="general-information">General Information</a>
 * Designed by Paolo Russo
+* Coded by Carlo Russo
 * [Rules](https://boardgamegeek.com/filepage/219443/complete-rules-layout-standard)  
 * [BoardGameGeek](https://boardgamegeek.com/boardgame/267907/18zoo)
 * [Map](https://18xx.games/map/18ZOO)
 * [Tiles](https://18xx.games/tiles/18ZOO/all)
 * [Market](https://18xx.games/market/18ZOO)  
-* [Compare 18ZOO to another 18xx](https://18xx.hcarver.com/?game_1=18ZOO#)
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
 
 **INITIAL DRAFT**
-* There is **not **a **initial bid** but it's a pass or buy private initial round, going anti-clockwise from last player to first player. Then game starts in the first SR, from the player with priority.
+* There is **not** a **initial bid** but it's a pass or buy private initial round, going anti-clockwise from last player to first player. Then game starts in the first SR, from the player with priority.
 
 **PRIVATES = POWERS**
 * They have a price between 1$ and 3$; you may sell them for a price from 0$ and their costs.
@@ -36,15 +36,15 @@
 **STOCK MARKET**
 Each cell of stock market has 3 values
 * **share value**
-* **threshold **to move forward
+* **threshold** to move forward
 * **revenue**
 
 ![Stock Board](https://cf.geekdo-images.com/KGlFUsaWc3P_4TQEUPGIWw__imagepage/img/l0dTWH1jFaO7v5IRFyBByoFsNnM=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6153038.png)
 
 i.e. the yellow cell with share value 6, has also a red 1 and a threshold of 100, it means that 
-* to buy or sell a **share **it **cost **6$N; 
+* to buy or sell a **share** it **cost** 6$N; 
 * to move one tick **forward** the company needs to collect a run of at least 100N.
-* if the company run and **divide **to the shareholder, each shares gets a 1$N; 
+* if the company run and **divide** to the shareholder, each shares gets a 1$N; 
 
 **PRESIDENT BONUS**: There is a **row with a blue color area** (the row 10-15 value): when you get revenue in that area there is a bonus for the president. _i.e. if revenue is 3$, each share gets 3$ and president 3$ more as bonus._
 
@@ -56,22 +56,22 @@ Almost everything is quantized in 25$ so you may not notice.
 The only thing detailed to the dollar is the run: when you run 100 you are running like other 18xx and then company distribute kind of 4-5$N. _Math is working I assure you._
 
 **FINANCIAL**
-* **Shares **in the **market **give 2$ to the company at the start of each OR.
-* Shares from the **market **can be **bought over the 80% **limit; _so it's possible to buy 4 shares the first SR and then sell 1 share, next SR buy 1 share more from IPO and then buy the last share from market and own 100%_.
-* When you **launch **a company you put immediately the home track if available; there are only 2 yellow of each type.
-* When in **green or brown phase**, you **launch **a company, you may put a green or brown track on the home straight away + 2/4 yellow tracks + treasury gets 5 or 10 $ bonus.
+* **Shares** in the **market** give 2$ to the company at the start of each OR.
+* Shares from the **market** can be **bought over the 80%** limit; _so it's possible to buy 4 shares the first SR and then sell 1 share, next SR buy 1 share more from IPO and then buy the last share from market and own 100%_.
+* When you **launch** a company you put immediately the home track if available; there are only 2 yellow of each type.
+* When in **green or brown phase**, you **launch** a company, you may put a green or brown track on the home straight away + 2/4 yellow tracks + treasury gets 5 or 10 $ bonus.
 * **Companies are sorted** from H1 to H8 and the first player can launch any company. The second player then can launch only a neighbour one, _i.e. first launch H3 then next can launch only H4 or H2._ Third and following players can only launch the next in line company, _i.e. after H3 and H4 you can launch only H5 then H6 and so…_
-* **ZOOTicket **are a growing value from 4 to 20 as illustrated in the timeline. So if you keep it till end a ZOOTicket values 20 final score.
+* **ZOOTicket** are a growing value from 4 to 20 as illustrated in the timeline. So if you keep it till end a ZOOTicket values 20 final score.
 * Anytime during a company turn you may **exchange a ZOOTicket** for the total amount and give part or entire to the company and keep the change. _i.e. in the 2nd OR of the 2nd SR you may exchange a ZOOTicket for 9$ and give to the company just how much need for that permanent train._
 
 **OPERATIONAL**
 * To move forward on the stock board a company should run at least the threshold. So it is important to have growing revenue, not maximum at all time.
-* **Villages **(water pond) are very important. They **don't count as a stop **for the trains, so you may run a 2T for 2 stops and all water pond, even after or before the stops (_i.e. run 3 water pond then 2 stations and 5 more water ponds_).
+* **Villages** (water pond) are very important. They **don't count as a stop** for the trains, so you may run a 2T for 2 stops and all water pond, even after or before the stops (_i.e. run 3 water pond then 2 stations and 5 more water ponds_).
 * Each **water pond gives 10 to the run** and 1$ into treasury.
 * Water pond **cannot be upgraded**, unless you use some power with illegal upgrades.
 * Y green tracks come in two kind, one station or two stations. So you may token fully a green Y tracks if you go there first.
 * A company can put two yellow tracks or a yellow and a upgrade, in any order.
-* [**BONUS1**] If a company in a OR buys **at least **one new train, it moves one tick forward.
+* [**BONUS1**] If a company in a OR buys **at least** one new train, it moves one tick forward.
 * [**BONUS2**] If a company in a OR buys a NEW PHASE train (first 3S, 4S, 5S, 4/2J) the company moves one tick forward.
 * 5S rust 3S, train rust can be dangerous and fast
 * 3S Long and 4S run once more after they are obsolete.
@@ -88,7 +88,7 @@ The only thing detailed to the dollar is the run: when you run 100 you are runni
 
 There are 1-8 companies in the game and it's possible to play with one only, or all eight of them, and change and create the map at will.
 
-The **implementation **on 18xx.games instead has only 6 standard MAPS called 
+The **implementation** on 18xx.games instead has only 6 standard MAPS called 
 * A-B-C with 5 families each, and 
 * D-E-F with 7 families each.
 
