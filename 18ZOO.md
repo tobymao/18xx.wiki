@@ -7,7 +7,7 @@
 
 ***
 
-**This is still under development and has not yet reached beta**
+**This is still under test (alpha) so games may be archived if new bugs are found**
 
 # <a name="general-information">General Information</a>
 * Designed by Paolo Russo
