@@ -98,3 +98,6 @@ The **implementation** on 18xx.games instead has only 6 standard MAPS called
 
 # <a name="known-problems">Known Problems</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18ZOO)
+* Name of many powers are changing to be aligned with the manual: https://github.com/tobymao/18xx/pull/5355
+* Selecting more than a single map crash the game - fix in progress (using the game variants, like 1822)
+* 5 players game is broken, fix in progress
