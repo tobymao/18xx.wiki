@@ -1,6 +1,6 @@
 # Table of Contents
 
-[General Information](#general-information)   
+[General Information](#general-information)    
 [Rules Clarifications](#rules-clarifications)   
 [Implementation Notes](#implementation-notes)   
 [Known Problems](#known-problems)   
@@ -10,30 +10,35 @@
 **This is still under test (alpha) so games may be archived if new bugs are found**
 
 # <a name="general-information">General Information</a>
-* Designed by Paolo Russo
-* Coded by Carlo Russo
+* Designed by Paolo Russo, implemented by Carlo Russo
 * [Rules](https://boardgamegeek.com/filepage/219443/complete-rules-layout-standard)  
-* [BoardGameGeek](https://boardgamegeek.com/boardgame/267907/18zoo)
-* [Map](https://18xx.games/map/18ZOO)
+* [BoardGameGeek page](https://boardgamegeek.com/boardgame/267907/18zoo)
 * [Tiles](https://18xx.games/tiles/18ZOO/all)
-* [Market](https://18xx.games/market/18ZOO)  
+* [Stock Market](https://boardgamegeek.com/image/6153038/18zoo)  
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
 
-**INITIAL DRAFT**
+You will find 18ZOO familiar and at the same time revolutionary - it has many different _ideas_ compared to a more typical 18xx game, such as 1846. Please read the rules.    
+_It is like a distant grandson of 1860 and 1846, with some relative in the mix from 18CZ, 18AL and 1849._
+
+### MONEY   
+The monetary system of 18ZOO is made of quantity of 25$, so when you get/spend/have 1$N it's equivalent to a 25bills of a normal 18xx game. 
+Almost everything is quantized in 25$ so you won't notice playing the game. The only thing detailed to the dollar is the run: when you run 100 you are running like other 18xx and then company distribute kind of 4-5$N. _Math is working I assure you._
+
+### INITIAL DRAFT
 * There is **not** a **initial bid** but it's a pass or buy private initial round, going anti-clockwise from last player to first player. Then game starts in the first SR, from the player with priority.
 
-**PRIVATES = POWERS**
+### PRIVATES = POWERS
 * They have a price between 1$ and 3$; you may sell them for a price from 0$ and their costs.
 * There are 20 powers in the game, 4 appears in the initial draft; 4 more in each SR, so a total of 16 powers in the game. **Future powers** are shown in advance (**cannot purchase them yet**), and they are available in the following SR.
 * Players or companies may **own maximum 3 POWERS at any time**, so you need to sell them or use them in order to acquire more.
 
-**COMPANIES**
+### COMPANIES
 * Only the HOME of the three 2 tokens companies (**GIRAFFES, TIGERS and BROWN BEARS**) can be upgraded till **gray**; other HOMEs go up to the brown.
 * Share are 20% type of share, so 5 shares per company.
 * There is **a reserved share** for each company, the sixth one, that appears only in the **third SR**.
 
-**STOCK MARKET**
+### STOCK MARKET
 Each cell of stock market has 3 values
 * **share value**
 * **threshold** to move forward
@@ -49,13 +54,7 @@ i.e. the yellow cell with share value 6, has also a red 1 and a threshold of 100
 **PRESIDENT BONUS**: There is a **row with a blue color area** (the row 10-15 value): when you get revenue in that area there is a bonus for the president. _i.e. if revenue is 3$, each share gets 3$ and president 3$ more as bonus._
 
 
-**MONEY**
-
-The game is played with quantity of 25 pieces, so when you have or spend or get 1$N it's like a 25bills in a normal 18xx game. 
-Almost everything is quantized in 25$ so you may not notice.
-The only thing detailed to the dollar is the run: when you run 100 you are running like other 18xx and then company distribute kind of 4-5$N. _Math is working I assure you._
-
-**FINANCIAL**
+### FINANCIAL HIGHLIGHTS
 * **Shares** in the **market** give 2$ to the company at the start of each OR.
 * Shares from the **market** can be **bought over the 80%** limit; _so it's possible to buy 4 shares the first SR and then sell 1 share, next SR buy 1 share more from IPO and then buy the last share from market and own 100%_.
 * When you **launch** a company you put immediately the home track if available; there are only 2 yellow of each type.
@@ -64,7 +63,7 @@ The only thing detailed to the dollar is the run: when you run 100 you are runni
 * **ZOOTicket** are a growing value from 4 to 20 as illustrated in the timeline. So if you keep it till end a ZOOTicket values 20 final score.
 * Anytime during a company turn you may **exchange a ZOOTicket** for the total amount and give part or entire to the company and keep the change. _i.e. in the 2nd OR of the 2nd SR you may exchange a ZOOTicket for 9$ and give to the company just how much need for that permanent train._
 
-**OPERATIONAL**
+### OPERATIONAL HIGHLIGHTS
 * To move forward on the stock board a company should run at least the threshold. So it is important to have growing revenue, not maximum at all time.
 * **Villages** (water pond) are very important. They **don't count as a stop** for the trains, so you may run a 2T for 2 stops and all water pond, even after or before the stops (_i.e. run 3 water pond then 2 stations and 5 more water ponds_).
 * Each **water pond gives 10 to the run** and 1$ into treasury.
@@ -98,6 +97,4 @@ The **implementation** on 18xx.games instead has only 6 standard MAPS called
 
 # <a name="known-problems">Known Problems</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18ZOO)
-* Name of many powers are changing to be aligned with the manual: https://github.com/tobymao/18xx/pull/5355
-* Selecting more than a single map crash the game - fix in progress (using the game variants, like 1822)
-* 5 players game is broken, fix in progress
+* Name of many powers are changing to be aligned with the manual
