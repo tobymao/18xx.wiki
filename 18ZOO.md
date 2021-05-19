@@ -60,7 +60,7 @@ i.e. the yellow cell with share value 6, has also a red 1 and a threshold of 100
 * When you **launch** a company you put immediately the home track if available; there are only 2 yellow of each type.
 * When in **green or brown phase**, you **launch** a company, you may put a green or brown track on the home straight away + 2/4 yellow tracks + treasury gets 5 or 10 $ bonus.
 * **<a name="nearby">Companies are sorted</a>** from H1 to H8 and the first player can launch any company. The second player then can launch only a neighbour one, _i.e. if the first player opens H3 then only H4 or H2 are available._ The following players can only launch the next in line (like aring) company, _i.e. after H3 and H4 the player can only open H5, then H6 and so…_    
-![](https://cf.geekdo-images.com/5bDs4kj93XVnnMnYEFfZ7A__imagepage/img/KFy4nQdD3eHSavDwJ4ycUUzLmGo=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6179276.png)
+![](https://cf.geekdo-images.com/7F-Xu87eDJdfq0L8SXJCMw__imagepage/img/jvrQqIPAQbVYzUhVpurx3OPh-Nk=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6179339.png)
 * **ZOOTicket** are a growing value from 4 to 20 as illustrated in the timeline. So if you keep it till end a ZOOTicket values 20 final score.
 * Anytime during a company turn you may **exchange a ZOOTicket** for the total amount and give part or entire to the company and keep the change. _i.e. in the 2nd OR of the 2nd SR you may exchange a ZOOTicket for 9$ and give to the company just how much need for that permanent train._
 
