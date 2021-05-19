@@ -59,7 +59,7 @@ i.e. the yellow cell with share value 6, has also a red 1 and a threshold of 100
 * Shares from the **market** can be **bought over the 80%** limit; _so it's possible to buy 4 shares the first SR and then sell 1 share, next SR buy 1 share more from IPO and then buy the last share from market and own 100%_.
 * When you **launch** a company you put immediately the home track if available; there are only 2 yellow of each type.
 * When in **green or brown phase**, you **launch** a company, you may put a green or brown track on the home straight away + 2/4 yellow tracks + treasury gets 5 or 10 $ bonus.
-* **Companies are sorted** from H1 to H8 and the first player can launch any company. The second player then can launch only a neighbour one, _i.e. first launch H3 then next can launch only H4 or H2._ Third and following players can only launch the next in line company, _i.e. after H3 and H4 you can launch only H5 then H6 and so…_
+* **<a name="nearby">Companies are sorted</a>** from H1 to H8 and the first player can launch any company. The second player then can launch only a neighbour one, _i.e. first launch H3 then next can launch only H4 or H2._ Third and following players can only launch the next in line company, _i.e. after H3 and H4 you can launch only H5 then H6 and so…_
 * **ZOOTicket** are a growing value from 4 to 20 as illustrated in the timeline. So if you keep it till end a ZOOTicket values 20 final score.
 * Anytime during a company turn you may **exchange a ZOOTicket** for the total amount and give part or entire to the company and keep the change. _i.e. in the 2nd OR of the 2nd SR you may exchange a ZOOTicket for 9$ and give to the company just how much need for that permanent train._
 
