@@ -59,18 +59,25 @@ i.e. the yellow cell with share value 6, has also a red 1 and a threshold of 100
 * Shares from the **market** can be **bought over the 80%** limit; _so it's possible to buy 4 shares the first SR and then sell 1 share, next SR buy 1 share more from IPO and then buy the last share from market and own 100%_.
 * When you **launch** a company you put immediately the home track if available; there are only 2 yellow of each type.
 * When in **green or brown phase**, you **launch** a company, you may put a green or brown track on the home straight away + 2/4 yellow tracks + treasury gets 5 or 10 $ bonus.
-* **<a name="nearby">Companies are sorted</a>** from H1 to H8 and the first player can launch any company. The second player then can launch only a neighbour one, _i.e. if the first player opens H3 then only H4 or H2 are available._ The following players can only launch the next in line (like aring) company, _i.e. after H3 and H4 the player can only open H5, then H6 and so…_    
-![](https://cf.geekdo-images.com/7F-Xu87eDJdfq0L8SXJCMw__imagepage/img/jvrQqIPAQbVYzUhVpurx3OPh-Nk=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6179339.png)
 * **ZOOTicket** are a growing value from 4 to 20 as illustrated in the timeline. So if you keep it till end a ZOOTicket values 20 final score.
 * Anytime during a company turn you may **exchange a ZOOTicket** for the total amount and give part or entire to the company and keep the change. _i.e. in the 2nd OR of the 2nd SR you may exchange a ZOOTicket for 9$ and give to the company just how much need for that permanent train._
 
+_NEARBY FAMILY RULE is in place only with **2-4 players** - in a **5 players game** you can open any company in any order_
+* **<a name="nearby">Nearby Family Rule</a>**: Companies are sorted from H1 to H8 and the first player can launch any company. The second player then can launch only a neighbour one, _i.e. if the first player opens H3 then only H4 or H2 are available._ The following players can only launch the next in line (like aring) company, _i.e. after H3 and H4 the player can only open H5, then H6 and so…_    
+![](https://cf.geekdo-images.com/7F-Xu87eDJdfq0L8SXJCMw__imagepage/img/jvrQqIPAQbVYzUhVpurx3OPh-Nk=/fit-in/900x600/filters:no_upscale():strip_icc()/pic6179339.png)
+
 ### OPERATIONAL HIGHLIGHTS
-* To move forward on the stock board a company should run at least the threshold. So it is important to have growing revenue, not maximum at all time.
-* **Villages** (water pond) are very important. They **don't count as a stop** for the trains, so you may run a 2T for 2 stops and all water pond, even after or before the stops (_i.e. run 3 water pond then 2 stations and 5 more water ponds_).
+* **Villages** (water pond) play a special part in the game
+* Water ponds **don't count as a stop** for the trains, so you may run a 2T for 2 stops and all water pond you find in a route (_i.e. run 3 water pond then 2 stations and 5 more water ponds_).
 * Each **water pond gives 10 to the run** and 1$ into treasury.
+* Water ponds don't count for stops, so you need at least two STATIONs/OFFMAP stops to run a train.
+* It is possible to end a run on an O
 * Water pond **cannot be upgraded**, unless you use some power with illegal upgrades.
+
 * Y green tracks come in two kind, one station or two stations. So you may token fully a green Y tracks if you go there first.
 * A company can put two yellow tracks or a yellow and a upgrade, in any order.
+
+* To move forward on the stock board a company should run at least the threshold. So it is important to have growing revenue, not maximum at all time.
 * [**BONUS1**] If a company in a OR buys **at least** one new train, it moves one tick forward.
 * [**BONUS2**] If a company in a OR buys a NEW PHASE train (first 3S, 4S, 5S, 4/2J) the company moves one tick forward.
 * 5S rust 3S, train rust can be dangerous and fast
@@ -78,7 +85,7 @@ i.e. the yellow cell with share value 6, has also a red 1 and a threshold of 100
 
 # <a name="variants">Variants and Optional Rules</a>  
 
-**5 players VARIANT**
+**Games with 5 players - rules with changes**
 * only 2 ZOOTickets per player
 * no NEARBY FAMILY RULE: companies can be launched in any order
 
@@ -98,4 +105,4 @@ The **implementation** on 18xx.games instead has only 6 standard MAPS called
 
 # <a name="known-problems">Known Problems</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18ZOO)
-* Name of many powers are changing to be aligned with the manual
+* Some powers have some corners that need adjustment, _working on it_
