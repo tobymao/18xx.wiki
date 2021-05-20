@@ -89,6 +89,13 @@ _NEARBY FAMILY RULE is in place only with **2-4 players** - in a **5 players gam
 * only 2 ZOOTickets per player
 * no NEARBY FAMILY RULE: companies can be launched in any order
 
+**All powers visibile**   
+Since the start of the game it is known all powers that will be available on each SR
+
+**BASE 2/3**    
+* Base 2: Center map with ”less money”. The 3x3 hexagons (G7 G9 G11, H8 H10 H12, I7 I9 I11) are replaced with 4 mountains/hills
+* Base 3: Center map with ”more money”. The 3x3 hexagons (G7 G9 G11, H8 H10 H12, I7 I9 I11) are replaced with water and a Y station
+
 # <a name="implementation-notes">Implementation Notes</a>
 
 **NUMBER OF COMPANIES IN THE GAME**
