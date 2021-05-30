@@ -43,7 +43,7 @@ Welcome to the 18xx.games wiki!
 * [18CO: Rock & Stock](https://github.com/tobymao/18xx/wiki/18CO:-Rock-&-Stock)
 * [[18CZ]] (beta)
 * [[18DE]] (alpha)
-* [[18FL]] (alpha)
+* [[18FL]] (beta)
 * [[18GA]]
 * [[18Ireland]] (-alpha)
 * [[18LosAngeles]]
