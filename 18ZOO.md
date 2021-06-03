@@ -19,12 +19,14 @@
 * [Rules](https://boardgamegeek.com/filepage/219443/complete-rules-layout-standard)  
 * [BoardGameGeek page](https://boardgamegeek.com/boardgame/267907/18zoo)
 * [Tiles](https://18xx.games/tiles/18ZOO/all)
-* [Stock Market](https://boardgamegeek.com/image/6153038/18zoo)  
+* [Stock Market-bgg](https://boardgamegeek.com/image/6153038/18zoo)  
+* [Stock Market-wiki](#stockmarket)  
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
 
-You will find 18ZOO familiar and at the same time revolutionary - it has many different _ideas_ compared to a more typical 18xx game: _it's like 1860-lite_. 
-Please read the rules. 
+You will find 18ZOO familiar and at the same time revolutionary - it has many different _ideas_ compared to a typical 18xx game.   
+For the feeling let's say: _it's like 1860-lite_, _it's ridiculously fun_.    
+Please read the rules.    
 
 ### NUMBERS
 * **Game money** is called $N; each 1$N represents a 25$ of a standard 18xx, so it's like playing the game with only 25$ chips.
