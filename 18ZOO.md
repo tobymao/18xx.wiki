@@ -40,6 +40,7 @@ Please read the rules.
 ### PRIVATES
 * Privates are called **POWERS **- they are **superpowered**.
 * POWERS have a price between 1$ and 3$; you may sell them for a price **from 0$ and their face value**.
+* Companies can buy POWERS in any moment of their OR turn
 * There are 20 POWERS in the game: 4 available in the ISR, 4 more in each SR (3).
 * POWERS labeled FUTURE are available in following SR - they are shown in advance.
 * **3 MAX POWERS**: players or companies may **own maximum 3 POWERS at any time**, so you need to sell them or use them in order to acquire more.
@@ -57,6 +58,7 @@ Please read the rules.
 * **Shares** in the **market** give 2$N to the company at the start of each OR.
 
 ### IPO A COMPANY
+* Buy the President share and the company is operative next OR
 * When you **IPO** a company you put immediately the home track if available; there are only 2 yellow city track of each type.
 * When in **green or brown phase**, you **IPO** a company, you may put a green or brown track on the home straight away + 2/4 yellow tracks; and the company gets into the treasury 5/10 $ bonus.
 * Companies are IPOed in a strict order ([special mechanics](#nearby)): it is decided by the two first companies IPOed.
