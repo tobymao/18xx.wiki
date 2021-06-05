@@ -11,10 +11,10 @@ Welcome to the 18xx.games wiki!
 * [[FAQ]]
 * [[Power User Features]]
 * [[Auto actions]]
+* [[Auto Routing]]
 * [[18xx Online Communities, Media, and Resources]]
 * [[Common Rule Interpretations]]
 * [[Notifications]]
-* [[Auto Routing]]
 
 
 # <a name="games">Games</a>
