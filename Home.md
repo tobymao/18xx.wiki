@@ -14,6 +14,7 @@ Welcome to the 18xx.games wiki!
 * [[18xx Online Communities, Media, and Resources]]
 * [[Common Rule Interpretations]]
 * [[Notifications]]
+* [[Auto Routing]]
 
 
 # <a name="games">Games</a>
