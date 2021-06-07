@@ -142,7 +142,7 @@ The **implementation** on 18xx.games instead has only 6 standard MAPS called
 * HOLE is created as an out of map connection between two points, so sometime to choose the run you must click few times and select according to your will if you want the run to pass through and not to the offmap.
 * PATCH in theory let you run one only station and all water pond before and after (no limit), but for now it works only as a ONE STATION + ONE VILLAGE (water pond).
 
-### AUTOROUTE    
+**AUTOROUTE**      
 The code looks for the highest revenue, but in 18ZOO it's necessary to reach the current threshold. It means that an autoroute solution may be not the most efficient one - i.e. with a threshold of 200$N, you want to collect at least 200$N and maximum number of O (water ponds), since they give 1$N into the treasury.
 
 # <a name="known-problems">Known Problems</a>  
