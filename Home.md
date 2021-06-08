@@ -38,6 +38,7 @@ Welcome to the 18xx.games wiki!
 * [[1870]] (alpha)
 * [[1877]] (alpha)
 * [[1882]]
+* [[1888]] (pre-alpha, prototype)
 * [[1889]]
 * [[1893]] (pre-alpha)
 * [[18AL]]
