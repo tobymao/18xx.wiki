@@ -147,7 +147,5 @@ The code looks for the highest revenue, but in 18ZOO it's necessary to reach the
 
 # <a name="known-problems">Known Problems</a>  
 * PATCH is still creating some bug that will be corrected soon
-* HOLE let you run using twice the same R - even if forbidden per the rules
-* GRAY tiles are not yet locked to the three home GIRAFFES TIGERS and BROWN BEARS
 * DEBT when not enough money to buy a train is not working properly yet
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18ZOO)
