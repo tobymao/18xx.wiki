@@ -1,4 +1,18 @@
-We support Email and Slack/Discord notifications. If you want another service added please let us know in the 18xx games slack. You can enable notifications in the [user settings page](https://18xx.games/profile). If you choose None, you will get no notifications. If you choose email, you will only receive email. If you choose Webhooks, you will only receive email notifications when the game ends.
+We support Email and Slack/Discord notifications. If you want another service added please let us know in the 18xx games slack. You can enable notifications in the [user settings page](https://18xx.games/profile).
+
+No matter what you choose, you will receive an email notification at the end of each game.
+
+## None
+
+If you choose None, you will get no notifications.
+
+## Email
+
+If you choose email, you will only receive email notifications. These will not be sent if you have an active web browser tab open on the site (even if it's open on a device you are not currently using). This prevents people from getting hundreds of email notifications when playing live games or actively taking turns.
+
+## Webhooks
+
+If you choose webhook, you will receive notifications by either Slack or Discord.
 
 The default webhook notification service is the 18xx games slack in the channel #18xxgamesnotifications. You can add a custom webhook URL if you want the notifications to be sent to your own slack or discord server. You need to enter your user id which is not your display name. It is possible to setup your own private [Discord Server](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks).
 
