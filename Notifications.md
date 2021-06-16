@@ -1,4 +1,4 @@
-We support Email and Slack/Discord notifications. If you want another service added please let us know in the 18xx games Slack. You can enable notifications in the [user settings page](https://18xx.games/profile).
+We support email and Slack/Discord notifications. If you want another service added please let us know in the 18xx games Slack. You can enable notifications in the [user settings page](https://18xx.games/profile).
 
 No matter what you choose, you will receive an email notification at the end of each game.
 
