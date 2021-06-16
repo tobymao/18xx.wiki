@@ -14,7 +14,7 @@ If you choose Email, you will only receive email notifications. These will not b
 
 If you choose Webhook, you will receive notifications by either Slack or Discord.
 
-If you choose 18xx Slack your notifications will appear in the channel #18xxgamesnotifications on the [18xx Slack server(https://join.slack.com/t/18xxgames/shared_invite/zt-8ksy028m-CSZC~G5QtiFv60_jdqqulQ)].
+If you choose 18xx Slack your notifications will appear in the channel #18xxgamesnotifications on the [18xx Slack server](https://join.slack.com/t/18xxgames/shared_invite/zt-8ksy028m-CSZC~G5QtiFv60_jdqqulQ).
 
 If you choose Custom, you can add a custom webhook URL to have notifications sent to a different Slack or Discord server. _Where do you find/create the custom webhook URL?_ It is possible to setup your own private [Discord server](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks). _Presumably it is also possible to setup your own private Slack server?_
 
