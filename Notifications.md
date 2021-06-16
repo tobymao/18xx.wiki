@@ -20,7 +20,7 @@ If you choose Custom, you can add a custom webhook URL to have notifications sen
 
 You also need to enter your user id which is not your display name. **DO NOT PUT IN YOUR DISPLAY NAME!** Slack User IDs look like U67A______. Discord User IDs look like 63713_________. For more info on how to get a Slack User Id check [here](https://www.workast.com/help/articles/61000165203/). For more info on how to get a Discord User Id check [here](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-). 
 
-Webhooks can only go to channels and not to individuals via private or direct messages. PM's so they are noisy. You can choose to mute a channel for all notifications except direct tags.
+Webhooks can only go to channels and not to individuals via private or direct messages. You can choose to mute a channel for all notifications except direct tags if you don't want to be notified of other player's turns.
 
 Here is an example of a custom webhook that sends notifications to a Discord server:
 
