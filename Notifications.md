@@ -14,18 +14,12 @@ If you choose email, you will only receive email notifications. These will not b
 
 If you choose webhook, you will receive notifications by either Slack or Discord.
 
-The default webhook notification service is the 18xx games slack in the channel #18xxgamesnotifications. You can add a custom webhook URL if you want the notifications to be sent to your own slack or discord server. You need to enter your user id which is not your display name. It is possible to setup your own private [Discord Server](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks).
+The default webhook notification service is the 18xx games slack in the channel #18xxgamesnotifications.
 
-**DO NOT PUT IN YOUR DISPLAY NAME!**
+You can add a custom webhook URL if you want the notifications to be sent to your own Slack or Discord server. _Where do you find/create the custom webhook URL?_ It is possible to setup your own private [Discord Server](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks).
 
-Slack User IDs look like U67A______
+You also need to enter your user id which is not your display name. **DO NOT PUT IN YOUR DISPLAY NAME!** Slack User IDs look like U67A______. Discord User IDs look like 63713_________. For more info on how to get a Slack User Id check [here](https://www.workast.com/help/articles/61000165203/). For more info on how to get a Discord User Id check [here](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-). 
 
-Discord User IDs look like 63713_________
-
-For more info on how to get a Slack User Id check [here](https://www.workast.com/help/articles/61000165203/).
-
-For more info on how to get a Discord User Id check [here](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-). 
-
-Webhooks can only go to channels and not PM's so they are noisy. You can choose to mute a channel for all notifications except direct tags.
+Webhooks can only go to channels and not PM's so they are noisy. You can choose to mute a channel for all notifications except direct tags. _<---- What does this mean, in non-technical language?_
 
 ![example inputs for Discord webhooks](https://user-images.githubusercontent.com/13439722/117835166-c3a83380-b245-11eb-9187-8e49db5a7e63.png)
