@@ -12,15 +12,13 @@ If you choose Email, you will only receive email notifications. These will not b
 
 ## Webhook
 
-If you choose Webhook, you will receive notifications by either Slack or Discord. A webhook is a mechanism where the 18xx.games server sends messages to another server to notify it of something. In this case, when it is your turn, the 18xx.games server will tell a Discord or Slack server that something happened and you will be notified by the Discord or Slack server.
+If you choose Webhook, you will receive notifications by either Slack or Discord. A webhook is a mechanism where the 18xx.games server sends messages to another server to notify it of something. In this case, when it is your turn, the 18xx.games server will tell a Discord or Slack server that something happened and you will be notified by the Discord or Slack server. Webhooks are sent to channels and cannot be sent to individuals via private or direct messages. Slack and Discord channels can be set to only notify you when your username appears in a message, which will prevent you from being notified of other player's turns.
 
 If you choose 18xx Slack your notifications will appear in the channel #18xxgamesnotifications on the [18xx Slack server](https://join.slack.com/t/18xxgames/shared_invite/zt-8ksy028m-CSZC~G5QtiFv60_jdqqulQ).
 
 If you choose Custom, you can add a custom webhook URL to have notifications sent to a different Slack or Discord server.
 
 You also need to enter your user id which is not your display name. [Slack User IDs](https://www.workast.com/help/articles/61000165203/) look like U67A______. [Discord User IDs](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) look like 63713_________. **Do not enter your display name in the form!**
-
-Webhooks are sent to channels and cannot be sent to individuals via private or direct messages. Slack and Discord channels can be set to only notify you when your username appears in a message, which will prevent you from being notified of other player's turns.
 
 Here is an example of a custom webhook that sends notifications to a Discord server:
 
