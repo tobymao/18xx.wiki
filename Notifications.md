@@ -22,4 +22,6 @@ You also need to enter your user id which is not your display name. **DO NOT PUT
 
 Webhooks can only go to channels and not PM's so they are noisy. You can choose to mute a channel for all notifications except direct tags. _<---- What does this mean, in non-technical language?_
 
+Here is an example of a custom webhook that sends notifications to a Discord server:
+
 ![example inputs for Discord webhooks](https://user-images.githubusercontent.com/13439722/117835166-c3a83380-b245-11eb-9187-8e49db5a7e63.png)
