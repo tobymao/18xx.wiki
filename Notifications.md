@@ -12,7 +12,7 @@ If you choose Email, you will only receive email notifications. These will not b
 
 ## Webhook
 
-If you choose Webhook, you will receive notifications by either Slack or Discord. A webhook is a mechanism where the 18xx.games server sends messages to another server to notify it of something. In this case, when it is your turn, the 18xx.games server will tell a Discord or Slack that something happened and notify you _(how does it notify you?)_
+If you choose Webhook, you will receive notifications by either Slack or Discord. A webhook is a mechanism where the 18xx.games server sends messages to another server to notify it of something. In this case, when it is your turn, the 18xx.games server will tell a Discord or Slack server that something happened and notify you _(how does it notify you?)_
 
 If you choose 18xx Slack your notifications will appear in the channel #18xxgamesnotifications on the [18xx Slack server](https://join.slack.com/t/18xxgames/shared_invite/zt-8ksy028m-CSZC~G5QtiFv60_jdqqulQ).
 
