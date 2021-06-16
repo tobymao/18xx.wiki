@@ -18,7 +18,7 @@ If you choose 18xx Slack your notifications will appear in the channel #18xxgame
 
 If you choose Custom, you can add a custom webhook URL to have notifications sent to a different Slack or Discord server.
 
-You also need to enter your user id which is not your display name. [Slack User IDs](https://www.workast.com/help/articles/61000165203/) look like U67A______. [Discord User IDs](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) look like 63713_________. **Do not enter your display name in the form!**
+You also need to enter your Slack or Discord Webhook User ID which is not your display name. [Slack User IDs](https://www.workast.com/help/articles/61000165203/) look like U67A______. [Discord User IDs](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) look like 63713_________. **Do not enter your display name in the form!**
 
 Here is an example of a custom webhook that sends notifications to a Discord server:
 
