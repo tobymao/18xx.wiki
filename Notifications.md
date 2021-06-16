@@ -1,4 +1,4 @@
-We support Email and Slack/Discord notifications. If you want another service added please let us know in the 18xx games slack. You can enable notifications in the [user settings page](https://18xx.games/profile).
+We support Email and Slack/Discord notifications. If you want another service added please let us know in the 18xx games Slack. You can enable notifications in the [user settings page](https://18xx.games/profile).
 
 No matter what you choose, you will receive an email notification at the end of each game.
 
@@ -8,15 +8,15 @@ If you choose None, you will get no notifications.
 
 ## Email
 
-If you choose email, you will only receive email notifications. These will not be sent if you have an active web browser tab open on the site (even if it's open on a device you are not currently using). This prevents people from getting hundreds of email notifications when playing live games or actively taking turns.
+If you choose Email, you will only receive email notifications. These will not be sent if you have an active web browser tab open on the site (even if it's open on a device you are not currently using). This prevents people from getting hundreds of email notifications when playing live games or actively taking turns.
 
-## Webhooks
+## Webhook
 
-If you choose webhook, you will receive notifications by either Slack or Discord.
+If you choose Webhook, you will receive notifications by either Slack or Discord.
 
-The default webhook notification service is the 18xx games slack in the channel #18xxgamesnotifications.
+The default webhook notification service is the 18xx games Slack in the channel #18xxgamesnotifications.
 
-You can add a custom webhook URL if you want the notifications to be sent to your own Slack or Discord server. _Where do you find/create the custom webhook URL?_ It is possible to setup your own private [Discord Server](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks).
+You can add a custom webhook URL if you want the notifications to be sent to your own Slack or Discord server. _Where do you find/create the custom webhook URL?_ It is possible to setup your own private [Discord server](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks). _Presumably it is also possible to setup your own private Slack server._
 
 You also need to enter your user id which is not your display name. **DO NOT PUT IN YOUR DISPLAY NAME!** Slack User IDs look like U67A______. Discord User IDs look like 63713_________. For more info on how to get a Slack User Id check [here](https://www.workast.com/help/articles/61000165203/). For more info on how to get a Discord User Id check [here](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-). 
 
