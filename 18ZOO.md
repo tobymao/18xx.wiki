@@ -130,15 +130,18 @@ Since the start of the game it is known all powers that will be available on eac
 
 # <a name="implementation-notes">Implementation Notes</a>
 
-**NUMBER OF COMPANIES IN THE GAME**
+**FORCED PURCHASE**      
+The official rules are: _If the cash raised is still not sufficient, the player with the PARENTS Card sells Cards they own, one by one to raise the necessary funds - every single sale brings down the reputation by 1 row._
+To make it simpler to calculate the available liquidity, we implemented that it is possible to sell a group of shares as a block (forbidden by the rules) or each single share in any order.
 
+**NUMBER OF COMPANIES IN THE GAME**     
 There are 1-8 companies in the game and it's possible to play with one only, or all eight of them, and change and create the map at will.
 
 The **implementation** on 18xx.games instead has only 6 standard MAPS called 
 * A-B-C with 5 families each, and 
 * D-E-F with 7 families each.
 
-**POWERS**: some powers are slightly simplified to work on the platform
+**POWERS**: some powers are slightly simplified to work on the platform          
 * HOLE is created as an out of map connection between two points, so sometime to choose the run you must click few times and select according to your will if you want the run to pass through and not to the offmap.
 * PATCH in theory let you run one only station and all water pond before and after (no limit), but for now it works only as a ONE STATION + ONE VILLAGE (water pond).
 
@@ -147,5 +150,4 @@ The code looks for the highest revenue, but in 18ZOO it's necessary to reach the
 
 # <a name="known-problems">Known Problems</a>  
 * PATCH is still creating some bug that will be corrected soon
-* DEBT when not enough money to buy a train is not working properly yet
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18ZOO)
