@@ -24,7 +24,7 @@ Welcome to the 18xx.games wiki!
 * [[1822]] (beta)
 * [[1824]] (pre-alpha)
 * [[1828.Games]]
-* [[1830]] (beta)
+* [[1830]]
 * [[1836Jr-30]]
 * [[1836Jr-56]] (alpha)
 * [[1840]] (alpha)
@@ -33,14 +33,14 @@ Welcome to the 18xx.games wiki!
 * [[1856]] (alpha)
 * [[1860]]
 * [[1861]]
-* [[1862]] (alpha)
+* [[1862]] (beta)
 * [[1867]]
-* [[1870]] (alpha)
-* [[1877]] (alpha)
+* [[1870]]
+* [[1877]] (alpha, prototype)
 * [[1882]]
-* [[1888]] (pre-alpha, prototype)
+* [[1888]] (alpha, prototype)
 * [[1889]]
-* [[1893]] (pre-alpha)
+* [[1893]] (alpha)
 * [[18AL]]
 * [[18Chesapeake]]
 * [18Chesapeake: Off the Rails](https://github.com/tobymao/18xx/wiki/18Chesapeake:-Off-the-Rails)
@@ -49,7 +49,7 @@ Welcome to the 18xx.games wiki!
 * [[18DE]] (alpha)
 * [[18FL]] (beta)
 * [[18GA]]
-* [[18Ireland]] (-alpha)
+* [[18Ireland]] (alpha)
 * [[18LosAngeles]]
 * [[18Mag]]
 * [[18MEX]]
