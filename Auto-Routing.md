@@ -2,7 +2,7 @@
 
 When initially creating a game, enable `Auto Routing` under "Game Options". It is disabled by default.
 
-Click the new `Auto` button on the route selection step to attempt to find the highest-paying routes. This may cause the page to be unresponsive for a few seconds while routes are calculated.
+Click the new `Auto` button on the route selection step to attempt to find the highest-paying routes. This may cause the page to be unresponsive for a few seconds while routes are calculated. You may have to click "Wait for site to respond" if your browser pops up a warning.
 
 If you have already manually chosen routes for a train, those trains **will not** be autorouted
 
