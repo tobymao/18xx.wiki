@@ -1,7 +1,27 @@
-Auto routing is now implemented and working for most games (not 1860 or 1862). It is very expensive and is slow for games with Lawson track or a big open map.
+## Usage
 
-Auto routing is enabled per game and is default off. You click the Auto button when selected routes. It will use any prepopulated routes and fill in empty trains. This can drastically reduce computation.
+When initially creating a game, enable `Auto Routing` under "Game Options". It is disabled by default.
 
-The algorithm has a couple timeouts and limits so it shouldn't run for more than 20 seconds, meaning it won't always find the optimal route. In the future, we may add the ability for you toggle these settings.
+Click the new `Auto` button on the route selection step to attempt to find the highest-paying routes. This may cause the page to be unresponsive for a few seconds while routes are calculated.
 
-You can look at the progress of the auto router in the console.
+If you have already manually chosen routes for a train, those trains **will not** be autorouted
+
+If you'd like to start from scratch and recalculate all routes, click `Clear All` and then `Auto`.
+
+## Unsupported Games 
+
+Certain games do not currently support auto routing:
+* 1860
+* 1862
+
+## Performance
+
+Auto routing is calculated on your local computer (not the server), so performance will improve on a desktop versus a laptop, for example.
+
+Games with large maps and "Lawson" style track will take longer to calculate routes.
+
+The Auto Routing algorithm has time and resource limits, so it may not find an optimal set of routes for every situation.
+
+Choosing train routes manually will drastically speed up calculation, as the algorithm holds those routes constant and attempts to optimize routes for the other available trains.
+
+While calculating routes, progress messages are [logged to the browser console output](https://developer.chrome.com/docs/devtools/open/#console)
