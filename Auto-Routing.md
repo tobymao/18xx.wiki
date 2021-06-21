@@ -2,26 +2,28 @@
 
 When initially creating a game, enable `Auto Routing` under "Game Options". It is disabled by default.
 
-Click the new `Auto` button on the route selection step to attempt to find the highest-paying routes. This may cause the page to be unresponsive for a few seconds while routes are calculated. You may have to click "Wait for site to respond" if your browser pops up a warning.
+While choosing routes, click the `Auto` button to run Auto Routing to find the highest-paying routes. This may cause the page to be unresponsive for a few seconds while routes are calculated. You may have to click "Wait for site to respond" if your browser pops up a warning.
 
-If you have already manually chosen routes for a train, those trains **will not** be autorouted
+![Screenshot 2021-06-20 1 08 25 PM](https://user-images.githubusercontent.com/1711810/122790110-d95d3f80-d26c-11eb-9ff5-d65e08cf5157.png)
+
+If you have already manually chosen routes for a train (e.g. if the route is colored in), those routes **will not** be autorouted.
 
 If you'd like to start from scratch and recalculate all routes, click `Clear All` and then `Auto`.
 
 ## Unsupported Games 
 
-Certain games do not currently support auto routing:
+Certain games do not currently support auto routing. Clicking `Auto` will not do anything in those games.
 * 1860
 * 1862
 
 ## Performance
 
-Auto routing is calculated on your local computer (not the server), so performance will improve on a desktop versus a laptop, for example.
+Auto Routing may not find an optimal set of routes for every situation. It may timeout if processing is taking too long.
 
-Games with large maps and "Lawson" style track will take longer to calculate routes.
+Games with large maps and "Lawson" style track are more likely to timeout.
 
-The Auto Routing algorithm has time and resource limits, so it may not find an optimal set of routes for every situation.
+Routes are calculated on your local computer (not the server), so it will likely be faster on computers versus phones.
 
-Choosing train routes manually will drastically speed up calculation, as the algorithm holds those routes constant and attempts to optimize routes for the other available trains.
+Choosing at least one train route manually will drastically speed up calculation, as those routes will be "locked" and Auto Routing will attempt to optimize the other routes.
 
 While calculating routes, progress messages are [logged to the browser console output](https://developer.chrome.com/docs/devtools/open/#console)
