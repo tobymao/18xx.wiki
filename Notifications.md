@@ -40,7 +40,9 @@ You can send notifications to a given channel on a Discord server.
 
 ![117835166-c3a83380-b245-11eb-9187-8e49db5a7e63](https://user-images.githubusercontent.com/1711810/122858607-66d17b80-d2cf-11eb-9fb9-eed931ad6afb.png)
 
-1. Obtain [the webhook URL for your Discord channel](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks) and enter it into the `Webhook URL` field
+1. [Create your own server](https://support.discord.com/hc/en-us/articles/204849977-How-do-I-create-a-server-) or utilize an existing server where you have administrator privileges.
+
+1. Obtain [the webhook URL for the Discord channel on the server where you want notifications to be sent](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks) and enter it into the `Webhook URL` field
 1. [Find your Discord User ID](https://support.playhive.com/discord-user-id/) and enter it into the `Webhook User ID` field. It will be an eighteen-digit number. This is **not** your username.
 1. Your notifications will appear in the Discord channel configured above.
 
