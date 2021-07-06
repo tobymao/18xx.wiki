@@ -12,7 +12,7 @@
 
 ***
 
-**This is still under test (alpha) so games may be archived if new bugs are found**
+**This is still under test (beta) so games may be archived if new bugs are found**
 
 # <a name="general-information">General Information</a>
 * Designed by Paolo Russo, implemented by Carlo Russo
@@ -149,5 +149,4 @@ The **implementation** on 18xx.games instead has only 6 standard MAPS called
 The code looks for the highest revenue, but in 18ZOO it's necessary to reach the current threshold. It means that an autoroute solution may be not the most efficient one - i.e. with a threshold of 200$N, you want to collect at least 200$N and maximum number of O (water ponds), since they give 1$N into the treasury.
 
 # <a name="known-problems">Known Problems</a>  
-* PATCH is still creating some bug that will be corrected soon
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18ZOO)
