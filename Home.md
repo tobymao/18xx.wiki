@@ -54,6 +54,7 @@ Welcome to the 18xx.games wiki!
 * [[18Mag]]
 * [[18MEX]]
 * [[18MS]]
+* [[18Rhl]] (prealpha)
 * [[18SJ]] (alpha, prototype)
 * [[18TN]]
 * [Harzbahn 1873](https://github.com/tobymao/18xx/wiki/Harzbahn-1873) (beta)
