@@ -14,9 +14,6 @@ Note: Emails at the following domains **will not** receive notifications, as Mic
 
 You can disable email notifications in the [user settings page](https://18xx.games/profile).
 
-You will always receive an email notification when your game ends, even if notifications are disabled.
-(this behavior is subject to change)
-
 ![image](https://user-images.githubusercontent.com/1711810/122851881-975fe800-d2c4-11eb-99e2-f5ae18ef25e9.png)
 
 # Configuring Webhooks (advanced)
