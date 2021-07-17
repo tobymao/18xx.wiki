@@ -25,7 +25,11 @@
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
 
-* TBD
+* The following red hexes have special handling if tokened:
+  * Münster and Minden - if tokened by another corporation these are worth 0.
+  * Boxtel - similar to Münster and Minden, worth zero if tokened by another corporation.
+  * Roermond - similar to Münster and Minden. Also, the ERh bonus cannot be gained if tokened by another corporation.
+* Venlo and Siegerland does give off-board revenue even if tokened by another corporation. And Siegerland can be the Steel mill part of a Montan Bonus.
 
 # <a name="variants">Variants and Optional Rules</a>  
 
