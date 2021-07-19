@@ -30,7 +30,11 @@
   * Boxtel - similar to Münster and Minden, worth zero if tokened by another corporation.
   * Roermond - similar to Münster and Minden. Also, the ERh bonus cannot be gained if tokened by another corporation.
 * Venlo and Siegerland does give off-board revenue even if tokened by another corporation. And Siegerland can be the Steel mill part of a Montan Bonus.
-
+* The following applies to the three Rhine Metropolis (Duisburg, Düsseldorf, Köln) hexes:
+  * When they are a yellow hex the East side of Duisburg and East side of Düsseldorf has two city slots belonging to the same city. For Köln the two West city slots are both Köln. This means that you are not allowed to have a route contain both the north and south city slot of the same city. But running from one of them to the other side is OK (if you managed to pass Rhine in some other hex).
+  * When they are a green hex it is now one city with three slots. Any token is regarded as being on both East and West side. If a route enters the hex from one direction and leaves from the other (East to West or reverse) then the ferry (Trajekt) is used which gives 30 in revenue instead of the 40 you get if you stay on one side.
+  * When they are a brown or gray hex it is now a normal city with multiple slots. The ferries have been rusted and replaced with a real bridge.
+  * More information can be found [on the BGG rule forum](https://boardgamegeek.com/thread/2553217/clarification-river-crossing-rules).
 # <a name="variants">Variants and Optional Rules</a>  
 
 * TBD
