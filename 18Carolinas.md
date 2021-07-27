@@ -20,6 +20,7 @@
 
 # <a name="rules-highlights">Rules Highlights</a>
 * Many rules are similar to 1825 (and 1860)
+* Private companies are randomly assigned to players. They can't be bought by share companies, but can be sold to the bank for face value minus $30. Any private companies in the bank can be bought by players.
 * Companies are available in "tranches". Only when all shares of a company in one tranche have been bought will the next tranche become available.
 * Can sell president's share to market. Companies without a president are in receivership.
 * Yellow and Green tiles are double-sided. One side is standard gauge, the other side has the equivalent narrow gauge, or "Southern" gauge track.
