@@ -42,6 +42,7 @@ Welcome to the 18xx.games wiki!
 * [[1889]]
 * [[1893]] (alpha)
 * [[18AL]]
+* [[18Carolinas]] (alpha, prototype)
 * [[18Chesapeake]]
 * [18Chesapeake: Off the Rails](https://github.com/tobymao/18xx/wiki/18Chesapeake:-Off-the-Rails)
 * [18CO: Rock & Stock](https://github.com/tobymao/18xx/wiki/18CO:-Rock-&-Stock)
