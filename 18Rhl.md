@@ -27,6 +27,29 @@
   * The edge between C8 and B9 (Wesel) can be passed by laying tiles in each hex. C9 requires a one time upgrade cost of 30M, and the first tile must have an exit that goes towards B9.
   * The three Rhine Metrpolis hexes (D9 Duisburg, F9 Düsseldorf, I10 Köln) start as hexes with 3 city slots, although the 2 on one side of Rhine is the same city (and can therefor not be part of the same route). When upgraded to green this means that a train ferry (Trajekt) makes it possible for routes to pass from one side to the other using the ferry, but for a cost of 10M. When upgraded to brown and gray the hexes becomes a single city and a regular bridge is built across Rhine.
 
+* Corporations floated before brown phase is incremental cap. When they are floated the remaining shares are moved to treasury. Corporation receives the price of the floated shares as treasury (exception RhE which receives only price for president share - remaining 3 received when there is a link Aachen - Düren - Köln).
+* Corporations floated in brown or gray phase is full capitalization - they receive 100% in treasury, and the unsold IPO shares are moved to the market.
+
+* Shares sold goes down at most one step.
+
+* Towns are not counted for distance. Routes may not start/stop in town.
+
+* There are several bonus available for routes:
+  * A route starting/ending in eastern Ruhr (Östliches Ruhrgebeit) gets from 20M to 50M depending on how many links (1-4) that has been established to this area.
+  * The Montan Bonus: Check how many Coal mine (K) and Steel mill (S) that are part of the route. K/S are part of the route if the route passes a hex with that icon, or if the route use one of the connections to eastern Ruhr area. Note: The S icon is counted if Siegerland is part of the route.
+    * Montan Bonus is 20M per K and S pair. 40M in brown and gray phases.
+  * Eisern Rhein (Iron Ruhr): A route from Roermond to eastern Ruhr. Note! A token in Roermond makes this bonus only available for the tokening corporation.
+
+* The 8 train is called "The Rheingold-Express". This is a train that can visit any number of cities, off-board and towns. But it only counts the best 8 cities and off-boards.
+  * Towns do not count for income
+  * Rheingold Express never count Montan or Eisern Rhein bonuses.
+  * Rheingold Express must start in one of the off-board hexes with a RGE icon (A4, A6, L11, L13) and must run towards an RGE icon on the other side of the board.
+  * If Rheingold Express manage to run from RGE in the North, to RGE in the South (or vice versa) any Rhine Metropolis hex (Duisburg, Düsseldorf, Köln) it visits are counted double.
+
+* When paying dividend, for the stock price to increase, the total revenue must be equal to, or higher than, the current share price.
+
+* Game ends when the OR set is completed after Bank has broken. Bankrupt players will sell all their shares. This might leave corporations without director - in which case they are under receivership until someone becomes owner of 20% or more of the corporation. Note! If a corporation is forced to buy a train, and the current director goes bankrupt, the new director will have to buy that train.
+
 # <a name="rules-clarifications">Rules Clarifications</a>  
 
 * The following red hexes have special handling if tokened:
