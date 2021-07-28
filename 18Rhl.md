@@ -27,6 +27,10 @@
   * The edge between C8 and B9 (Wesel) can be passed by laying tiles in each hex. C9 requires a one time upgrade cost of 30M, and the first tile must have an exit that goes towards B9.
   * The three Rhine Metrpolis hexes (D9 Duisburg, F9 Düsseldorf, I10 Köln) start as hexes with 3 city slots, although the 2 on one side of Rhine is the same city (and can therefor not be part of the same route). When upgraded to green this means that a train ferry (Trajekt) makes it possible for routes to pass from one side to the other using the ferry, but for a cost of 10M. When upgraded to brown and gray the hexes becomes a single city and a regular bridge is built across Rhine.
 
+* Initial auction is similar to 1830.
+
+* The private companies bought during initial auction can never be sold. They are closed when phase 6 starts (unless closed earlier - see description of each). But the private companies has some special effect that the owner can use during the play.
+
 * Corporations floated before brown phase is incremental cap. When they are floated the remaining shares are moved to treasury. Corporation receives the price of the floated shares as treasury (exception RhE which receives only price for president share - remaining 3 received when there is a link Aachen - Düren - Köln).
 * Corporations floated in brown or gray phase is full capitalization - they receive 100% in treasury, and the unsold IPO shares are moved to the market.
 
