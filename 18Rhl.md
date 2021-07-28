@@ -23,6 +23,10 @@
 
 * A short description can be found on [Marflow Games' home page](https://18xx-marflow-games.de/english-new/games/18rhl.html).
 
+* Rhine can be passed in 4 places - the remaining Rhine edges are impassible through the whole game.
+  * The edge between C8 and B9 (Wesel) can be passed by laying tiles in each hex. C9 requires a one time upgrade cost of 30M, and the first tile must have an exit that goes towards B9.
+  * The three Rhine Metrpolis hexes (D9 Duisburg, F9 Düsseldorf, I10 Köln) start as hexes with 3 city slots, although the 2 on one side of Rhine is the same city (and can therefor not be part of the same route). When upgraded to green this means that a train ferry (Trajekt) makes it possible for routes to pass from one side to the other using the ferry, but for a cost of 10M. When upgraded to brown and gray the hexes becomes a single city and a regular bridge is built across Rhine.
+
 # <a name="rules-clarifications">Rules Clarifications</a>  
 
 * The following red hexes have special handling if tokened:
@@ -37,11 +41,12 @@
   * More information can be found [on the BGG rule forum](https://boardgamegeek.com/thread/2553217/clarification-river-crossing-rules).
 # <a name="variants">Variants and Optional Rules</a>  
 
-* TBD
+* All variants in the rule book are supported.
 
 # <a name="implementation-notes">Implementation Notes</a>
 
 * TBD
 
 # <a name="known-problems">Known Problems</a>
+* Corporation that becomes president less after a bankruptcy probably crashes the game; work is ongoing to fix this.
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18Rhl)
