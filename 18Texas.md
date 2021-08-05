@@ -1,0 +1,46 @@
+# Table of Contents
+
+[General Information](#general-information)   
+[Rules Highlights](#rules-highlights)   
+[Rules Clarifications](#rules-clarifications)   
+[Implementation Notes](#implementation-notes)   
+[Known Problems](#known-problems)   
+
+***
+
+# <a name="general-information">General Information</a>
+* Designed by Scott Petersen
+* [Rules](https://github.com/tobymao/18xx/wiki/18Texas)  
+* [Map](https://18xx.games/map/18Texas)  
+* [Tiles](https://18xx.games/tiles/18Texas/all)
+* [Market](https://18xx.games/market/18Texas)  
+* [BoardGameGeek](https://boardgamegeek.com/)  
+
+# <a name="rules-highlights">Rules Highlights</a>
+18Texas uses the core structure of 1851 by Chris Lawson and Mark Derrick. 1851 was later redesigned by Mark Derrick and published as 18TN. The design goal for 18Texas is to reimplement the basic incremental capitalization gameplay of 1851. Some gameplay differences are incorporated to align with recent games.
+
+### Private Companies
+* The private companies are dealt out by seating position, least to most. They don’t have any special powers and players cannot sell them. Only use private companies up to the number of players. P3 comes with a president’s certificate. P4 and P5 come with a single certificate. Currently, they come with shares of the T&P, although this may change to a randomly selected company later.
+
+### Stock Rounds
+* Incremental capitalization, 50% to float.
+* Companies pay a token fee upon float (no token placement fee). Place home token upon float.
+* Company’s share value moves vertically up upon float.
+* Sell then buy, always at the current market value.
+* No sales until the company has completed an operating round (sales or share issue).
+* Operating Rounds
+* From Phase 3, a company may lay two yellow tiles or one upgrade. 
+* Last step in operation is to redeem or issue shares (redeem limit up to 50%)
+
+### End of Game
+* Bankruptcy
+* End of OR set after bank break
+
+# <a name="rules-clarifications">Rules Clarifications</a>  
+* None
+
+# <a name="implementation-notes">Implementation Notes</a>
+* Current status is "early playtest." Significant changes to the map and gameplay are expected throughout August-October 2021.
+
+# <a name="known-problems">Known Problems</a>  
+* None
