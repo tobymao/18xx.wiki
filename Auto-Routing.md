@@ -10,17 +10,13 @@ If you have already manually chosen routes for a train (e.g. if the route is col
 
 If you'd like to start from scratch and recalculate all routes, click `Clear All` and then `Auto`.
 
-## Unsupported Games 
-
-Certain games do not currently support auto routing. Clicking `Auto` will not do anything in those games.
-* 1860
-* 1862
-
 ## Performance
 
 Auto Routing may not find an optimal set of routes for every situation. It may timeout if processing is taking too long.
 
 Games with large maps and "Lawson" style track are more likely to timeout.
+
+Auto Routing will not always find the optimal routes for games that require the home token to be used for at least one route or that require routes to intersect (such as 1860, 1862 and Harzbahn 1873).
 
 Routes are calculated on your local computer (not the server), so it will likely be faster on computers versus phones.
 
