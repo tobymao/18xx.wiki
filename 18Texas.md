@@ -4,7 +4,8 @@
 [Rules Highlights](#rules-highlights)   
 [Rules Clarifications](#rules-clarifications)   
 [Implementation Notes](#implementation-notes)   
-[Known Problems](#known-problems)   
+[Known Problems](#known-problems)  
+[Prototype Changelog](#prototype-changelog)    
 
 ***
 
@@ -44,3 +45,13 @@
 
 # <a name="known-problems">Known Problems</a>  
 * None
+
+# <a name="rototype-changelog">Prototype Changelog/a> 
+2021.08.03 Initial version
+
+
+Next update
+* Map balance changes
+* Token fee balance changes
+* Randomize company that comes with the private comapanies
+* (maybe) Auction for private companies
