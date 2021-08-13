@@ -23,8 +23,8 @@
 * Private companies are randomly assigned to players. They can't be bought by share companies, but can be sold to the bank for face value minus $30. Any private companies in the bank can be bought by players.
 * Companies are available in "tranches". Only when all shares of a company in one tranche have been bought will the next tranche become available.
 * Can sell president's share to market. Companies without a president are in receivership.
-* Yellow and Green tiles are double-sided. One side is standard gauge, the other side has the equivalent narrow gauge, or "Southern" gauge track.
-* There are special tiles for the "C" hexes, some of which have both gauges.
+* All tiles are double-sided. One side is standard gauge, the other side has the equivalent narrow gauge, or "Southern" gauge track.
+* There are special tiles for the "C" hexes.
 * South Carolina hexes require "Southern" gauge track North Carolina hexes require "Standard" gauge track until Phase 6.
 * Routes cannot mix standard with Southern gauge.
 * When entering Phase 6, the number of Standard track-only tiles is compared to the number of Southern track-only tiles. Whichever has most becomes the dominant track type for the rest of the game. The "C" hexes are automatically upgraded to the brown "C" tiles of the corresponding dominant track type.
