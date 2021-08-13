@@ -38,7 +38,7 @@
 # <a name="implementation-notes">Implementation Notes</a>
 * In the "run routes" step there are buttons to increase (+Train) and decrease (-Train) the number of trains and buttons to increase (+Size) and decrease (-Size) the currently selected train size. Beware that when adding a train, the newly added train is not selected. The game will not allow increasing the size of a train if the current train power has been allocated (or over-allocated).
 * Note that depending on the current phase and the amount of train power a company has, it may not be possible to run more than one train.
-* After Phase 6, a new option is available in the "lay track" step: track conversion. Pressing the button switches the interface to track conversion mode to allow the player to select a route between two cities. Accepting the route will cause all track between the cities to be flipped to the "standard" track side, if possible. To revert to the normal lay track mode, use the "Undo" button.
+* After Phase 6, a new option is available in the "lay track" step: track conversion. Pressing the button switches the interface to track conversion mode to allow the player to select a route between two cities. Accepting the route will cause all track between the cities to be flipped to the dominant track side, if possible. To revert to the normal lay track mode, use the "Undo" button.
 
 # <a name="known-problems">Known Problems</a>
 * https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18Carolinas
