@@ -48,6 +48,7 @@
 
 # <a name="prototype-changelog">Prototype Changelog</a> 
 2021.08.03 Initial version
+
 2021.08.16
 * Map balance changes
 * Token fee balance changes
