@@ -46,11 +46,11 @@
 # <a name="known-problems">Known Problems</a>  
 * None
 
-# <a name="prototype-changelog">Prototype Changelog/a> 
+# <a name="prototype-changelog">Prototype Changelog</a> 
 2021.08.03 Initial version
-
-Next update
+2021.08.16
 * Map balance changes
 * Token fee balance changes
 * Randomize which company comes with the private companies
-* (maybe) Auction for private companies
+* Update private company revenue
+* Auction for private companies
