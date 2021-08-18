@@ -31,7 +31,7 @@ During a player's turn, they must place a bid (multiples of 5, minimum is face v
 * Company’s share value moves vertically up upon float.
 * Sell then buy, always at the current market value.
 * No sales until the company has completed an operating round (sales or share issue).
-* Operating Rounds
+### Operating Rounds
 * From Phase 3, a company may lay two yellow tiles or one upgrade. 
 * Last step in operation is to redeem or issue shares (redeem limit up to 50%)
 
