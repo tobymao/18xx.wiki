@@ -59,6 +59,7 @@ Welcome to the 18xx.games wiki!
 * [[18SJ]] (alpha, prototype)
 * [[18Texas]] (alpha, prototype)
 * [[18TN]]
+* [[18VA]]
 * [Harzbahn 1873](https://github.com/tobymao/18xx/wiki/Harzbahn-1873) (beta)
 * [[18ZOO]] (alpha)
 
