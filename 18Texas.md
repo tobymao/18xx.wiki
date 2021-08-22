@@ -15,7 +15,7 @@
 * [Map](https://18xx.games/map/18Texas)  
 * [Tiles](https://18xx.games/tiles/18Texas/all)
 * [Market](https://18xx.games/market/18Texas)  
-* [BoardGameGeek](https://boardgamegeek.com/)  
+* [BoardGameGeek (Playtest Feedback Thread)](https://boardgamegeek.com/thread/2711221/18texas-playtesting)  
 
 # <a name="rules-highlights">Rules Highlights</a>
 18Texas uses the core structure of 1851 by Chris Lawson and Mark Derrick. 1851 was later redesigned by Mark Derrick and published as 18TN. The design goal for 18Texas is to reimplement the basic incremental capitalization gameplay of 1851. Some gameplay differences are incorporated to align with recent games.
