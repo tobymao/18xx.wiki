@@ -58,3 +58,7 @@ During a player's turn, they must place a bid (multiples of 5, minimum is face v
 * Randomize which company comes with the private companies
 * Update private company revenue
 * Auction for private companies
+
+2021.08.24
+* Map balance changes
+* Add private company powers
