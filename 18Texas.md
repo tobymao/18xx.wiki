@@ -21,9 +21,12 @@
 18Texas uses the core structure of 1851 by Chris Lawson and Mark Derrick. 1851 was later redesigned by Mark Derrick and published as 18TN. The design goal for 18Texas is to reimplement the basic incremental capitalization gameplay of 1851. Some gameplay differences are incorporated to align with recent games.
 
 ### Private Companies
-* The private companies are auctioned. They don’t have any special powers and players cannot sell them. Only use private companies up to the number of players. P3 comes with a president’s certificate of a random company. P4 and P5 come with a single certificate of that same company.
+* The private companies are auctioned. Players cannot sell them and they close on Phase 5. Only use private companies up to the number of players. P3 comes with a president’s certificate of a random company. P4 and P5 come with a single certificate of that same company.
 
 During a player's turn, they must place a bid (multiples of 5, minimum is face value) on any of the items. On subsequent turns, if they are already winning a bid, they must pass. The auction ends when all items have received a bid. Each player will leave the auction with exactly one item.
+
+* P1/P4 provide extra tile lays with #8 and #9 tiles. P4 tiles must connect to each other and both must be laid.
+* P2/P5 provide the teleport ability. The tile must be laid and then the token may optionally be laid.
 
 ### Stock Rounds
 * Incremental capitalization, 50% to float.
