@@ -11,7 +11,7 @@
 
 # <a name="general-information">General Information</a>
 * Designed by Scott Petersen
-* [Rules](https://github.com/tobymao/18xx/wiki/18Texas)  
+* [Rules](https://docs.google.com/document/d/1WxUVRZ6uHu32fpaAaRa8z8lXGQLyGqZws3Ce0yDrFNY)  
 * [Map](https://18xx.games/map/18Texas)  
 * [Tiles](https://18xx.games/tiles/18Texas/all)
 * [Market](https://18xx.games/market/18Texas)  
