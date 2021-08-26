@@ -12,8 +12,6 @@
 
 ***
 
-**This is still under test (beta) so games may be archived if new bugs are found**
-
 # <a name="general-information">General Information</a>
 * Designed by Paolo Russo, implemented by Carlo Russo
 * [Rules](https://boardgamegeek.com/filepage/219443/complete-rules-layout-standard)  
