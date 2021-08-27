@@ -11,7 +11,7 @@
 
 # <a name="general-information">General Information</a>
 * Designed by Mark Derrick 
-* [Rules](https://secure.deepthoughtgames.com/games/18MEX/rules.pdf)  
+* [Rules](https://drive.google.com/file/d/17ahTfEG04vHhLiJ8fVsp2ya_-pCEt6q0/view?usp=sharing)  
 * [Map](https://18xx.games/map/18MEX)  
 * [Tiles](https://18xx.games/tiles/18MEX/all)
 * [Market](https://18xx.games/market/18MEX)  
