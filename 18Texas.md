@@ -50,7 +50,7 @@ During a player's turn, they must place a bid (multiples of 5, minimum is face v
 * Current status is "early playtest." Significant changes to the map and gameplay are expected throughout August-October 2021.
 
 # <a name="known-problems">Known Problems</a>  
-* None
+* The $60 terrain fee for Dallas/Forth Worth is occluded behind the city label.
 
 # <a name="prototype-changelog">Prototype Changelog</a> 
 2021.08.03 
