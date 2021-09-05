@@ -1,3 +1,3 @@
 # 1825 Crowd-Sourced Rules
 
-This is work in progress
+This is a work in progress
