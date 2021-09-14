@@ -2,7 +2,7 @@
 
 This is a work in progress.
 
-[Link](https://sandcat.nl/~jake/games/18xx/1825.pdf)to a rulebook for at least some of the units. 
+[Link](https://sandcat.nl/~jake/games/18xx/1825.pdf) to a rulebook for at least some of the units. 
 
 No official rules for 1825 appears to be available online.
 
