@@ -4,13 +4,14 @@ By default you will receive an email to the address associated with your profile
 
 Email notifications are suppressed while the site is open on your computer. This behavior prevents the site from sending large amounts of emails during active games. If it seems like you're not receiving emails when you should be, check to see if the site is open in a background tab or on your phone.
 
+Email notifications are not sent for pinned games (games that broke due to new code). Webhooks (see below) do work for pinned games.
+
 Note: Emails at the following domains **will not** receive notifications, as Microsoft blocks our email sending service.
 - msn.com
 - hotmail.com
 - outlook.com
 - live.com
 - passport.com
-
 
 You can disable email notifications in the [user settings page](https://18xx.games/profile).
 
