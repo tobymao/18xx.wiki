@@ -34,7 +34,7 @@ Welcome to the 18xx.games wiki!
 * [[1856]] (alpha)
 * [[1860]]
 * [[1861]]
-* [[1862]] (beta)
+* [[1862]]
 * [[1867]]
 * [[1870]]
 * [[1877]] (alpha, prototype)
