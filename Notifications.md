@@ -44,6 +44,17 @@ You can send notifications to a given channel on a Discord server.
 1. [Find your Discord User ID](https://support.playhive.com/discord-user-id/) and enter it into the `Webhook User ID` field. It will be an eighteen-digit number. This is **not** your username.
 1. Your notifications will appear in the Discord channel configured above.
 
+## Telegram Notifications
+
+You can receive notifications in Telegram.
+
+![telegram configuration](https://user-images.githubusercontent.com/576786/135817277-96d8d8a8-5103-4a11-89f1-72b8aeafacbf.png)
+
+1. Open chat with [@Notify18xxGamesBot](https://t.me/Notify18xxGamesBot) in Telegram
+2. Click "Start"
+3. The bot will send you all the settings you need to enter on Profile page. It's important to copy & paste **Webhook URL** correctly.  Webhook User ID can be filled with any value as it's not used.  
+4. Notifications will be sent to your Telegram by the bot
+
 ## Custom Notifications
 
 You can configure notifications to [any Slack workspace where you have admin privileges](https://api.slack.com/messaging/webhooks) by setting the `Webhook URL` and `Webhook User ID` fields to the appropriate values that Slack provides. Note that Slack only allows inbound webhooks to send messages to channels (not direct messages).
