@@ -1,9 +1,9 @@
 # Table of Contents
 
-[General Information](#general-information)
-[Rules Highlights](#rules-highlights)
-[Implementation Notes](#implementation-notes)
-[Open Issues](#open-issues)
+- [General Information](#general-information)
+- [Rules Highlights](#rules-highlights)
+- [Implementation Notes](#implementation-notes)
+- [Open Issues](#open-issues)
 
 ***
 
