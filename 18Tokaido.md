@@ -20,7 +20,7 @@ Main differences from a "standard" 18xx game:
 
 * Starts with snake draft instead of waterfall.
 * First stock round is in reverse order of draft; subsequent stock rounds are in reverse cash order.
-* Trains export after every set of ORs including first D if a D train has not yet been purchased by a corporation.
+* Trains export after every set of ORs including first D if one has not yet been purchased by a corporation.
 * Game ends either in bankruptcy or 3 ORs after first D train comes out.  If the D train is exported, game ends after next set of ORs.  If the D train is purchased by a corporation, a stock round will happen first, then one last set of ORs.
 
 # <a name="implementation-notes">Implementation Notes</a>  
