@@ -41,7 +41,7 @@ Primarily designed to be used for 3-player teaches on 18xx.games, but supports 2
 * Tiles are limited but not punishingly so.  Might have to replace a tile to free something up, but not a big part of the game.
 * Reverse cash stock round order and cheaper D trains make the game a little more forgiving.
 * No special two player rules; if meant for teaching, stick with the same rules so they learn the standard game, even at the expense of balance.
-* In the end, mostly a standard 18xx game: standard stock movement, full cap at 60% float, one tile lay per OR, mostly standard trains (but cheaper D trains like 18Chesapeake), standard phases, mostly standard train limits, standard 1-tile lay, mostly standard tiles, etc., etc.
+* In the end, mostly a standard 18xx game: standard stock movement, full cap at 60% float, mostly standard trains (but cheaper D trains like 18Chesapeake), standard phases, mostly standard train limits, standard 1-tile lay, mostly standard tiles, etc., etc.
 
 Theme is Japan because I like it (and because I lived there; I've ridden trains around most of the map).  Tokaido is because that's the busiest and most important line in Japan (and possibly the world) with deep historical roots, and so the map is centered on the Tokaido Line (it's not all of Japan, it's not even all of Honshu, it's also bigger than just Kansai or Kanto).  Unfortunately, other than the map there's not a lot of theme specific to the setting, which is a shame.
 
