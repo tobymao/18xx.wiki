@@ -3,6 +3,7 @@
 - [General Information](#general-information)
 - [Rules Highlights](#rules-highlights)
 - [Implementation Notes](#implementation-notes)
+- [Design Notes](#design-notes)
 - [Open Issues](#open-issues)
 
 ***
@@ -19,9 +20,12 @@
 Main differences from a "standard" 18xx game:
 
 * Starts with snake draft instead of waterfall.
+* There are seven railroad corporations are in the game, but in a two or three player game, one of them is removed.  The Tokyo-Yokohama Railway is always in the game.
 * First stock round is in reverse order of draft; subsequent stock rounds are in reverse cash order.
 * Trains export after every set of ORs including first D if one has not yet been purchased by a corporation.
 * Game ends either in bankruptcy or 3 ORs after first D train comes out.  If the D train is exported, game ends after next set of ORs.  If the D train is purchased by a corporation, a stock round will happen first, then one last set of ORs.
+
+The advanced variant leaves all seven starting railroad corporations in the game; this is meant for more experienced players as it changes one of the key design goals of the game.
 
 # <a name="implementation-notes">Implementation Notes</a>  
 * Still a pre-alpha prototype, playtesting will almost certainly lead to changes.
@@ -39,7 +43,7 @@ Primarily designed to be used for 3-player teaches on 18xx.games, but supports 2
 * No special two player rules; if meant for teaching, stick with the same rules so they learn the standard game, even at the expense of balance.
 * In the end, mostly a standard 18xx game: standard stock movement, full cap at 60% float, one tile lay per OR, mostly standard trains (but cheaper D trains like 18Chesapeake), standard phases, mostly standard train limits, standard 1-tile lay, mostly standard tiles, etc., etc.
 
-Theme is Japan because I like it (and because I lived there; I've ridden trains around most of the map).  Tokaido is because that's the busiest and most important line in Japan (and possibly the world) with deep historical roots.  That's what the map is centered on (it's not all of Japan, it's not even all of Honshu, it's also bigger than just Kansai or Kanto).  Unfortunately, other than the map there's not a lot of theme specific to the setting, which is a shame.
+Theme is Japan because I like it (and because I lived there; I've ridden trains around most of the map).  Tokaido is because that's the busiest and most important line in Japan (and possibly the world) with deep historical roots, and so the map is centered on the Tokaido Line (it's not all of Japan, it's not even all of Honshu, it's also bigger than just Kansai or Kanto).  Unfortunately, other than the map there's not a lot of theme specific to the setting, which is a shame.
 
 # <a name="open-issues">Open Issues</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18+Tokaido)
