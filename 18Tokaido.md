@@ -28,7 +28,7 @@ Main differences from a "standard" 18xx game:
 The advanced variant leaves all seven starting railroad corporations in the game; this is meant for more experienced players as it changes one of the key design goals of the game.
 
 # <a name="implementation-notes">Implementation Notes</a>  
-* Still a pre-alpha prototype, playtesting will almost certainly lead to changes.
+* Still a prototype, playtesting will almost certainly lead to changes.
 
 # <a name="design-notes">Design Notes</a>
 Primarily designed to be used for 3-player teaches on 18xx.games, but supports 2 or 4 players.  Mostly a straightforward game in the 1830 tree with a few ideas from 18Chesapeake and other places, but meant to be lighter and faster than 18Chesapeake so more fit for teaching at three players.  Overriding design goals are a game that's (1) straightforward, (2) small, and (3) fast.
