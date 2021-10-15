@@ -12,9 +12,9 @@
 * Designed by Douglas Triggs  
 * Unpublished  
 * Rules (not available yet, but see notes below)
-* Map (can't add yet, available in alpha) 
-* Tiles (can't add yet, available in alpha)
-* Market (can't add yet, available in alpha)
+* [Map](https://18xx.games/map/18tokaido)
+* [Tiles](https://18xx.games/tiles/18tokaido/all)
+* [Market](https://18xx.games/market/18tokaido)
 
 # <a name="rules-highlights">Rules Highlights</a>
 Main differences from a "standard" 18xx game:
