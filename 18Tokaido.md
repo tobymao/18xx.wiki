@@ -19,7 +19,7 @@
 # <a name="rules-highlights">Rules Highlights</a>
 Main differences from a "standard" 18xx game:
 
-* Starts with snake draft instead of waterfall.
+* Starts with snake draft instead of waterfall; any remaining private companies are discarded if all players pass (it might take two passes for some players to get to all the players).
 * There are seven railroad corporations are in the game, but in a two or three player game, one of them is removed.  The Tokyo-Yokohama Railway is always in the game.
 * First stock round is in reverse order of draft; subsequent stock rounds are in reverse cash order.
 * Trains export after every set of ORs including first D train if one has not yet been purchased by a corporation.
