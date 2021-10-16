@@ -22,7 +22,7 @@ Main differences from a "standard" 18xx game:
 * Starts with snake draft instead of waterfall.
 * There are seven railroad corporations are in the game, but in a two or three player game, one of them is removed.  The Tokyo-Yokohama Railway is always in the game.
 * First stock round is in reverse order of draft; subsequent stock rounds are in reverse cash order.
-* Trains export after every set of ORs including first D if one has not yet been purchased by a corporation.
+* Trains export after every set of ORs including first D train if one has not yet been purchased by a corporation.
 * Game ends either in bankruptcy or 3 ORs after first D train comes out.  If the D train is exported, game ends after next set of ORs.  If the D train is purchased by a corporation, a stock round will happen first, then one last set of ORs.
 
 The advanced variant leaves all seven starting railroad corporations in the game; this is meant for more experienced players as it changes one of the key design goals of the game.
