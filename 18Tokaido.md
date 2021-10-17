@@ -2,8 +2,8 @@
 
 - [General Information](#general-information)
 - [Rules Highlights](#rules-highlights)
-- [Implementation Notes](#implementation-notes)
 - [Design Notes](#design-notes)
+- [Implementation Notes](#implementation-notes)
 - [Open Issues](#open-issues)
 
 ***
@@ -27,9 +27,6 @@ Main differences from a "standard" 18xx game:
 
 The advanced variant leaves all seven starting railroad corporations in the game; this is meant for more experienced players as it changes one of the key design goals of the game.
 
-# <a name="implementation-notes">Implementation Notes</a>  
-* Still a prototype, playtesting will almost certainly lead to changes.
-
 # <a name="design-notes">Design Notes</a>
 Primarily designed to be used for 3-player teaches on 18xx.games, but supports 2 or 4 players.  Mostly a straightforward game in the 1830 tree with a few ideas from 18Chesapeake and other places, but meant to be lighter and faster than 18Chesapeake so more fit for teaching at three players.  Overriding design goals are a game that's (1) straightforward, (2) small, and (3) fast.  "Gentle," however, is _not_ one of the design goals; if anything the game might be a bit on the mean side.
 
@@ -45,5 +42,15 @@ Primarily designed to be used for 3-player teaches on 18xx.games, but supports 2
 
 Theme is Japan because I like it (and because I lived there; I've ridden trains around most of the map).  Tokaido is because that's the busiest and most important line in Japan (and possibly the world) with deep historical roots, and so the map is centered on the Tokaido Line (it's not all of Japan, it's not even all of Honshu, it's also bigger than just Kansai or Kanto).  Unfortunately, other than the map there's not a lot of theme specific to the setting, which is a shame.
 
+# <a name="implementation-notes">Implementation Notes</a>  
+Still a prototype, playtesting will almost certainly lead to changes.  Feedback appreciated.
+
+At this point considering a couple changes (changing stock round order and reducing maximum purchase price for privates by corporations).  Also thinking of changing the Toyoko (Tokyo-Yokohama Railway, which didn't actually exist) to the Yokohama-Shinbashi Line (which did, was the first railroad in Japan, although it was not private.  It's what the TYR is meant to represent; on reflection I think I should just name it what it was).
+
 # <a name="open-issues">Open Issues</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18+Tokaido)
+
+Known bugs (none of which actually affect play, will fix in next release, didn't bother filing issues):
+* There are two brown O and T tiles (obviously there's no way to play both).
+* Game sometime reports wrong last OR (pretty sure it happens when both the 5 and D get broken in the same set of ORs).
+* Game reports full set of ORs (i.e., "of 3") when it should not after D is broken (next round is actually an SR).
