@@ -50,7 +50,7 @@ At this point considering a couple changes (changing stock round order and reduc
 # <a name="open-issues">Open Issues</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18+Tokaido)
 
-Known bugs (none of which actually affect play, will fix in next release, didn't bother filing issues):
+(Other?) known bugs (none of which actually affect play, will fix in next release, didn't bother filing issues):
 * There are two brown O and T tiles (obviously there's no way to play both).
 * Game sometime reports wrong last OR (pretty sure it happens when both the 5 and D get broken in the same set of ORs).
 * Game reports full set of ORs (i.e., "of 3") when it should not after D is broken (next round is actually an SR).
