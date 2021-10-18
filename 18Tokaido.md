@@ -54,3 +54,4 @@ At this point considering a couple changes (changing stock round order and reduc
 * There are two brown O and T tiles (obviously there's no way to play both).
 * Game sometime reports wrong last OR (pretty sure it happens when both the 5 and D get broken in the same set of ORs).
 * Game reports full set of ORs (i.e., "of 3") when it should not after D is broken (next round is actually an SR).
+* Kyoto Railway Co. has wrong hex in description.
