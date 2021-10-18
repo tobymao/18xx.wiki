@@ -45,7 +45,7 @@ Theme is Japan because I like it (and because I lived there; I've ridden trains 
 # <a name="implementation-notes">Implementation Notes</a>  
 Still a prototype, playtesting will almost certainly lead to changes.  Feedback appreciated.
 
-At this point considering a couple changes (changing stock round order and reducing maximum purchase price for privates by corporations).  Also thinking of changing the Toyoko (Tokyo-Yokohama Railway, which didn't actually exist) to the Yokohama-Shinbashi Line (which did, was the first railroad in Japan, although it was not private.  It's what the TYR is meant to represent; on reflection I think I should just name it what it was).
+At this point considering a couple changes (changing stock round order and reducing maximum purchase price for privates by corporations).  Also thinking of changing the Toyoko (Tokyo-Yokohama Railway, which didn't actually exist) to the Yokohama-Shinbashi Line (which did, was the first railroad in Japan, although it was not private.  It's what the TYR is meant to represent; on reflection I think I should just name it what it was).  Also changing the D trains to E trains...  Diesels were never a thing in Japan (except in the remoter parts of Hokkaidou).
 
 # <a name="open-issues">Open Issues</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18+Tokaido)
