@@ -16,7 +16,7 @@
 * 1-6 Players (2-6 currently implemented)
 * Location: Hungary
 * [Publisher Page](https://www.lonny.at/games/18magyarorsz%C3%A1g/)
-* [Rules](https://www.lonny.at/app/download/10098693984/18Mag_rulesKS_Jan21.pdf) 
+* [Rules](https://www.lonny.at/app/download/10197748784/18Mag_Rules_ENG_comp.pdf) 
 * [Map](https://18xx.games/map/18Mag)  
 * [Tiles](https://18xx.games/tiles/18Mag/all)
 * [Market](https://18xx.games/market/18Mag)  
