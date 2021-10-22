@@ -32,6 +32,8 @@ Variants:
 * No Discard: play with all seven railroad corporations instead of discarding one (for three or fewer players where a corporation would normally be discarded).
 * Limited Express: play with one less 6 train for a faster, meaner game.
 
+Both the second and third variants are meant for more advanced players; the pass-priority variant is because that's my favorite priority method, but the straightforward default priority is just simpler so better for beginners.
+
 # <a name="design-notes">Design Notes</a>
 18 Tokaido is primarily designed to be used for 3-player teaches on 18xx.games, but supports 2 or 4 players.  It's mostly a straightforward game in the 1830 tree with a few ideas from 18Chesapeake and other places, but meant to be lighter and faster than 18Chesapeake so more fit for teaching at three players.  Overriding design goals are a game that's (1) straightforward, (2) small, and (3) fast.  "Gentle," however, is _not_ one of the design goals; if anything the game might be a bit on the mean side.  I believe if you're teaching the game (interactively, anyway), mean games are good, since you can point out all the land mines as players are exposed to them and they can directly experience how they work.
 
