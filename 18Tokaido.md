@@ -39,7 +39,7 @@ Both the second and third variants are meant for more advanced players; the pass
 # <a name="design-notes">Design Notes</a>
 18 Tokaido is primarily designed to be used for 3-player teaches on 18xx.games, but supports 2 or 4 players.  It's mostly a straightforward game in the 1830 tree with a few ideas from 18Chesapeake and other places, but meant to be lighter and faster than 18Chesapeake so more fit for teaching at three players.  Overriding design goals are a game that's (1) straightforward, (2) small, and (3) fast.  "Gentle," however, is _not_ one of the design goals; if anything the game might be a bit on the mean side.  I believe if you're teaching the game (interactively, anyway), mean games are good, since you can point out all the land mines as players are exposed to them and they can directly experience how they work.
 
-* Snake draft because it's (1) fast, (2) easy to understand, and (3) I like snake drafts. Limiting private companies to face value also makes them slightly less valuable to balance that out.
+* Snake draft because it's (1) fast, (2) easy to understand, and (3) I like snake drafts. Limiting private companies to face value also makes them slightly less valuable to help balance out the imbalance inherent in a draft.
 * Sell-then-buy only, no yellow zone, and a flat-ish market limit stock shenanigans to the most essential ones.
 * Fairly simple privates with easy-to-grasp implications, six railroads for ideal two-railroads-per-player at a 3-person player count for exposure to essential train shenanigans.
 * Export plus ending on the E train ensures a train rush which is an essential part of the vast majority of 18xx games, and moves things along for beginners.  Low train count to ensure that the game goes fairly quickly.
