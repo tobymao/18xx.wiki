@@ -42,7 +42,7 @@ Both the second and third variants are meant for more advanced players; the pass
 * Sell-then-buy only, no yellow zone, and a flat-ish market limit stock shenanigans to the most essential ones.
 * Fairly simple privates with easy-to-grasp implications, six railroads for ideal two-railroads-per-player at a 3-person player count for exposure to essential train shenanigans.
 * Export plus ending on the E train ensures a train rush which is an essential part of the vast majority of 18xx games, and moves things along for beginners.  Low train count to ensure that the game goes fairly quickly.
-* Relatively small map and low token count, but lots of interesting geographical constraints that make tokening important.  Terrain is relatively cheap, though, and payouts are relatively good in the urban clusters, so money isn't too hard to come by.  E trains are limited by the choke points, but lots of towns and careful tokening can still make them pay very well — but there are no guarantees they're worth it.
+* Relatively small map and low token count, but lots of interesting geographical constraints that make tokening important.  Terrain is relatively cheap, though, and payouts are relatively good in the urban clusters, so money isn't too hard to come by.
 * Tiles are limited but not punishingly so.  Might have to replace a tile to free something up, but not a big part of the game.
 * Cheaper E trains make the game a little more forgiving with the relatively fast train rush.
 * No special two player rules; if meant for teaching, stick with the same rules so they learn the standard game, even at the expense of balance.
