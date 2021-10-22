@@ -49,7 +49,7 @@ Both the second and third variants are meant for more advanced players; the pass
 * No special two player rules; if meant for teaching, stick with the same rules so they learn the standard game, even at the expense of balance.
 * In the end, mostly a standard 18xx game: standard stock movement, full cap at 60% float, mostly standard trains (but cheaper D/E trains like 18Chesapeake), standard phases, mostly standard train limits, standard 1-tile lay, mostly standard tiles, etc., etc.
 
-The theme is Japan because I like it (and because I lived there; I've ridden trains around most of the map).  The topic/name Tokaido is because that's the busiest and most important line in Japan (and possibly the world) with deep historical roots, and so the map is centered on the Tokaido Line (it's not all of Japan, it's not even all of Honshu, it's also bigger than just Kansai or Kanto or Chubu).
+The theme is Japan because I like it (and because I lived there; I've ridden trains around most of the map).  The name is Tokaido because that's the busiest and most important line in Japan (and possibly the world) with deep historical roots, and so the map is centered on the Tokaido Line (it's not all of Japan, it's not even all of Honshu, it's also bigger than just Kansai or Kanto or Chubu).
 
 The game is mostly fairly accurate historically, I believe all of the train companies existed (with the exception of the Yokohama-Shinbashi Line I'll talk about below), though the Nanao wasn't very important, and the Aichi Railway Co. is a strange case: the modern Nagoya Railway Co. ("Meitetsu") came later, but it traces its roots back to the Aichi Horsecar Co. during this period (I more or less split the difference).  But also ARC worked better than having two NRCs.
 
