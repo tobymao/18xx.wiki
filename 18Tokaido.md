@@ -23,7 +23,7 @@ These are the main differences from a "standard" 18xx game:
 * There are seven railroad corporations are in the game, but in a two or three player game, one of them is removed.  The Yokohama-Shinbashi Line is always in the game.
 * First stock round is in reverse order of draft, then standard priority (start with the first person after the last person to take an action).
 * Private companies can only be bought into corporations at face value.
-* Trains export after every set of ORs including first E train if one has not yet been purchased by a corporation.
+* Trains export after every set of ORs up to and including the first E train.
 * Game ends either in bankruptcy or 3 ORs after first E train comes out.  If the E train is exported, game ends after next set of ORs.  If the E train is purchased by a corporation, a stock round will happen first, then one last set of ORs.
 
 Also E trains instead of D trains, since diesels were never a thing in Japan (outside of Hokkaido), electric trains were.  They work the same way, though.
