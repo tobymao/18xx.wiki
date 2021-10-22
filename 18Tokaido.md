@@ -28,7 +28,7 @@ These are the main differences from a "standard" 18xx game:
 
 Variants:
 
-* Pass Priority: order of next stock round in order of passing in previous stock round (only for three or more players where it would matter).
+* Pass Priority: order of next stock round is determined by order of passing in previous stock round (only for three or more players where it would matter).
 * No Discard: play with all seven railroad corporations instead of discarding one (for three or fewer players where a corporation would normally be discarded).
 * Limited Express: play with one less 6 train for a faster, meaner game.
 
