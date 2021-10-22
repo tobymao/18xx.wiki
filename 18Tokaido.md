@@ -59,5 +59,5 @@ Unfortunately, other than the map and entities, there's not a lot of theme speci
 Still a prototype, playtesting will almost certainly lead to changes.  Feedback appreciated.
 
 # <a name="open-issues">Open Issues</a>  
-[Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18+Tokaido)
+* [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18+Tokaido)
 
