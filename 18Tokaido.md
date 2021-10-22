@@ -22,6 +22,7 @@ These are the main differences from a "standard" 18xx game:
 * Starts with snake draft instead of waterfall; any remaining private companies are discarded if all players pass (it might take two passes for some players to give every player a chance to do so).
 * There are seven railroad corporations are in the game, but in a two or three player game, one of them is removed.  The Yokohama-Shinbashi Line is always in the game.
 * First stock round is in reverse order of draft, then standard priority (start with the first person after the last person to take an action).
+* Private companies can only be bought into corporations at face value.
 * Trains export after every set of ORs including first E train if one has not yet been purchased by a corporation.
 * Game ends either in bankruptcy or 3 ORs after first E train comes out.  If the E train is exported, game ends after next set of ORs.  If the E train is purchased by a corporation, a stock round will happen first, then one last set of ORs.
 
@@ -38,7 +39,7 @@ Both the second and third variants are meant for more advanced players; the pass
 # <a name="design-notes">Design Notes</a>
 18 Tokaido is primarily designed to be used for 3-player teaches on 18xx.games, but supports 2 or 4 players.  It's mostly a straightforward game in the 1830 tree with a few ideas from 18Chesapeake and other places, but meant to be lighter and faster than 18Chesapeake so more fit for teaching at three players.  Overriding design goals are a game that's (1) straightforward, (2) small, and (3) fast.  "Gentle," however, is _not_ one of the design goals; if anything the game might be a bit on the mean side.  I believe if you're teaching the game (interactively, anyway), mean games are good, since you can point out all the land mines as players are exposed to them and they can directly experience how they work.
 
-* Snake draft because it's (1) fast, (2) easy to understand, and (3) I like snake drafts.
+* Snake draft because it's (1) fast, (2) easy to understand, and (3) I like snake drafts. Limiting private companies to face value also makes them slightly less valuable to balance that out.
 * Sell-then-buy only, no yellow zone, and a flat-ish market limit stock shenanigans to the most essential ones.
 * Fairly simple privates with easy-to-grasp implications, six railroads for ideal two-railroads-per-player at a 3-person player count for exposure to essential train shenanigans.
 * Export plus ending on the E train ensures a train rush which is an essential part of the vast majority of 18xx games, and moves things along for beginners.  Low train count to ensure that the game goes fairly quickly.
