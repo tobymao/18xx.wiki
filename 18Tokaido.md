@@ -64,6 +64,8 @@ Unfortunately, other than the map and entities, there's not a lot of theme speci
 # <a name="implementation-notes">Implementation Notes</a>  
 Still a prototype, playtesting will almost certainly lead to changes.  Feedback appreciated.
 
+It's not really balanced at 4 players in particular.
+
 # <a name="open-issues">Open Issues</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18+Tokaido)
 
