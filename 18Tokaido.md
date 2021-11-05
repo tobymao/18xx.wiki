@@ -47,7 +47,7 @@ Both the second and third variants are meant for more advanced players; the pass
 * Tiles are limited but not punishingly so.  Might have to replace a tile to free something up, but not a big part of the game.
 * Cheaper E trains make the game a little more forgiving with the relatively fast train rush.
 * No special two player rules; if meant for teaching, stick with the same rules so they learn the standard game, even at the expense of balance.
-* In the end, mostly a standard 18xx game: standard stock movement, full cap at 60% float, mostly standard trains (but cheaper D/E trains like 18Chesapeake), standard phases, mostly standard train limits, standard 1-tile lay, mostly standard tiles, etc., etc.
+* In the end, mostly a standard 18xx game: standard stock movement, full cap at 60% float, mostly standard trains (but cheaper D/E trains like 18Chesapeake), standard phases, standard train limits, standard 1-tile lay, mostly standard tiles, etc., etc.
 
 The theme is Japan because I like it (and because I lived there; I've ridden trains around most of the map).  The name is Tokaido because that's the busiest and most important line in Japan (and possibly the world) with deep historical roots, and so the map is centered on the Tokaido Line (it's not all of Japan, it's not even all of Honshu, it's also bigger than just Kansai or Kanto or Chubu).
 
