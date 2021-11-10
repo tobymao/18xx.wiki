@@ -32,7 +32,7 @@
 * The private companies bought during initial auction can never be sold. They are closed when phase 6 starts (unless closed earlier - see description of each). But the private companies has some special effect that the owner can use during the play.
 
 * Corporations floated before brown phase is incremental cap. When they are floated the remaining shares are moved to treasury. Corporation receives the price of the floated shares as treasury (exception RhE which receives only price for president share - remaining 3 received when there is a link Aachen - Düren - Köln).
-* Corporations floated in brown or gray phase is full capitalization - they receive 100% in treasury, and the unsold IPO shares are moved to the market.
+* Corporations floated in brown or gray phase are full capitalization - they receive 100% in treasury, and the unsold IPO shares are moved to the market.
 
 * Shares sold goes down at most one step.
 
@@ -66,6 +66,10 @@
   * When they are a green hex it is now one city with three slots. Any token is regarded as being on both East and West side. If a route enters the hex from one direction and leaves from the other (East to West or reverse) then the ferry (Trajekt) is used which gives 30 in revenue instead of the 40 you get if you stay on one side.
   * When they are a brown or gray hex it is now a normal city with multiple slots. The ferries have been rusted and replaced with a real bridge.
   * More information can be found [on the BGG rule forum](https://boardgamegeek.com/thread/2553217/clarification-river-crossing-rules).
+  * Private 5 gives a GVE share and GVE does not receive any money in treasury for that one. When GVE president share is bought, put 3 times par value in treasury (president share plus the one received when buying private 5).
+  * RhE does receive the winning bid as starting treasury. The 3 shares that are moved to bank pool gets 3 times the par put aside next to it.
+    The RhE president decide a par value, but can *only* choose 70, 75 or 80 mark.
+
 # <a name="variants">Variants and Optional Rules</a>  
 
 * All variants in the rule book are supported.
