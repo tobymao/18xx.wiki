@@ -56,6 +56,7 @@ Welcome to the 18xx.games wiki!
 * [[18Mag]]
 * [[18MEX]]
 * [[18MS]]
+* [[18NY]] (prealpha)
 * [[18Rhl]] (prealpha)
 * [[18SJ]] (alpha, prototype)
 * [[18Texas]] (alpha, prototype)
