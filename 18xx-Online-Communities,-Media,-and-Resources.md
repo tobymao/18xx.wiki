@@ -17,7 +17,9 @@
      * [#18xxgames discussion of 18xx.games](https://18xxgames.slack.com/archives/CV3R3HPUZ)  
      * [#18xxgamesdev development of 18xx.games](https://18xxgames.slack.com/archives/C012K0CNY5C)  
 * Discord
-     * [18xx Discord](https://discord.gg/n45UM7n)
+     * [1817 Yurt](https://discord.gg/pXK6QPrnwu)
+     * [18xx](https://discord.gg/n45UM7n)
+     * [18XX ONLINE](https://discord.gg/qPgq4d96GT)
      * [Online 18xx Friends](https://discord.gg/Ydqy6DT) - very active Discord server
 * [18xx on BoardGameGeek](https://boardgamegeek.com/boardgamefamily/19/series-18xx/forums/0)
 * [18xx subreddit](https://www.reddit.com/r/18XX/)  
