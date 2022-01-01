@@ -15,7 +15,7 @@
 * [Tiles](https://18xx.games/tiles/18NewEnglandNorth/all)
 * [Market](https://18xx.games/market/18NewEnglandNorth)  
 * [BoardGameGeek](https://boardgamegeek.com/boardgame/286205/18newengland)
-* [Differences from 1830](https://18xx.hcarver.com/?game_1=1830%20v3&game_2=18NewEnglandNorth)  
+* [Differences from 1830](https://18xx.hcarver.com/?game_1=1830%20v3&game_2=18NewEngland)  
 
 # <a name="rules-differences">Rules Differences from 18NewEngland</a>
 * There are only 8/9/8 minor companies in the draft for 2/3/4 players.
