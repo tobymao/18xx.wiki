@@ -22,6 +22,7 @@
 * There is only one 4-train.
 * There are only three #63 tiles (down from seven in the base game)
 * Do not use the H/NH tiles. Do not use the gray B tile.
+* $6,000 bank
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
 
