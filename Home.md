@@ -65,7 +65,7 @@ Welcome to the 18xx.games wiki!
 * [[18VA]]
 * [Harzbahn 1873](https://github.com/tobymao/18xx/wiki/Harzbahn-1873) (beta)
 * [[18ZOO]]
-
+* [Uncle Lachlan's 18 Christmas Eve](https://github.com/tobymao/18xx/wiki/Uncle-Lachlan's-18-Christmas-Eve) (pre-alpha, prototype)
 ***
 
 # <a name="devlopers">Developers</a>
