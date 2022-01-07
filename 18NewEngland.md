@@ -1,9 +1,9 @@
 # Table of Contents
 
-* [General Information](#general-information)  
+* [General Information](#general-information)
+* [Rules Highlights](#rules-highlights)
 * [Rules Clarifications](#rules-clarifications)  
 * [Implementation Notes](#implementation-notes) 
-* [Speeding up Play](#speeding) 
 * [Open Issues](#open-issues) 
 
 ***  
@@ -18,7 +18,7 @@
 * [BoardGameGeek](https://boardgamegeek.com/boardgame/286205/18newengland)
 * [Differences from 1830](https://18xx.hcarver.com/?game_1=1830%20v3&game_2=18NewEngland)  
 
-# Rules Highlights
+# <a name="rules-highlights">Rules Highlights</a>
 * No auctions
 * Minor company draft starts the game. Each drafted company buys a train before its first OR.
 * Minor companies merge/convert to major companies
@@ -30,7 +30,8 @@
 
 # <a name="implementation-notes">Implementation Notes</a>
 
-* None
+* Multiple express trains show up as a single train when running routes. There will be a "(2x)" or "(3x)" note at the end of the route string.
+* IPO shares currently have the IPO price listed as their price, but they are still purchased at the market price.
 
 # <a name="open-issues">Open Issues</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18NewEngland)
