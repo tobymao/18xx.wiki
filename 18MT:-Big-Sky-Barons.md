@@ -52,10 +52,11 @@
 * * may place a token
 * * runs trains
 * * * towns on route ends are counted against city limit
+* * * a route containing both an E and W gains an additional $100 in revenue
 * * * if a dividend of 2x the current share price is paid, the stock market token is moved up in addition to right
 * * may buy a train, or must if it has a route and no train
-* * may sell corporate shares
-* * may issue shares
+* * may sell corporate shares to the market, up to a limit of 50%
+* * may issue its own shares to the market, up to a limit of 50%, with the stock market token moving down after each share is issued
 
 ### End of Game
 * Bankruptcy ends the game immediately
