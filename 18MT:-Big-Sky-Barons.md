@@ -52,7 +52,7 @@
 * * may place a token
 * * runs trains
 * * * towns on route ends are counted against city limit
-* * * if a divided of 2x the current share price is paid, the stock market token is moved up in addition to left
+* * * if a dividend of 2x the current share price is paid, the stock market token is moved up in addition to right
 * * may buy a train, or must if it has a route and no train
 * * may sell corporate shares
 * * may issue shares
