@@ -11,7 +11,7 @@
 # <a name="general-information">General Information</a>
 * Designed by Scott Petersen 
 * Published by [All Aboard Games](https://all-aboardgames.com/)  
-* [Rules](https://all-aboardgames.com/pages/all-aboard-games-game-rules)  
+* [Rules](https://cdn.shopify.com/s/files/1/0252/9371/7588/files/18NewEngland.pdf)  
 * [Map](https://18xx.games/map/18NewEngland)  
 * [Tiles](https://18xx.games/tiles/18NewEngland/all)
 * [Market](https://18xx.games/market/18NewEngland)  
