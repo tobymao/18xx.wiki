@@ -31,7 +31,7 @@
 * Sell then buy, always at the current market value
 * Selling one share does not impact share price unless the seller is the president
 * Shares in the yellow and brown zones of the stock market do not count toward certificate limit
-* Multiple shares in the brown share may be purchased at the same time
+* Multiple market shares in the brown zone may be purchased in the same turn
 * A player cannot sell shares such that a Takeover would occur
 * A president may buy corporate shares from their corporations (all players in phase 6 and 7)
 * Priority is in pass order
