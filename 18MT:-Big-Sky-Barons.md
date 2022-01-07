@@ -47,7 +47,7 @@
 * In phase 3+, any time during their OR turn, a corporation may buy private companies from players for 50% to 150% of value
 * In order, a corporation:
 * * may redeem its own shares
-* * may purchase shares of one different corporation from the market or the active corporation's president
+* * except during the corporation's first operating turn, may purchase shares of one other corporation from the market or the active corporation's president, 
 * * may lay/upgrade track (2 yellow tiles in phase 2, 1 tile phases 3+)
 * * may place a token
 * * runs trains
