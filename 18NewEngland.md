@@ -31,7 +31,7 @@
 # <a name="implementation-notes">Implementation Notes</a>
 
 * Multiple express trains show up as a single train when running routes. There will be a "(2x)" or "(3x)" note at the end of the route string.
-* IPO shares currently have the IPO price listed as their price, but they are still purchased at the market price.
+* IPO shares have the current market price listed as their price, but they will fund their company at the par price (shown at the bottom of the corporate card).
 
 # <a name="open-issues">Open Issues</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18NewEngland)
