@@ -32,7 +32,7 @@
 * Selling one share does not impact share price unless the seller is the president
 * Shares in the yellow and brown zones of the stock market do not count toward certificate limit
 * Multiple market shares in the brown zone may be purchased in the same turn, and can be bought in excess of 60%
-* A player cannot sell shares such that a Takeover would occur
+* A player cannot sell shares such that a Corporation would become President
 * A player cannot sell shares until the company has completed an operating round
 * A president may buy corporate shares from their corporations (all players in phase 6 and 7)
 * Priority is in pass order
@@ -47,7 +47,10 @@
 * In phase 3+, any time during their OR turn, a corporation may buy private companies from players for 50% to 150% of value
 * In order, a corporation:
 * * may redeem its own shares
-* * except during the corporation's first operating turn, may purchase shares of one other corporation from the market or the active corporation's president, 
+* * except during the corporation's first operating turn, may purchase shares of one other corporation from the market or the active corporation's president
+* * * Players maintain Presidency in a share tie.
+* * * In a tie between corporations, the corporation with the highest stock position wins the tie.
+* * * A corporation owning the Presidency results in a Takeover
 * * may lay/upgrade track (2 yellow tiles in phase 2, 1 tile phases 3+)
 * * may place a token
 * * runs trains
@@ -57,6 +60,13 @@
 * * may buy a train, or must if it has no train
 * * may sell corporate shares to the market, up to a limit of 50%
 * * may issue its own shares to the market, up to a limit of 50%, with the stock market token moving down after each share is issued
+
+### Takeovers
+* Corporate Shares of the child corporation are sold to the market without affecting market value
+* The treasury is then paid as a dividend to the shareholders
+* Trains, private companies and any remaining cash are transferred to the parent corporation,
+* The child corporation and its shares are removed from the game
+* The parent corporation gains +1 to its train limit
 
 ### End of Game
 * Bankruptcy ends the game immediately
