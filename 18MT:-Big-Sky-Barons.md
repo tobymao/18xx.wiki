@@ -33,6 +33,7 @@
 * Shares in the yellow and brown zones of the stock market do not count toward certificate limit
 * Multiple market shares in the brown zone may be purchased in the same turn, and can be bought in excess of 60%
 * A player cannot sell shares such that a Takeover would occur
+* A player cannot sell shares until the company has completed an operating round
 * A president may buy corporate shares from their corporations (all players in phase 6 and 7)
 * Priority is in pass order
 
