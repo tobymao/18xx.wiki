@@ -26,7 +26,7 @@ _Uncle Lachlan's 18 Christmas Eve_ is intended on being a slightly lighter 18xx 
 # <a name="implementation-notes">Implementation Notes</a>  
 Still a prototype, playtesting will almost certainly lead to changes.  Feedback appreciated.
 
-The implementation includes the map and privates, but the 'gift' rules need to be implemented.
+The implementation includes (as far as I can tell) all present rules.
 
 # <a name="open-issues">Open Issues</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18+Tokaido)
