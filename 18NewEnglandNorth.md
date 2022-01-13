@@ -20,8 +20,8 @@
 # <a name="rules-differences">Rules Differences from 18NewEngland</a>
 * There are only 8/9/8 minor companies in the draft for 2/3/4 players.
 * There is only one 4-train.
-* There are only three #63 tiles (down from seven in the base game)
-* Do not use the H/NH tiles. Do not use the gray B tile.
+* There are only two #63 tiles (down from seven in the base game)
+* Do not use the NH tiles. Do not use the gray B or H tile.
 * $6,000 bank
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
