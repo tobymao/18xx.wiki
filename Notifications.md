@@ -29,7 +29,7 @@ As a convenience, `18oggs.slack.com` is provided as a pre-configured option for 
 
 1. Join the 18xxgames Slack workspace via [invite link](https://join.slack.com/t/18oggs/shared_invite/zt-edobavk0-i4bH1FoRPt600WfEPMZ5gw)
 1. [Find your Slack User ID](https://www.workast.com/help/articles/61000165203/) and enter it into the `Webhook User ID` field. It will start with a `U` and be in the form `U12345678`. This is **not** your username.
-1. Your notifications will appear in the [`#18xxgamesnotifications` channel](https://app.slack.com/client/T67762LUR/C01LMTNJEP5). This is a shared channel with other people's game notifications.
+1. Your notifications will appear in the [`#18xxgamesnotifications` channel](https://18oggs.slack.com/archives/C02TZT08E81). This is a shared channel with other people's game notifications.
 1. (optional) Configure Slack [to only notify when you are mentioned](https://slack.com/help/articles/360056534254-Manage-notifications-for-specific-channels-and-direct-messages) to make it easier to see your own notifications.
 
 ## Discord Notifications 
