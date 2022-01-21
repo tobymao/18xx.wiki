@@ -50,7 +50,8 @@ There has been very little play-testing at the 5 player count.
 * * * Players maintain Presidency in a share tie
 * * * In a tie between corporations, the corporation with the highest stock position wins the tie
 * * * A corporation owning the Presidency results in a Takeover
-* * may lay/upgrade track (2 yellow tiles in phase 2, 1 tile phases 3+)
+* * may lay/upgrade track (2 yellow tiles in phase 2-4, 1 tile phases 5+)
+* * * Brown city tiles with fewer exits are reserved for board edge cities. _This is enforced by the implementation._
 * * may place a token on an open station
 * * runs trains
 * * * towns on route ends are counted against city limit
@@ -77,7 +78,6 @@ There has been very little play-testing at the 5 player count.
 # <a name="gameplay-notes">Gameplay Notes</a>  
 * This game has a lot of ways for the player to hurt themselves, however it is not as chaotic as 18CO due to the rules around new corporations.
 * Pay particular attention to track and token placement. Note the lack of branching green plain track. Tragic track is real.
-* Brown cities with fewer exits are reserved for edge board locations. This is enforced by the implementation.
 * The blocked corporations are generally intended as vessels for takeovers and are not expected to have the same early track potential as the other corporations. It is still possible to run one of these corporations without a takeover but should not be the general case. They are highly vulnerable to token and track placement.
 * It is not unusual for a corporation to not launch by the end of the game.
 * The UP home station can be run through; it is not an endpoint.
