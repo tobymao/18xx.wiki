@@ -4,7 +4,7 @@
 [Background](#background)   
 [Implementation Notes](#implementation-notes)   
 [Rules Highlights](#rules-highlights)   
-[Known Problems](#known-problems)  
+[Gameplay Notes](#gameplay-notes)  
 [Prototype Changelog](#prototype-changelog)    
 
 ***
@@ -19,7 +19,9 @@
 18MT: Big Sky Barons is intended to take the underlying design ideas from [18CO](https://github.com/tobymao/18xx/wiki/18CO) and incorporate them in a shorter, more streamlined game. The extra restrictive track laying rule has been eliminated in favor of using only plain tiles with no branching track. The par zones have been eliminated in favor of using private company hex restrictions to prevent the larger corporations from starting early, with all corporations floating at 50%. Takeovers will not be able to immediately rerun trains that have already run.
 
 # <a name="implementation-notes">Implementation Notes</a>
-* Current status is "early playtest." Significant changes to the gameplay are expected.
+The game has gone through several rounds of play-testing. No changes to the general gameplay are expected. The focus now is on reviewing specifics such as the par values, train costs, hex costs, etc. Undiscovered edge-case game-breaking strategies may still be possible.
+
+There has been very little play-testing at the 5 player count.
 
 # <a name="rules-highlights">Rules Highlights</a>
 
@@ -40,19 +42,16 @@
 ### Operating Rounds (Always Two)
 * Home token is placed on the corporations first operating round
 * If a corporation owns the presidency of a different corporation, a takeover is immediately executed
-* * Trains and Private companies are transferred to the active corporation
-* * Treasury is distributed amongst the share owners as a dividend
-* * All tokens may be replaced, providing the active corporation has tokens available
-* * Remaining tokens are removed from the board
 * In phase 3+, any time during their OR turn, a corporation may buy private companies from players for 50% to 150% of value
 * In order, a corporation:
 * * may redeem its own shares
 * * except during the corporation's first operating turn, may purchase shares of one other corporation from the market or the active corporation's president
-* * * Players maintain Presidency in a share tie.
-* * * In a tie between corporations, the corporation with the highest stock position wins the tie.
+* * * Cannot purchase any portion of the President's certificate
+* * * Players maintain Presidency in a share tie
+* * * In a tie between corporations, the corporation with the highest stock position wins the tie
 * * * A corporation owning the Presidency results in a Takeover
 * * may lay/upgrade track (2 yellow tiles in phase 2, 1 tile phases 3+)
-* * may place a token
+* * may place a token on an open station
 * * runs trains
 * * * towns on route ends are counted against city limit
 * * * a route containing both an E and W gains an additional $100 in revenue
@@ -64,9 +63,9 @@
 * * may issue its own shares to the market, up to a limit of 50%, with the stock market token moving down after each share is issued
 
 ### Takeovers
-* Corporate Shares of the child corporation are sold to the market without affecting market value
+* Corporate Shares of the child corporation are returned for cash to the market without affecting market value
 * The treasury is then paid as a dividend to the shareholders
-* Trains, private companies and any remaining cash are transferred to the parent corporation,
+* All tokens may be replaced, providing the active corporation has tokens available, while remaining tokens are removed from the board
 * The child corporation and its shares are removed from the game
 * The parent corporation gains +1 to its train limit
 
@@ -75,12 +74,17 @@
 * End of OR where a corporation hits the blue zone of the stock market
 * End of OR **set** after bank break
 
-# <a name="rules-clarifications">Rules Clarifications</a>  
-* None Yet
-
-# <a name="known-problems">Known Problems</a>  
-* None Yet
+# <a name="gameplay-notes">Gameplay Notes</a>  
+* This game has a lot of ways for the player to hurt themselves, however it is not as chaotic as 18CO due to the rules around new corporations.
+* Pay particular attention to track and token placement. Note the lack of branching green plain track. Tragic track is real.
+* The blocked corporations are generally intended as vessels for takeovers and are not expected to have the same early track potential as the other corporations. It is still possible to run one of these corporations without a takeover but should not be the general case. They are highly vulnerable to token and track placement.
+* It is not unusual for a corporation to not launch by the end of the game.
+* The UP home station can be run through; it is not an endpoint.
+* It takes a minimum of **five** shares for a takeover to occur. Two in the hands of the player President and three in the corporation. Seven shares guarantees the takeover cannot be blocked by a different corporation.
 
 # <a name="prototype-changelog">Prototype Changelog</a> 
+2021.01.21 
+* Incorporate changes from internal playtests
+
 2021.01.11 
 * Initial version
