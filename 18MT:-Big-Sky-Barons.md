@@ -80,7 +80,7 @@ There has been very little play-testing at the 5 player count.
 * Pay particular attention to track and token placement. Note the lack of branching green plain track. Tragic track is real.
 * The blocked corporations are generally intended as vessels for takeovers and are not expected to have the same early track potential as the other corporations. It is still possible to run one of these corporations without a takeover but should not be the general case. They are highly vulnerable to token and track placement.
 * It is not unusual for a corporation to not launch by the end of the game.
-* The UP home station can be run through; it is not an endpoint.
+* Idaho Falls, ID / The UP home station can be run through; it is not an endpoint.
 * It takes a minimum of **five** shares for a takeover to occur. Two in the hands of the player President and three in the corporation. Seven shares guarantees the takeover cannot be blocked by a different corporation.
 
 # <a name="prototype-changelog">Prototype Changelog</a> 
