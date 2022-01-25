@@ -37,6 +37,7 @@ Welcome to the 18xx.games wiki!
 * [[1862]]
 * [[1867]]
 * [[1870]]
+* [Harzbahn 1873](https://github.com/tobymao/18xx/wiki/Harzbahn-1873)
 * [[1877]] (alpha, prototype)
 * [[1882]]
 * [[1888]] (prototype)
@@ -65,7 +66,6 @@ Welcome to the 18xx.games wiki!
 * [[18TN]]
 * [[18Tokaido]] (alpha, prototype)
 * [[18VA]]
-* [Harzbahn 1873](https://github.com/tobymao/18xx/wiki/Harzbahn-1873) (beta)
 * [[18ZOO]]
 * [Uncle Lachlan's 18 Christmas Eve](https://github.com/tobymao/18xx/wiki/Uncle-Lachlan's-18-Christmas-Eve) (alpha, prototype)
 ***
