@@ -39,7 +39,7 @@ Welcome to the 18xx.games wiki!
 * [[1870]]
 * [[1877]] (alpha, prototype)
 * [[1882]]
-* [[1888]] (alpha, prototype)
+* [[1888]] (prototype)
 * [[1889]]
 * [[1893]] (alpha)
 * [[18AL]]
@@ -61,7 +61,7 @@ Welcome to the 18xx.games wiki!
 * [[18NY]] (alpha)
 * [[18Rhl]] (prealpha)
 * [[18SJ]] (alpha, prototype)
-* [[18Texas]] (alpha, prototype)
+* [[18Texas]] (prototype)
 * [[18TN]]
 * [[18Tokaido]] (alpha, prototype)
 * [[18VA]]
