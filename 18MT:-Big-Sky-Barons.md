@@ -19,7 +19,7 @@
 18MT: Big Sky Barons is intended to take the underlying design ideas from [18CO](https://github.com/tobymao/18xx/wiki/18CO) and incorporate them in a shorter, more streamlined game. The extra restrictive track laying rule has been eliminated in favor of using only plain tiles with no branching track. The par zones have been eliminated in favor of using private company hex restrictions to prevent the larger corporations from starting early, with all corporations floating at 50%. Takeovers will not be able to immediately rerun trains that have already run.
 
 # <a name="implementation-notes">Implementation Notes</a>
-The game has gone through several rounds of play-testing. No changes to the general gameplay are expected. The focus now is on reviewing specifics such as the par values, train costs, hex costs, etc. Undiscovered game-breaking strategies may still be possible, particularly 
+The game has gone through several rounds of play-testing. No changes to the general gameplay are expected. The focus now is on reviewing specifics such as the par values, train costs, hex costs, etc. Undiscovered game-breaking strategies may still be possible, particularly utilizing the brown zone of the stock market.
 
 There has been very little play-testing at the 5 player count.
 
@@ -82,11 +82,18 @@ There has been very little play-testing at the 5 player count.
 * The blocked corporations are generally intended as vessels for takeovers and are not expected to have the same early track potential as the other corporations. It is still possible to run one of these corporations without a takeover but should not be the general case. They are highly vulnerable to token and track placement.
 * It is not unusual for a corporation to not launch by the end of the game.
 * Idaho Falls, ID / The UP home station can be run through; it is not an endpoint.
-* It takes a minimum of **five** shares for a takeover to occur. Two in the hands of the player President and three in the corporation. Seven shares guarantees the takeover cannot be blocked by a different corporation.
+* It takes a minimum of **five** shares for a takeover to occur. Two in the hands of the player President and three in the corporation. Seven controlled shares guarantees the takeover cannot be blocked by a different corporation.
 
 # <a name="prototype-changelog">Prototype Changelog</a> 
+2021.01.29 
+* Rules note: Single shares sold during one turn still count as one transaction, decreasing share value
+* MWR private ability changed to allow 5 way brown upgrade
+
 2021.01.21 
-* Incorporate changes from internal playtests
+* Stock market values recalibrated for lower maximum par value
+* Various base map cost changes
+* BAP's second token is now free
+* MWR private ability changed to allow 6 way green upgrade
 
 2021.01.11 
 * Initial version
