@@ -66,6 +66,7 @@
   * When they are a green hex it is now one city with three slots. Any token is regarded as being on both East and West side. If a route enters the hex from one direction and leaves from the other (East to West or reverse) then the ferry (Trajekt) is used which gives 30 in revenue instead of the 40 you get if you stay on one side.
   * When they are a brown or gray hex it is now a normal city with multiple slots. The ferries have been rusted and replaced with a real bridge.
   * More information can be found [on the BGG rule forum](https://boardgamegeek.com/thread/2553217/clarification-river-crossing-rules).
+* Private 4 (Trajectanstalt) has a token teleport but this can only be used as part of the private ability to upgrade Köln / Düsseldorf / Duisburg hex to green, and not as a separate tokening. See [forum thread about this](https://boardgamegeek.com/thread/789086/trajektanstalt-teleport-power).
 * Private 5 gives a GVE share and GVE does not receive any money in treasury for that one. When GVE president share is bought, put 3 times par value in treasury (president share plus the one received when buying private 5). See [forum thread about this](https://boardgamegeek.com/thread/2754995/rhe-and-gve-capitalization).
 * RhE does receive the winning bid as starting treasury. The 3 shares that are moved to bank pool gets 3 times the par put aside next to it.
     The RhE president decide a par value, but can *only* choose 70, 75 or 80 mark. See [forum thread about this](https://boardgamegeek.com/thread/2754995/rhe-and-gve-capitalization).
