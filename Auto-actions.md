@@ -1,3 +1,5 @@
+Auto Actions are available on the Auto tab in each game.
+
 # Stock rounds:
 
 Auto Buy and Auto Pass have shenanigan protection built in.
