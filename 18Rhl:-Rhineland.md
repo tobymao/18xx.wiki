@@ -39,10 +39,10 @@
 * Towns are not counted for distance. Routes may not start/stop in town.
 
 * There are several bonus available for routes:
-  * A route starting/ending in eastern Ruhr (Östliches Ruhrgebeit) gets from 20M to 50M depending on how many links (1-4) that has been established to this area.
-  * The Montan Bonus: Check how many Coal mine (K) and Steel mill (S) that are part of the route. K/S are part of the route if the route passes a hex with that icon, or if the route use one of the connections to eastern Ruhr area. Note: The S icon is counted if Siegerland is part of the route.
+  * **Eastern Ruhr bonus** (Östliches Ruhrgebeit): A route starting/ending in eastern Ruhr gets from 20M to 50M depending on how many links (1-4) that has been established to this area.
+  * **Montan bonus**: Check how many Coal mine (K) and Steel mill (S) that are part of the route. K/S are part of the route if the route passes a hex with that icon, or if the route use one of the connections to eastern Ruhr area. Note: The S icon is counted if Siegerland is part of the route.
     * Montan Bonus is 20M per K and S pair. 40M in brown and gray phases.
-  * Eisern Rhein (Iron Ruhr): A route from Roermond to eastern Ruhr. Note! A token in Roermond makes this bonus only available for the tokening corporation.
+  * **Eisern Rhein bonus** (Iron Rhein): A route from Roermond to eastern Ruhr. Note! A token in Roermond makes this bonus only available for the tokening corporation.
 
 * The 8 train is called "The Rheingold-Express". This is a train that can visit any number of cities, off-board and towns. But it only counts the best 8 cities and off-boards.
   * Towns do not count for income
