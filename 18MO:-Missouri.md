@@ -1,0 +1,59 @@
+# Table of Contents
+
+[General Information](#general-information)   
+[Rules Highlights](#rules-highlights)   
+[Rules Clarifications](#rules-clarifications)   
+[Implementation Notes](#implementation-notes)   
+[Known Problems](#known-problems)  
+[Prototype Changelog](#prototype-changelog)    
+
+***
+
+# <a name="general-information">General Information</a>
+* Designed by Scott Petersen
+* [Rules](https://docs.google.com/document/d/1WxUVRZ6uHu32fpaAaRa8z8lXGQLyGqZws3Ce0yDrFNY)  
+* [Map](https://18xx.games/map/18MO)  
+* [Tiles](https://18xx.games/tiles/18MO/all)
+* [Market](https://18xx.games/market/18MO)  
+* [BoardGameGeek (Playtest Feedback Thread)](https://boardgamegeek.com/)  
+
+# <a name="rules-highlights">Rules Highlights</a>
+18MO reimplements the rules of 1846. The draft has been replaced.
+
+Private Company Draft
+* Set up the draft like the 2-player 1846 draft.
+* Randomize the order of the private companies.
+* A player may buy any private company or pass (if pass, then player puts $10 on the first private).
+* If a player buys a private that is not first, they must put $5 on each private ahead of it.
+* A player receives any money that has been placed on a private (receive before purchase).
+* In the rare case that a player both cannot buy any item and has less than $10 allowing them to pass, they pass and the $10 comes from the bank.
+
+The 2-player game follows the structure of 1846's 2-player implementation.
+
+Starting cash:
+* 2 => 600
+* 3 => 425
+* 4 => 400
+* 5 => 385
+
+The trains are different, but the counts are the same per rank:
+* Yellow: May be bought as a 2 or 3 (both obsolete on 3E).
+* Green: May be bought as a 3 or 4 (both obsolete on 5E), last green train is a 3E.
+* Brown: May be bought as a 5 or 6, last brown train is a 5E.
+* Gray: May be bought as a 7 or 8.
+
+E trains run like a N/∞, in 1846 train parlance.
+
+The first tile is free to lay, but the second tile still costs $20.
+
+# <a name="rules-clarifications">Rules Clarifications</a>  
+* None
+
+# <a name="implementation-notes">Implementation Notes</a>
+* Current status is "early playtest." Significant changes to the map and gameplay are expected.
+
+# <a name="known-problems">Known Problems</a>  
+* None
+
+# <a name="prototype-changelog">Prototype Changelog</a> 
+2022.02 Initial releae
