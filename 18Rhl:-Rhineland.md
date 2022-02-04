@@ -50,7 +50,7 @@
   * Rheingold Express must start in one of the off-board hexes with a RGE icon (A4, A6, L11, L13) and must run towards an RGE icon on the other side of the board.
   * If Rheingold Express manage to run from RGE in the North, to RGE in the South (or vice versa) any Rhine Metropolis hex (Duisburg, Düsseldorf, Köln) it visits are counted double.
 
-* When paying dividend, for the stock price to increase, the total revenue must be equal to, or higher than, the current share price.
+* When paying dividend, for the stock price to increase, the total revenue must be equal to, or higher than, the current share price. Dividend for shares in IPO goes into the corporation treasury. Dividend for shares in the open market remains in the Bank.
 
 * Game ends when the OR set is completed after Bank has broken. Bankrupt players will sell all their shares. This might leave corporations without director - in which case they are under receivership until someone becomes owner of 20% or more of the corporation. Note! If a corporation is forced to buy a train, and the current director goes bankrupt, the new director will have to buy that train.
 
