@@ -42,7 +42,7 @@ Welcome to the 18xx.games wiki!
 * [[1882]]
 * [[1888]] (prototype)
 * [[1889]]
-* [[1893]] (alpha)
+* [[1893]]
 * [[18AL]]
 * [[18Carolinas]] (alpha, prototype)
 * [[18Chesapeake]]
@@ -60,7 +60,7 @@ Welcome to the 18xx.games wiki!
 * [[18NewEngland]] (alpha)
 * [[18NewEnglandNorth]] (alpha, prototype)
 * [[18NY]] (alpha)
-* [[18Rhl]] (prealpha)
+* [[18Rhl:-Rhineland]] (alpha)
 * [[18SJ]] (alpha, prototype)
 * [[18Texas]] (prototype)
 * [[18TN]]
