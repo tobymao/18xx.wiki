@@ -31,8 +31,9 @@
 
 * The private companies bought during initial auction can never be sold. They are closed when phase 6 starts (unless closed earlier - see description of each). But the private companies has some special effect that the owner can use during the play.
 
-* Corporations floated before brown phase is incremental cap. When they are floated the remaining shares are moved to treasury. Corporation receives the price of the floated shares as treasury (exception RhE which receives only price for president share - remaining 3 received when there is a link Aachen - Düren - Köln).
-* Corporations floated in brown or gray phase are full capitalization - they receive 100% in treasury, and the unsold IPO shares are moved to the market.
+* Corporations floated are incremental cap (with one exception - see next bullet). When they are floated the remaining shares are moved to treasury. Corporation receives the price of the floated shares as treasury (exception RhE which receives only price for president share - remaining 3 received when there is a link Aachen - Düren - Köln).
+
+* Corporations unsold when brown phase starts are instead full capitalization when it has sold 60%. Corporations receive no money during share slaes, but do receive 100% in treasury when floated. The remaining unsold 40% IPO shares are moved to the market.
 
 * Shares sold goes down at most one step.
 
