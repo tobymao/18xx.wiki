@@ -17,6 +17,7 @@
 * [Tiles](https://18xx.games/tiles/18Rhl/all)
 * [Market](https://18xx.games/market/18Rhl) 
 * [BoardGameGeek](https://boardgamegeek.com/boardgame/29278/18rhl-rhinelande)  
+* [Choo Choo Crew playthrough](https://boardgamegeek.com/video/360121/18rhl-rhineland/choo-choo-crew-teach-play-18rhl-rhineland)
 
 # <a name="rules-highlights">Rules Highlights</a>
 [Compare 18Rhl to another 18xx](https://18xx.hcarver.com/?game_1=18Rhl#)
@@ -74,7 +75,7 @@
 
 # <a name="variants">Variants and Optional Rules</a>  
 
-* All variants in the rule book are supported.
+* All official variants are supported. Note! Ratingen variant is missing from the linked rulebook.
 
 # <a name="implementation-notes">Implementation Notes</a>
 
@@ -82,4 +83,5 @@
 
 # <a name="known-problems">Known Problems</a>
 * Corporation that becomes president less after a bankruptcy probably crashes the game; work is ongoing to fix this.
+* Ratingen variants is missing from the linked rules.
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18Rhl)
