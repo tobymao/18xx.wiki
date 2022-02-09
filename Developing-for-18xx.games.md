@@ -70,6 +70,14 @@ Run `make clean` to force a rebuild of frontend javascript files under `public/a
 ### Browser not seeing updated code
 You need to completely clear the browser's cache. On Chrome: `<ctrl><shift>R`
 
+### Make on Windows not working
+On Windows, if you get a **make** error like this:
+
+* `   ./scripts/data_dir.sh docker`
+* `   make: ./scripts/data_dir.sh: Command not found`
+
+the solution is to locate project files on the WSL Linux homedir and not a windows drive.
+
 ### Hotseat: Made an illegal move and want to remove it
 * `a=JSON.parse(window.localStorage['hs_fhsvpepp_1599508832'])`
 * `a.actions.pop()`
