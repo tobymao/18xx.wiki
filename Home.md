@@ -65,6 +65,7 @@ Welcome to the 18xx.games wiki!
 * [[18Texas]] (prototype)
 * [[18TN]]
 * [[18Tokaido]] (alpha, prototype)
+* [[18USA]] (prealpha)
 * [[18VA]]
 * [[18ZOO]]
 * [Uncle Lachlan's 18 Christmas Eve](https://github.com/tobymao/18xx/wiki/Uncle-Lachlan's-18-Christmas-Eve) (alpha, prototype)
