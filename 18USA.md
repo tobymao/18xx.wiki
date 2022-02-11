@@ -1,0 +1,1 @@
+Resource companies, Pettibone (P11) are automatically used. 
