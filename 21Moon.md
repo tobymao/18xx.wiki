@@ -19,6 +19,10 @@
 * [Differences from 1830](https://18xx.hcarver.com/?game_1=1830%20v3&game_2=21Moon)  
 
 # <a name="rules-highlights">Rules Highlights</a>
+
+**21Moon is currently in the playtest phase. The game mechanics have been recently reworked and need to be tested. Thus games are likely to be deleted often as changes to the game rules are made.**
+[Playtest Feedback Thread (BGG)](https://boardgamegeek.com/thread/2813192/21moon-playtesting-18xxgames)
+
 * Fixed round sequence, four sets of 2 ORs, then one final set of 3 ORs.
 * 1830-style private company auction.
 * Corporate Round (CR) occurs after each SR. During this round, a company can issue shares to get to the 50% needed to float. Unfloated companies do not change stock price on issue/sale.
