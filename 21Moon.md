@@ -9,7 +9,7 @@
 ***  
 
 # <a name="general-information">General Information</a>
-* Designed by Jonas Jones
+* Designed by Jonas Jones and Scott Petersen
 * Published by [All Aboard Games](https://all-aboardgames.com/)  
 * [Rules](https://docs.google.com/document/d/1MZvnXckp2bGI7sHy8lAdKJ0tJ-tQi9BNpfmfax3pGHw/edit)  
 * [Map](https://18xx.games/map/21Moon)  
