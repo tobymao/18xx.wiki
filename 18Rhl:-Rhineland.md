@@ -32,7 +32,7 @@
 
 * The private companies bought during initial auction can never be sold. They are closed when phase 6 starts (unless closed earlier - see description of each). But the private companies has some special effect that the owner can use during the play.
 
-* Corporations float at 50% (exception is the orange Krefeld-Kreis-Kempener corporation that float at 60% as the first three shares are 20% each).
+* Corporations float at 50% (exception is the orange Krefelder Eisenbahngesellschaft (KEG) corporation that float at 60% as the first three shares are 20% each).
 
 * Corporations floated are incremental cap (with one exception - see next bullet). When they are floated the remaining shares are moved to treasury. Corporation receives the price of the floated shares as treasury (exception RhE which receives only price for president share - remaining 3 received when there is a link Aachen - Düren - Köln). At the end of the SR that the corporation floated, the stock price goes up 1 step (unless it is already at the top).
 
@@ -81,7 +81,7 @@
 
 # <a name="implementation-notes">Implementation Notes</a>
 
-* TBD
+* In the physical first version of 18Rhl, published by Marflow Games, the orange corporation was named Krefeld-Kreis-Kempener Eisenbahn. It has been renamed to Krefelder Eisenbahngesellschaft.
 
 # <a name="known-problems">Known Problems</a>
 * Corporation that becomes president less after a bankruptcy probably crashes the game; work is ongoing to fix this.
