@@ -78,7 +78,7 @@
   * Hamburg to Berlin in north east
   * Nimwegen to Arnheim in the north
   * Basel to Frankfurt in south east
-  * C14 to D15 (Östliches RUhrgebiet)
+  * C14 to D15 (Östliches Ruhrgebiet)
 
 # <a name="variants">Variants and Optional Rules</a>  
 
