@@ -79,7 +79,7 @@
   * Nimwegen to Arnheim in the north
   * Basel to Frankfurt in south east
   * C14 to D15 (Östliches Ruhrgebiet)
-  * Single bank routes on yellow Rhine Metropolis hexes (see above)
+  * Two cities on a single bank routes on yellow Rhine Metropolis hexes (see above)
 
 # <a name="variants">Variants and Optional Rules</a>  
 
