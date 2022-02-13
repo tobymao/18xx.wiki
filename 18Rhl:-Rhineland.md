@@ -77,7 +77,14 @@
 
 # <a name="variants">Variants and Optional Rules</a>  
 
-* All official variants are supported. Note! Ratingen variant is missing from the linked rulebook.
+* All official variants from the Rule book are supported.
+
+* The official Ratingen variant will be linked to when it appears on Marflow's homepage. Here are brief explanation of the changes applied for the Ratingen variant:
+  * Private 1 (Angertalbahn) replaces private 1 in base game. The ability of private 1 is changed to giving the owner the possibility for an extra tile lay in hex E12 but requires unblocked track link to E12. Also, using the private 1 ability closes the private.
+  * New map tiles for Hex E10 and E12.
+  * New track tiles 1910 and 1911 that is used to upgrade Hex E10.
+  * Hex E12 is barred from laying a yellow tile there until green phase, and only owner of private 1 may place a tile there. This restriction becomes obsolete after beginning of brown phase.
+  * Revenue of any route that includes both E12 and at least one steel mill will get a 30 Mark bonus. Rheingold express trains does not get this bonus as it does not transport Steel.
 
 # <a name="implementation-notes">Implementation Notes</a>
 
