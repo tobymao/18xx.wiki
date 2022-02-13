@@ -74,6 +74,11 @@
 * Private 5 gives a GVE share and GVE does not receive any money in treasury for that one. When GVE president share is bought, put 3 times par value in treasury (president share plus the one received when buying private 5). See [forum thread about this](https://boardgamegeek.com/thread/2754995/rhe-and-gve-capitalization).
 * RhE does receive the winning bid as starting treasury. The 3 shares that are moved to bank pool gets 3 times the par put aside next to it.
     The RhE president decide a par value, but can *only* choose 70, 75 or 80 mark. See [forum thread about this](https://boardgamegeek.com/thread/2754995/rhe-and-gve-capitalization).
+* The following routes are illegal, as they are the same off-board area:
+  * Hamburg to Berlin in north east
+  * Nimwegen to Arnheim in the north
+  * Basel to Frankfurt in south east
+  * C14 to D15 (Östliches RUhrgebiet)
 
 # <a name="variants">Variants and Optional Rules</a>  
 
