@@ -52,6 +52,7 @@ Welcome to the 18xx.games wiki!
 * [[18DE]] (alpha)
 * [[18FL]] (beta)
 * [[18GA]]
+* [[18GB]] (prealpha)
 * [[18Ireland]] (alpha)
 * [[18LosAngeles]]
 * [[18Mag]]
