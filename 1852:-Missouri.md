@@ -56,4 +56,4 @@ The first tile is free to lay, but the second tile still costs $20.
 * None
 
 # <a name="prototype-changelog">Prototype Changelog</a> 
-2022.02 Initial releae
+2022.02 Initial release
