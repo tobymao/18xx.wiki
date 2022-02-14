@@ -59,7 +59,7 @@ Welcome to the 18xx.games wiki!
 * [[18MEX]]
 * [[18MS]]
 * [[18NewEngland]] (alpha)
-* [[18NewEnglandNorth]] (alpha, prototype)
+* [18NewEngland 2: Northern States](https://github.com/tobymao/18xx/wiki/18NewEngland-2:-Northern-States) (alpha, prototype)
 * [[18NY]] (alpha)
 * [[18Rhl:-Rhineland]] (alpha)
 * [[18SJ]] (alpha, prototype)
@@ -69,6 +69,7 @@ Welcome to the 18xx.games wiki!
 * [[18USA]] (prealpha)
 * [[18VA]]
 * [[18ZOO]]
+* [[21Moon]] (alpha, prototype)
 * [Uncle Lachlan's 18 Christmas Eve](https://github.com/tobymao/18xx/wiki/Uncle-Lachlan's-18-Christmas-Eve) (alpha, prototype)
 ***
 
