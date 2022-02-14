@@ -11,7 +11,7 @@
 
 # <a name="general-information">General Information</a>
 * Designed by Scott Petersen
-* [Rules](https://docs.google.com/document/d/1WxUVRZ6uHu32fpaAaRa8z8lXGQLyGqZws3Ce0yDrFNY)  
+* [Rules](See below)
 * [Map](https://18xx.games/map/18MO)  
 * [Tiles](https://18xx.games/tiles/18MO/all)
 * [Market](https://18xx.games/market/18MO)  
