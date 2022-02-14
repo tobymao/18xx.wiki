@@ -15,7 +15,7 @@
 * [Map](https://18xx.games/map/18MO)  
 * [Tiles](https://18xx.games/tiles/18MO/all)
 * [Market](https://18xx.games/market/18MO)  
-* [BoardGameGeek (Playtest Feedback Thread)](https://boardgamegeek.com/)  
+* [BoardGameGeek (Playtest Feedback Thread)](https://boardgamegeek.com/thread/2814828/1852-missouri-playtesting)  
 
 # <a name="rules-highlights">Rules Highlights</a>
 18MO reimplements the rules of 1846. The draft has been replaced.
