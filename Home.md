@@ -31,6 +31,7 @@ Welcome to the 18xx.games wiki!
 * [[1840]] (beta)
 * [[1846]]
 * [[1849]]
+* [[1852:-Missouri]] (alpha, prototype)
 * [[1856]] (alpha)
 * [[1860]]
 * [[1861]]
