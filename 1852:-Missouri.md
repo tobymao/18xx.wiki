@@ -37,8 +37,8 @@ Starting cash:
 * 5 => 385
 
 The trains are different, but the counts are the same per rank:
-* Yellow: May be bought as a 2 or 3 (both obsolete on 3E).
-* Green: May be bought as a 3 or 4 (both obsolete on 5E), last green train is a 3E.
+* Yellow: May be bought as a 2 or 3 (both "phase out" on 3E).
+* Green: May be bought as a 3 or 4 (both "phase out" on 5E), last green train is a 3E.
 * Brown: May be bought as a 5 or 6, last brown train is a 5E.
 * Gray: May be bought as a 7 or 8.
 
