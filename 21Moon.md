@@ -36,6 +36,7 @@
 
 # <a name="implementation-notes">Implementation Notes</a>
 
+* Transports are referred to as "Trains" in this implementation.
 * Because you can't trade a given share twice in a stock round, there needs to be a way to keep track of which shares have been traded. In the physical game, this can be done by "tapping" a share (turning it sideways). The 18xx.games implementation also keeps track of exactly which shares have been traded. Unfortunately, it would be very intrusive to the interface to allow a player to choose between traded and untraded shares when buying from or selling to the market. Instead, the implementation will always try to sell a player's traded shares first and buy traded shares last (maximizing the player's possibilities). In addition, shares that have been traded are annotated with a "t" or "T". If all shares held have been traded, "T" is displayed and if at least one has been traded, "t" is displayed. 
 
 # <a name="open-issues">Open Issues</a>  
