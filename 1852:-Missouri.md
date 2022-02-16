@@ -38,6 +38,8 @@ Starting cash:
 
 The companies always run in normal descending order (not reversed first OR like 1846).
 
+East St. Louis counts as a stop.
+
 The trains are different, but the counts are the same per rank:
 * Yellow: May be bought as a 2 or 3 (both "phase out" on 3E).
 * Green: May be bought as a 3 or 4 (both "phase out" on 5E), last green train is a 3E.
