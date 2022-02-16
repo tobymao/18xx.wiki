@@ -48,7 +48,7 @@ The trains are different, but the counts are the same per rank:
 
 E trains run like a N/∞, in 1846 train parlance.
 
-The first tile is free to lay, but the second tile still costs $20.
+First tile lay costs "board cost" plus any connection fees, second tile costs an additional $20, similar to 1861/67 rules.
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
 * None
