@@ -28,7 +28,7 @@ Private Company Draft
 * A player receives any money that has been placed on a private (receive before purchase).
 * In the rare case that a player both cannot buy any item and has less than $10 allowing them to pass, they pass and the $10 comes from the bank.
 
-The 2-player game follows the structure of 1846's 2-player implementation.
+The 2-player game follows the structure of 1846's 2-player implementation. The teleport ability tokens drop to the map on game setup rather than when the green tile is laid (this rule is not yet implemented on 18xx.games).
 
 Starting cash:
 * 2 => 600
