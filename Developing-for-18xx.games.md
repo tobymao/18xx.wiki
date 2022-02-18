@@ -31,6 +31,14 @@ Docker Desktop for Windows expects the path for volumes to be /c/<path to code>;
 
 And that's it! If you want the web server to automatically pick-up code changes, make sure to run out of your Linux home directory. A known issue with WSL 2 is that changes on the Windows file system will not be detected.
 
+### Developing on Macbooks with Apple M1 / M1 Pro / M1 Max chip
+
+Unfortunately some modules don't fully support Apple Silicon chips so you need some preparations:
+
+1. Edit `Dockerfile`, replacing `FROM` in line 1 with `FROM --platform=linux/amd64`
+2. Create a file named `.rerun` with following line in it `--force-polling`
+3. Follow usual steps on starting the app
+
 ## Architecture of Design
 ### Backend - `lib/engine/`
 
