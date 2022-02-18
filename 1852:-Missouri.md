@@ -41,12 +41,12 @@ The companies always run in normal descending order (not reversed first OR like 
 East St. Louis counts as a stop.
 
 The trains are different, but the counts are the same per rank:
-* Yellow: May be bought as a 2 or 3 (both "phase out" on 3E).
-* Green: May be bought as a 3 or 4 (both "phase out" on 5E), last green train is a 3E.
-* Brown: May be bought as a 5 or 6, last brown train is a 5E.
-* Gray: May be bought as a 7 or 8.
+* Yellow (2Y/3Y): May be bought as a 2 or 3 (both "phase out" on 3E).
+* Green (3G/4G): May be bought as a 3 or 4 (both "phase out" on 5E), last green train is a 3E.
+* Brown (5/6): May be bought as a 5 or 6, last brown train is a 5E.
+* Gray (7/8): May be bought as a 7 or 8.
 
-E trains run like a N/∞, in 1846 train parlance.
+E trains (3E/5E) run like a N/∞, in 1846 train parlance.
 
 First tile lay costs "board cost" plus any connection fees, second tile costs an additional $20, similar to 1861/67 rules.
 
