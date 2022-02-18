@@ -54,7 +54,7 @@ There has been very little play-testing at the 5 player count.
 * * * Brown city tiles with fewer exits are reserved for board edge cities. _This is enforced by the implementation._
 * * may place a token on an open station
 * * runs trains
-* * * towns on route ends are counted against city limit
+* * * towns are free stops, except towns on route ends are counted against city limit
 * * * a route cannot both start and end in an offboard with the same label (E/W)
 * * * a route containing both an E and W gains an additional $100 in revenue
 * * * if a dividend of 2x the current share price is paid, the stock market token is moved up in addition to right
