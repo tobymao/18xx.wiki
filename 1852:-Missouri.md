@@ -20,15 +20,20 @@
 # <a name="rules-highlights">Rules Highlights</a>
 18MO reimplements the rules of 1846. The draft has been replaced.
 
-Private Company Draft
-* Set up the draft like the 2-player 1846 draft.
-* Randomize the order of the private companies.
+**Private Company Draft**
+* Randomize the order of the private companies and place them in a face-up row.
 * A player may buy any private company or pass (if pass, then player puts $10 on the first private).
 * If a player buys a private that is not first, they must put $5 on each private ahead of it.
 * A player receives any money that has been placed on a private (receive before purchase).
 * In the rare case that a player both cannot buy any item and has less than $10 allowing them to pass, they pass and the $10 comes from the bank.
 
-The 2-player game follows the structure of 1846's 2-player implementation. The teleport ability tokens drop to the map on game setup rather than when the green tile is laid (this rule is not yet implemented on 18xx.games).
+The priority deal goes to the player after the one that purchased the last remaining private company.
+
+**2-Player Game**
+
+The 2-player game follows the structure of 1846's 2-player implementation. The "teleport" ability tokens drop to the map upon game setup rather than when the green tile is laid (this rule is not yet implemented on 18xx.games).
+
+**Rule Changes**
 
 Starting cash:
 * 2 => 600
@@ -36,9 +41,12 @@ Starting cash:
 * 4 => 400
 * 5 => 385
 
-The companies always run in normal descending order (not reversed first OR like 1846).
-
-East St. Louis counts as a stop.
+General
+* The companies always run in normal descending order (not reversed first OR like 1846).
+* East St. Louis counts as a stop.
+* First tile lay costs nothing (except printed costs), second tile costs an additional $20 (plus printed costs).
+* Each company has a teleport printed on its charter, but these spaces are not reserved like in 1846.
+* Mail contract only counts the printed number on the train, not visited stops.
 
 The trains are different, but the counts are the same per rank:
 * Yellow (2Y/3Y): May be bought as a 2 or 3 (both "phase out" on 3E).
@@ -47,8 +55,6 @@ The trains are different, but the counts are the same per rank:
 * Gray (7/8): May be bought as a 7 or 8.
 
 E trains (3E/5E) run like a N/∞, in 1846 train parlance.
-
-First tile lay costs "board cost" plus any connection fees, second tile costs an additional $20, similar to 1861/67 rules.
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
 * None
