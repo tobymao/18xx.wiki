@@ -31,7 +31,7 @@ The priority deal goes to the player after the one that purchased the last remai
 
 **2-Player Game**
 
-The 2-player game follows the structure of 1846's 2-player implementation. The "teleport" ability tokens drop to the map upon game setup rather than when the green tile is laid (this rule is not yet implemented on 18xx.games).
+The 2-player game follows the structure of 1846's 2-player implementation. The "teleport" ability tokens drop to the map upon game setup rather than when the green tile is laid.
 
 **Rule Changes**
 
