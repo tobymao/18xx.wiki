@@ -62,13 +62,13 @@ Welcome to the 18xx.games wiki!
 * [[18MS]]
 * [[18NewEngland]] (alpha)
 * [18NewEngland 2: Northern States](https://github.com/tobymao/18xx/wiki/18NewEngland-2:-Northern-States) (alpha, prototype)
-* [[18NY]] (alpha)
+* [[18NY]] (beta)
 * [[18Rhl:-Rhineland]] (alpha)
 * [[18SJ]] (alpha, prototype)
 * [[18Texas]] (prototype)
 * [[18TN]]
 * [[18Tokaido]] (alpha, prototype)
-* [[18USA]] (prealpha)
+* [[18USA]] (alpha)
 * [[18VA]]
 * [[18ZOO]]
 * [[21Moon]] (alpha, prototype)
