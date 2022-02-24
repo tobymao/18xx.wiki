@@ -21,6 +21,7 @@
 
 # <a name="faq">Frequently Asked Questions</a>
 * Coal and oil resource tiles and rural junctions can not be run through twice with the same train.
+* The Denver metropolis tile's orientation is determined by the corporation that starts there or the first corporation to lay track to the Denver hex (does not need to connect).
 
 # <a name="#variants-and-optional-rules">Variants and Optional Rules</a>
 * 1817 Trains
