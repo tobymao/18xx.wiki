@@ -61,9 +61,11 @@ E trains (3E/5E) run like a N/∞, in 1846 train parlance.
 
 # <a name="implementation-notes">Implementation Notes</a>
 * Current status is "early playtest." Significant changes to the map and gameplay are expected.
+* The teleport abilities are shown in the city names and on the charters. The corporation shown on the city name is removed when it is no longer possible to use the ability there.
 
 # <a name="known-problems">Known Problems</a>  
 * None
 
 # <a name="prototype-changelog">Prototype Changelog</a> 
 2022.02 Initial release
+2022.02.25 Added 5or6 train, changed 5E to $700
