@@ -5,6 +5,7 @@
 [Implementation Notes](#implementation-notes)   
 [Rules Highlights](#rules-highlights)   
 [Gameplay Notes](#gameplay-notes)  
+[Random Seeds](#random-seeds)
 [Prototype Changelog](#prototype-changelog)    
 
 ***
@@ -83,6 +84,12 @@ There has been very little play-testing at the 5 player count.
 * It is not unusual for a corporation to not launch by the end of the game.
 * Idaho Falls, ID / The UP home station can be run through; it is not an endpoint.
 * It takes a minimum of **five** shares for a takeover to occur. Two in the hands of the player President and three in the corporation. Seven controlled shares guarantees the takeover cannot be blocked by a different corporation.
+
+# <a name="random-seeds">Random Seeds</a> 
+* Seed: **1** - White Sulpur Springs & Yellowstone Park comes with a 10% share of MC
+* Seed: **2** - White Sulpur Springs & Yellowstone Park comes with a 10% share of MR
+* Seed: **6** - White Sulpur Springs & Yellowstone Park comes with a 10% share of BAP
+* Seed: **7** - White Sulpur Springs & Yellowstone Park comes with a 10% share of MWS
 
 # <a name="prototype-changelog">Prototype Changelog</a> 
 2021.02.28 ( Scheduled )
