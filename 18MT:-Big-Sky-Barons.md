@@ -85,6 +85,12 @@ There has been very little play-testing at the 5 player count.
 * It takes a minimum of **five** shares for a takeover to occur. Two in the hands of the player President and three in the corporation. Seven controlled shares guarantees the takeover cannot be blocked by a different corporation.
 
 # <a name="prototype-changelog">Prototype Changelog</a> 
+2021.02.28 ( Scheduled )
+* Impl. Fix: Auction priority was pass order, is now left of last to act
+* Impl. Fix: A train bought over and then taken over would not run, but should have.
+* Impl. Fix: The Yellowstone private was usable during any step after running trains. It is now only usable during train buy.
+* Impl. Update: Brown zone clarified
+
 2021.01.29 
 * Rules note: Single shares sold during one turn still count as one transaction, decreasing share value
 * MWR private ability changed to allow 5 way brown upgrade
