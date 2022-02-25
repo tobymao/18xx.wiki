@@ -5,7 +5,7 @@
 [Implementation Notes](#implementation-notes)   
 [Rules Highlights](#rules-highlights)   
 [Gameplay Notes](#gameplay-notes)  
-[Random Seeds](#random-seeds)
+[Random Seeds](#random-seeds)  
 [Prototype Changelog](#prototype-changelog)    
 
 ***
