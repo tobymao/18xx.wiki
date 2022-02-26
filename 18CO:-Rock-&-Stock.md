@@ -5,8 +5,8 @@
 [General Information](#general-information)  
 [Implementation Notes](#implementation-notes)  
 [Rules Highlights](#rules-highlights)  
-[Designer Game Play Notes](#designer-notes)
-[Random Seeds](#random-seeds)
+[Designer Game Play Notes](#designer-notes)  
+[Random Seeds](#random-seeds)  
 [Open Issues](#open-issues)  
 
 ***
