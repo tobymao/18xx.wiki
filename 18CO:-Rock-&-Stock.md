@@ -5,7 +5,8 @@
 [General Information](#general-information)  
 [Implementation Notes](#implementation-notes)  
 [Rules Highlights](#rules-highlights)  
-[Designer Game Play Notes](#designer-notes)  
+[Designer Game Play Notes](#designer-notes)
+[Random Seeds](#random-seeds)
 [Open Issues](#open-issues)  
 
 ***
@@ -71,6 +72,12 @@
 * Upgrading towns to cities may or may not be desirable to the corporations running trains on said track.
 * Use the unique track lay rules to keep opponents from using important track, such as a route to Salt Lake City.
 * Be careful on competing for a route you won't be able to access. Consider investing in corporations likely to complete such routes.
+
+# <a name="random-seeds">Random Seeds</a>  
+* Seed: **1** - Denver Pacific Railway and Telegraph Company comes with a 10% share of DPAC
+* Seed: **2** - Denver Pacific Railway and Telegraph Company comes with a 10% share of KPAC
+* Seed: **5** - Denver Pacific Railway and Telegraph Company comes with a 10% share of CM
+* Seed: **14** - Denver Pacific Railway and Telegraph Company comes with a 10% share of CS
 
 # <a name="open-issues">Open Issues</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18CO)
