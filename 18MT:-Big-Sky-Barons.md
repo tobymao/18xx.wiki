@@ -24,6 +24,8 @@ The game has gone through several rounds of play-testing. No changes to the gene
 
 There has been very little play-testing at the 5 player count.
 
+The MWR private ability is currently a 5 way brown upgrade. For a long time, it was a green upgrade. Games are being reviewed to determine if it should be reverted to a green tile, or possibly allowing either tile.
+
 # <a name="rules-highlights">Rules Highlights</a>
 
 ### Private Auction
@@ -92,7 +94,7 @@ There has been very little play-testing at the 5 player count.
 * Seed: **7** - White Sulpur Springs & Yellowstone Park comes with a 10% share of MWS
 
 # <a name="prototype-changelog">Prototype Changelog</a> 
-2021.02.28 ( Scheduled )
+2021.03.01 ( Scheduled )
 * Impl. Fix: Auction priority was pass order, is now left of last to act
 * Impl. Fix: A train bought over and then taken over would not run, but should have.
 * Impl. Fix: The Yellowstone private was usable during any step after running trains. It is now only usable during train buy.
