@@ -17,7 +17,7 @@
 * [Market](https://18xx.games/market/18MT)  
 
 # <a name="background">Background</a>
-18MT: Big Sky Barons is intended to take the underlying design ideas from [18CO](https://github.com/tobymao/18xx/wiki/18CO) and incorporate them in a shorter, more streamlined game. The extra restrictive track laying rule has been eliminated in favor of using only plain tiles with no branching track. The par zones have been eliminated in favor of using private company hex restrictions to prevent the larger corporations from starting early, with all corporations floating at 50%. Takeovers will not be able to immediately rerun trains that have already run.
+18MT: Big Sky Barons is intended to take the underlying design ideas from [18CO](https://github.com/tobymao/18xx/wiki/18CO:-Rock-&-Stock) and incorporate them in a shorter, more streamlined game. The extra restrictive track laying rule has been eliminated in favor of using only plain tiles with no branching track. The par zones have been eliminated in favor of using private company hex restrictions to prevent the larger corporations from starting early, with all corporations floating at 50%. Takeovers will not be able to immediately rerun trains that have already run.
 
 # <a name="implementation-notes">Implementation Notes</a>
 The game has gone through several rounds of play-testing. No changes to the general gameplay are expected. The focus now is on reviewing specifics such as the par values, train costs, hex costs, etc. Undiscovered game-breaking strategies may still be possible, particularly utilizing the brown zone of the stock market.
