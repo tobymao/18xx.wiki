@@ -7,11 +7,6 @@
 
 **If not stated otherwise all rules of 1830 apply.**
 
-## Setup
-
-* Place tokens of Tobu (Gray) on Kawagoe (A77) and Koshigaya (H76).
-* Place three 10% shares of Tobu (Gray) in the open market (This means Tobu will float immediately after purchase of TR private company)
-
 ## Private Companies
 
 Private companies are NOT closed by exercising their special abilities.
