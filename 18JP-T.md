@@ -11,7 +11,7 @@
 
 Private companies are NOT closed by exercising their special abilities.
 
-| Name | Price | Ability | Income |
+| Name | Price | Income | Ability |
 |---|---|---|---|
 Tokyo Horsecar | ¥20 | ¥5 | |
 Teito Electric Railway | ¥40 | ¥10 | The corporation owning the TER may place a green tile on Shimokitazawa (E87) in addition to its normal tile placement during its turn. A route to Shimokitazawa is not required. <br/>Blocks E87 while owned by player.
