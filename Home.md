@@ -56,6 +56,7 @@ Welcome to the 18xx.games wiki!
 * [[18GA]]
 * [[18GB]] (alpha)
 * [[18Ireland]] (alpha)
+* [18JP-T](https://github.com/tobymao/18xx/wiki/18JPT) (alpha)
 * [[18LosAngeles]]
 * [[18Mag]]
 * [[18MEX]]
