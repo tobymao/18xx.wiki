@@ -31,6 +31,14 @@ Docker Desktop for Windows expects the path for volumes to be /c/<path to code>;
 
 And that's it! If you want the web server to automatically pick-up code changes, make sure to run out of your Linux home directory. A known issue with WSL 2 is that changes on the Windows file system will not be detected.
 
+#### Moving WSL distro to a different disk
+If running low on disk space on default C: drive and you want to move the linux VHD to a different drive (a basic ubuntu VHD is over 4gb):
+1. Follow these [instructions](https://github.com/microsoft/WSL/issues/4482)
+2. In Docker Desktop, under Settings - Resources - WSL Integration, "enable integration for additional distros" for Ubuntu
+3. I now have to start wsl with 'ubuntu' not 'wsl' otherwise paths are not set up right
+
+At this point, VS Code can find files again, and you can successfully 'make' to build and run the server.
+
 ### Developing on Macbooks with Apple M1 / M1 Pro / M1 Max chip
 
 Unfortunately some modules don't fully support Apple Silicon chips so you need some preparations:
