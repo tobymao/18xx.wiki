@@ -43,7 +43,7 @@ If running low on disk space on default C: drive and you want to move the large 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; d:\wsl\docker-desktop  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; d:\wsl\docker-desktop-data  
 4. In Docker Desktop, under Settings - Resources - WSL Integration, you may need "enable integration for additional distros" for Ubuntu if it doesn't end up as the default distro
-5. You may need to log out and back in to kick Docker Desktop to rest art
+5. You may need to log out and back in to kick Docker Desktop to restart
 6. You may now have to start wsl with 'ubuntu' not 'wsl', otherwise home directory is not set up right
 
 At this point, VS Code can find files again, and you can successfully 'make' to build and run the server.
