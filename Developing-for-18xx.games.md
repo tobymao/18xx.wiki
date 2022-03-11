@@ -31,13 +31,24 @@ Docker Desktop for Windows expects the path for volumes to be /c/<path to code>;
 
 And that's it! If you want the web server to automatically pick-up code changes, make sure to run out of your Linux home directory. A known issue with WSL 2 is that changes on the Windows file system will not be detected.
 
-#### Moving WSL distro to a different disk
-If running low on disk space on default C: drive and you want to move the linux VHD to a different drive (a basic ubuntu VHD is over 4gb):
-1. Follow these [instructions](https://github.com/microsoft/WSL/issues/4482)
-2. In Docker Desktop, under Settings - Resources - WSL Integration, "enable integration for additional distros" for Ubuntu
-3. I now have to start wsl with 'ubuntu' not 'wsl' otherwise paths are not set up right
+#### Moving WSL and Docker VHDs to a different disk
+If running low on disk space on default C: drive and you want to move the large linux and docker VHDs to a different drive:
+1. You can move some or all of these VHDs (you can see them with wsl --list)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Ubuntu (or whatever linux distro you're using - 4gb)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; docker-desktop (150mb)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; docker-desktop-data (9gb)  
+2. Use these [instructions](https://github.com/microsoft/WSL/issues/4482)
+3. Important: import into three separate directories because the filenames are all the same. For example  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; d:\wsl\ubuntu  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; d:\wsl\docker-desktop  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; d:\wsl\docker-desktop-data  
+4. In Docker Desktop, under Settings - Resources - WSL Integration, you may need "enable integration for additional distros" for Ubuntu if it doesn't end up as the default distro
+5. You may need to log out and back in to kick Docker Desktop to rest art
+6. You may now have to start wsl with 'ubuntu' not 'wsl', otherwise home directory is not set up right
 
 At this point, VS Code can find files again, and you can successfully 'make' to build and run the server.
+
+There you go, 14gb of VHDs moved in about 10 minutes.
 
 ### Developing on Macbooks with Apple M1 / M1 Pro / M1 Max chip
 
