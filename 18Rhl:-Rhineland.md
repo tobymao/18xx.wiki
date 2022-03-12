@@ -56,6 +56,8 @@
 
 * When paying dividend, for the stock price to increase, the total revenue must be equal to or higher than the current share price. Dividend for shares in treasury is paid to the corporation. Dividend for shares in the open market remains in the Bank.
 
+* 6 trains are available after the first 5 train is purchased. 8 trains are available after the first 6 is purchased.
+
 * Game ends when the OR set is completed after Bank has broken. Bankruptcy does not end the game, and bankrupt players must sell all their shares. This might leave corporations without director - in which case the corporation is under receivership until someone becomes owner of 20% or more of the corporation. Note! If a corporation is forced to buy a train, and the current director goes bankrupt, the new director will have to buy that train.
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
