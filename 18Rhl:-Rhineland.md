@@ -30,15 +30,15 @@
 
 * Initial auction is similar to 1830.
 
-* The private companies bought during initial auction can never be sold. They are closed when phase 6 starts (unless closed earlier - see description of each). But the private companies has some special effect that the owner can use during the play.
+* The private companies bought during initial auction can never be sold. They are closed when a 5 train is purchased (unless closed earlier - see description of each). Private companies 1-4 have some special effect that the owner can use during the play.
 
-* Corporations float at 50% (exception is the orange Krefelder Eisenbahngesellschaft (KEG) corporation that float at 60% as the first three shares are 20% each).
+* Corporations float at 50% (exception is the orange Krefelder Eisenbahngesellschaft (KEG) corporation that floats at 60% as the first three certificates are 20% each).
 
-* Corporations floated are incremental cap (with one exception - see next bullet). When they are floated the remaining shares are moved to treasury. Corporation receives the price of the floated shares as treasury (exception RhE which receives only price for president share - remaining 3 received when there is a link Aachen - Düren - Köln). At the end of the SR that the corporation floated, the stock price goes up 1 step (unless it is already at the top).
+* Corporations floated are incremental cap (with one exception - see next bullet). When they are floated the remaining shares are moved to treasury. Corporation receives the price of the purchased shares as treasury (exception RhE which receives only the price for president share - the price of the remaining 3 shares is received when there is a link Aachen - Düren - Köln). At the end of the SR that the corporation floated, the stock price goes up 1 step (unless it is already at the top).
 
 * For Corporations that float in phase 5 (or later) instead use full capitalization. This means that the Corporation treasury receives corresponding to 100% of the share value. The remaining unsold IPO shares are moved to the Market. Full capitalization Corporations do not the "1 step up" bonus that are mentioned in the previous bullet.
 
-* Shares sold goes down at most one step.
+* When shares are sold, the price goes down one row regardless of how many shares were sold.
 
 * Towns are not counted for distance. Routes may not start/stop in town.
 
@@ -46,17 +46,17 @@
   * **Eastern Ruhr bonus** (Östliches Ruhrgebeit): A route starting/ending in eastern Ruhr gets from 20M to 50M depending on how many links (1-4) that has been established to this area.
   * **Montan bonus**: Check how many Coal mine (K) and Steel mill (S) that are part of the route. K/S are part of the route if the route passes a hex with that icon, or if the route use one of the connections to eastern Ruhr area. Note: The S icon is counted if Siegerland is part of the route.
     * Montan Bonus is 20M per K and S pair. 40M in brown and gray phases.
-  * **Eisern Rhein bonus** (Iron Rhein): A route from Roermond to eastern Ruhr. Note! A token in Roermond makes this bonus only available for the tokening corporation.
+  * **Eisern Rhein bonus** (Iron Rhein, ERh): A route from Roermond to eastern Ruhr gets 80M. Note! A token in Roermond makes this bonus only available for the owning corporation.
 
 * The 8 train is called "The Rheingold-Express". This is a train that can visit any number of cities, off-board and towns. But it only counts the best 8 cities and off-boards.
   * Towns do not count for income
-  * Rheingold Express never count Montan or Eisern Rhein bonuses.
+  * Rheingold Express never counts Montan or Eisern Rhein bonuses.
   * Rheingold Express must start in one of the off-board hexes with a RGE icon (A4, A6, L11, L13) and must run towards an RGE icon on the other side of the board.
-  * If Rheingold Express manage to run from RGE in the North, to RGE in the South (or vice versa) any Rhine Metropolis hex (Duisburg, Düsseldorf, Köln) it visits are counted double.
+  * If Rheingold Express connects RGE in the North to RGE in the South, all Rhine Metropolis hexes (Duisburg, Düsseldorf, Köln) it visits are doubled.
 
-* When paying dividend, for the stock price to increase, the total revenue must be equal to, or higher than, the current share price. Dividend for shares in IPO goes into the corporation treasury. Dividend for shares in the open market remains in the Bank.
+* When paying dividend, for the stock price to increase, the total revenue must be equal to or higher than the current share price. Dividend for shares in treasury is paid to the corporation. Dividend for shares in the open market remains in the Bank.
 
-* Game ends when the OR set is completed after Bank has broken. Bankrupt players will sell all their shares. This might leave corporations without director - in which case they are under receivership until someone becomes owner of 20% or more of the corporation. Note! If a corporation is forced to buy a train, and the current director goes bankrupt, the new director will have to buy that train.
+* Game ends when the OR set is completed after Bank has broken. Bankruptcy does not end the game, and bankrupt players must sell all their shares. This might leave corporations without director - in which case the corporation is under receivership until someone becomes owner of 20% or more of the corporation. Note! If a corporation is forced to buy a train, and the current director goes bankrupt, the new director will have to buy that train.
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
 
@@ -64,14 +64,14 @@
   * Münster and Minden - if tokened by another corporation these are worth 0.
   * Boxtel - similar to Münster and Minden, worth zero if tokened by another corporation.
   * Roermond - similar to Münster and Minden. Also, the ERh bonus cannot be gained if tokened by another corporation.
-* Venlo and Siegerland does give off-board revenue even if tokened by another corporation. And Siegerland can be the Steel mill part of a Montan Bonus.
+* Venlo and Siegerland give off-board revenue even if tokened by another corporation. And Siegerland can be the Steel mill part of a Montan Bonus.
 * The following applies to the three Rhine Metropolis (Duisburg, Düsseldorf, Köln) hexes:
   * When they are a yellow hex the East side of Duisburg and East side of Düsseldorf has two city slots belonging to the same city. For Köln the two West city slots are both Köln. This means that you are not allowed to have a route contain both the north and south city slot of the same city. But running from one of them to the other side is OK (if you managed to pass Rhine in some other hex).
   * When they are a green hex it is now one city with three slots. Any token is regarded as being on both East and West side. If a route enters the hex from one direction and leaves from the other (East to West or reverse) then the ferry (Trajekt) is used which gives 30 in revenue instead of the 40 you get if you stay on one side.
   * When they are a brown or gray hex it is now a normal city with multiple slots. The ferries have been rusted and replaced with a real bridge.
   * More information can be found [on the BGG rule forum](https://boardgamegeek.com/thread/2553217/clarification-river-crossing-rules).
 * Private 4 (Trajectanstalt) has a token teleport but this can only be used as part of the private ability to upgrade Köln / Düsseldorf / Duisburg hex to green, and not as a separate tokening. See [forum thread about this](https://boardgamegeek.com/thread/789086/trajektanstalt-teleport-power).
-* Private 5 gives a GVE share and GVE does not receive any money in treasury for that one. When GVE president share is bought, put 3 times par value in treasury (president share plus the one received when buying private 5). See [forum thread about this](https://boardgamegeek.com/thread/2754995/rhe-and-gve-capitalization).
+* Private 5 gives a GVE share. When GVE president share is bought, put 3 times par value in treasury (president share plus the one received when buying private 5). See [forum thread about this](https://boardgamegeek.com/thread/2754995/rhe-and-gve-capitalization).
 * RhE does receive the winning bid as starting treasury. The 3 shares that are moved to bank pool gets 3 times the par put aside next to it.
     The RhE president decide a par value, but can *only* choose 70, 75 or 80 mark. See [forum thread about this](https://boardgamegeek.com/thread/2754995/rhe-and-gve-capitalization).
 * The following routes are illegal, as they are the same off-board area:
@@ -97,6 +97,6 @@
 * In the physical first version of 18Rhl, published by Marflow Games, the orange corporation was named Krefeld-Kreis-Kempener Eisenbahn. It has been renamed to Krefelder Eisenbahngesellschaft.
 
 # <a name="known-problems">Known Problems</a>
-* Corporation that becomes president less after a bankruptcy probably crashes the game; work is ongoing to fix this.
+* Corporation that has no president after a bankruptcy probably crashes the game; work is ongoing to fix this.
 * Ratingen variants is missing from the linked rules.
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18Rhl)
