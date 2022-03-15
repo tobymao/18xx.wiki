@@ -36,6 +36,7 @@ Welcome to the 18xx.games wiki!
 * [[1860]]
 * [[1861]]
 * [[1862]]
+* [[1866]] (alpha, prototype)
 * [[1867]]
 * [[1870]]
 * [Harzbahn 1873](https://github.com/tobymao/18xx/wiki/Harzbahn-1873)
