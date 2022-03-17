@@ -61,6 +61,7 @@ Welcome to the 18xx.games wiki!
 * [[18LosAngeles]]
 * [[18Mag]]
 * [[18MEX]]
+* [[18MT:-Big-Sky-Barons]]
 * [[18MS]]
 * [[18NewEngland]] (alpha)
 * [18NewEngland 2: Northern States](https://github.com/tobymao/18xx/wiki/18NewEngland-2:-Northern-States) (alpha, prototype)
