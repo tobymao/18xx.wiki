@@ -21,60 +21,61 @@ Welcome to the 18xx.games wiki!
 * [[1817]]
 * [[1817NA]]
 * [[1817WO]]
-* [[1822]] (beta)
+* [[1822]]
 * [[1824]] (pre-alpha)
 * [[1825]] (beta)
 * [[1828.Games]]
 * [[1830]]
 * [[1836Jr-30]]
-* [[1836Jr-56]] (alpha)
+* [[1836Jr-56]] (beta)
 * [[1840]] (beta)
 * [[1846]]
 * [[1849]]
-* [1852: Missouri](https://github.com/tobymao/18xx/wiki/1852:-Missouri) (alpha, prototype)
-* [[1856]] (alpha)
+* [1852: Missouri](https://github.com/tobymao/18xx/wiki/1852:-Missouri) (prototype)
+* [[1856]] (beta)
 * [[1860]]
 * [[1861]]
 * [[1862]]
-* [[1866]] (alpha, prototype)
+* [[1866]] (prototype)
 * [[1867]]
 * [[1870]]
+* The Old Prince 1871 (prototype)
 * [Harzbahn 1873](https://github.com/tobymao/18xx/wiki/Harzbahn-1873)
-* [[1877]] (alpha, prototype)
+* [[1877]] (prototype)
 * [[1882]]
 * [[1888]] (prototype)
 * [[1889]]
 * [[1893]]
 * [[18AL]]
-* [[18Carolinas]] (alpha, prototype)
+* [[18Carolinas]] (prototype)
 * [[18Chesapeake]]
 * [18Chesapeake: Off the Rails](https://github.com/tobymao/18xx/wiki/18Chesapeake:-Off-the-Rails)
 * [18CO: Rock & Stock](https://github.com/tobymao/18xx/wiki/18CO:-Rock-&-Stock)
-* [[18CZ]] (beta)
-* [[18DE]] (alpha)
+* [[18CZ]]
+* [[18DE]] (prorotype)
 * [[18EU]] (beta)
-* [[18FL]] (beta)
+* [[18FL]]
 * [[18GA]]
 * [[18GB]] (alpha)
-* [[18Ireland]] (alpha)
+* [[18Ireland]]
 * [18JP-T](https://github.com/tobymao/18xx/wiki/18JPT) (alpha)
 * [[18LosAngeles]]
 * [[18Mag]]
 * [[18MEX]]
-* [[18MT:-Big-Sky-Barons]]
 * [[18MS]]
-* [[18NewEngland]] (alpha)
+* [[18MT:-Big-Sky-Barons]] (beta)
+* [[18NewEngland]] (beta)
 * [18NewEngland 2: Northern States](https://github.com/tobymao/18xx/wiki/18NewEngland-2:-Northern-States) (alpha, prototype)
 * [[18NY]] (beta)
 * [[18Rhl:-Rhineland]] (alpha)
-* [[18SJ]] (alpha, prototype)
+* [[18SJ]] (prototype)
 * [[18Texas]] (prototype)
 * [[18TN]]
-* [[18Tokaido]] (alpha, prototype)
+* [[18Tokaido]] (prototype)
 * [[18USA]] (alpha)
-* [[18VA]]
+* [[18VA]] (beta)
 * [[18ZOO]]
-* [[21Moon]] (alpha, prototype)
+* [[21Moon]] (prototype)
 * [Uncle Lachlan's 18 Christmas Eve](https://github.com/tobymao/18xx/wiki/Uncle-Lachlan's-18-Christmas-Eve) (alpha, prototype)
 ***
 
