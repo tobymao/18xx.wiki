@@ -97,6 +97,7 @@
 # <a name="implementation-notes">Implementation Notes</a>
 
 * In the physical first version of 18Rhl, published by Marflow Games, the orange corporation was named Krefeld-Kreis-Kempener Eisenbahn. It has been renamed to Krefelder Eisenbahngesellschaft.
+* The rules do allow for laying tiles via private companies after a train buy. But that could be problematic from an implementation angle, while giving only a small benefit. So therefor this possibility was stopped. [An issue was created on this](https://github.com/tobymao/18xx/issues/7497).
 
 # <a name="known-problems">Known Problems</a>
 * Corporation that has no president after a bankruptcy probably crashes the game; work is ongoing to fix this.
