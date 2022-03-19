@@ -3,6 +3,7 @@
 [General Information](#general-information)   
 [Rules Clarifications](#rules-clarifications)   
 [Variants and Optional Rules](#variants)
+
 [Implementation Notes](#implementation-notes)   
 [Known Problems](#known-problems)   
 
