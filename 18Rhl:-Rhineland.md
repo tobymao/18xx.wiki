@@ -60,6 +60,26 @@
 
 * Game ends when the OR set is completed after Bank has broken. Bankruptcy does not end the game, and bankrupt players must sell all their shares. This might leave corporations without director - in which case the corporation is under receivership until someone becomes owner of 20% or more of the corporation. Note! If a corporation is forced to buy a train, and the current director goes bankrupt, the new director will have to buy that train.
 
+## Trajekts
+
+Trajekts are ferrys that exists in the game for the 3 Rhine Metropolis hexes when they have green tiles.
+
+These tiles are a bit special. They do look like two cities, but in reality they work as a 3 slot city.
+
+Some effects of this:
+* If not all three slots are tokened, the hex is passable for all corporations.
+* If all three slots are tokened, the hex are passable for the three corporations with tokens there.
+* Token location (west or east side of Rhine) do affect if the trajekt will be used when passing through the hex.
+* If trajekt is used the revenue for the hex will be 30 Mark instead of 40 Mark.
+
+When upgraded to brown, the hex becomes a normal 3 slot city.
+
+Here is an example of a route that uses the trajekt in Duisburg, while passing through the other metropolises without using the ferry:
+![image](https://user-images.githubusercontent.com/2631151/159160898-b16ef32c-9332-4ae4-975a-478d86e40e04.png)
+
+In this example BME can route through the east bank of Duisburg and do not have to use the ferry, so Duisburg pays 40 Mark. Even though both slots on the east side of Duisburg are tokened, Duisburg are still passable for BME as the west slot is still open.
+![image](https://user-images.githubusercontent.com/2631151/159161264-3f53f035-90a3-4a6c-8cc1-a6de3c2a4558.png)
+
 # <a name="rules-clarifications">Rules Clarifications</a>  
 
 * The following red hexes have special handling if tokened:
