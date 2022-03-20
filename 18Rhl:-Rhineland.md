@@ -107,13 +107,13 @@ In this example BME can route through the east bank of Duisburg and do not have 
 
 # <a name="variants">Variants and Optional Rules</a>  
 
-* All official variants from the Rule book are supported.
+All official variants from the Rule book are supported.
 
 The gray tiles in the standard version are the following:
 
 ![image](https://user-images.githubusercontent.com/2631151/159161438-c9ff3b49-bbb9-40f5-b6a8-bab4a8e5e81f.png)
 
-When using the promotion tiles variant the gray tiles become:
+When using the _promotion tiles_ variant the gray tiles become:
 
 ![image](https://user-images.githubusercontent.com/2631151/159161460-a6739b4b-6c58-4124-ba59-71abc4daa2f8.png)
 
