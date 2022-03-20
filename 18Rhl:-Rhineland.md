@@ -117,6 +117,12 @@ When using the promotion tiles variant the gray tiles become:
 
 ![image](https://user-images.githubusercontent.com/2631151/159161460-a6739b4b-6c58-4124-ba59-71abc4daa2f8.png)
 
+The gray Essen tile is only possible to place in the Essen hex (D13). The town on the hex has revenue 20 and can be rotated in any way.
+
+The gray Duisburg tile (949) has a 20 revenue town, but this tile can only use orientation so that town is located on the north-west exit.
+
+The gray Moers tile has a 10 revenue town. Can be rotated in two ways depending on how the brown Moers tile is rotated.
+
 * The official Ratingen variant will be linked to when it appears on Marflow's homepage. Here are brief explanation of the changes applied for the Ratingen variant:
   * Private 1 (Angertalbahn) replaces private 1 in base game. The ability of private 1 is changed to giving the owner the possibility for an extra tile lay in hex E12 but requires unblocked track link to E12. Also, using the private 1 ability closes the private.
   * New map tiles for Hex E10 and E12.
