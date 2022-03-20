@@ -60,6 +60,24 @@
 
 * Game ends when the OR set is completed after Bank has broken. Bankruptcy does not end the game, and bankrupt players must sell all their shares. This might leave corporations without director - in which case the corporation is under receivership until someone becomes owner of 20% or more of the corporation. Note! If a corporation is forced to buy a train, and the current director goes bankrupt, the new director will have to buy that train.
 
+# <a name="rules-clarifications">Rules Clarifications</a>  
+
+* The following red hexes have special handling if tokened:
+  * Münster and Minden - if tokened by another corporation these are worth 0.
+  * Boxtel - similar to Münster and Minden, worth zero if tokened by another corporation.
+  * Roermond - similar to Münster and Minden. Also, the ERh bonus cannot be gained if tokened by another corporation.
+* Venlo and Siegerland give off-board revenue even if tokened by another corporation. And Siegerland can be the Steel mill part of a Montan Bonus.
+* _Private 4_ (Trajektanstalt) has a token teleport but this can only be used as part of the private ability to upgrade Köln / Düsseldorf / Duisburg hex to green, and not as a separate tokening. See [forum thread about this](https://boardgamegeek.com/thread/789086/trajektanstalt-teleport-power).
+* _Private 5_ (Niederrheinische Licht- und Kraftwerke) gives a GVE share. When GVE president share is bought, put 3 times par value in treasury (president share plus the one received when buying private 5). See [forum thread about this](https://boardgamegeek.com/thread/2754995/rhe-and-gve-capitalization).
+* RhE does receive the winning bid of _Private 6_ as starting treasury. The 3 shares that are moved to bank pool gets 3 times the par put aside next to it.
+    The RhE president decide a par value, but can *only* choose 70, 75 or 80 mark. See [forum thread about this](https://boardgamegeek.com/thread/2754995/rhe-and-gve-capitalization).
+* The following routes are illegal, as they are the same off-board area:
+  * Hamburg to Berlin in north east
+  * Nimwegen to Arnheim in the north
+  * Basel to Frankfurt in south east
+  * C14 to D15 (Östliches Ruhrgebiet)
+  * Two cities on a single bank routes on yellow Rhine Metropolis hexes (but see Trajekt below)
+
 ## Trajekts
 
 Trajekts are ferrys that exists in the game for the 3 Rhine Metropolis hexes when they have green tiles.
@@ -82,28 +100,7 @@ In this example BME can route through the east bank of Duisburg and do not have 
 
 ![image](https://user-images.githubusercontent.com/2631151/159161264-3f53f035-90a3-4a6c-8cc1-a6de3c2a4558.png)
 
-# <a name="rules-clarifications">Rules Clarifications</a>  
-
-* The following red hexes have special handling if tokened:
-  * Münster and Minden - if tokened by another corporation these are worth 0.
-  * Boxtel - similar to Münster and Minden, worth zero if tokened by another corporation.
-  * Roermond - similar to Münster and Minden. Also, the ERh bonus cannot be gained if tokened by another corporation.
-* Venlo and Siegerland give off-board revenue even if tokened by another corporation. And Siegerland can be the Steel mill part of a Montan Bonus.
-* The following applies to the three Rhine Metropolis (Duisburg, Düsseldorf, Köln) hexes:
-  * When they are a yellow hex the East side of Duisburg and East side of Düsseldorf has two city slots belonging to the same city. For Köln the two West city slots are both Köln. This means that you are not allowed to have a route contain both the north and south city slot of the same city. But running from one of them to the other side is OK (if you managed to pass Rhine in some other hex).
-  * When they are a green hex it is now one city with three slots. Any token is regarded as being on both East and West side. If a route enters the hex from one direction and leaves from the other (East to West or reverse) then the ferry (Trajekt) is used which gives 30 in revenue instead of the 40 you get if you stay on one side.
-  * When they are a brown or gray hex it is now a normal city with multiple slots. The ferries have been rusted and replaced with a real bridge.
-  * More information can be found [on the BGG rule forum](https://boardgamegeek.com/thread/2553217/clarification-river-crossing-rules).
-* Private 4 (Trajectanstalt) has a token teleport but this can only be used as part of the private ability to upgrade Köln / Düsseldorf / Duisburg hex to green, and not as a separate tokening. See [forum thread about this](https://boardgamegeek.com/thread/789086/trajektanstalt-teleport-power).
-* Private 5 gives a GVE share. When GVE president share is bought, put 3 times par value in treasury (president share plus the one received when buying private 5). See [forum thread about this](https://boardgamegeek.com/thread/2754995/rhe-and-gve-capitalization).
-* RhE does receive the winning bid as starting treasury. The 3 shares that are moved to bank pool gets 3 times the par put aside next to it.
-    The RhE president decide a par value, but can *only* choose 70, 75 or 80 mark. See [forum thread about this](https://boardgamegeek.com/thread/2754995/rhe-and-gve-capitalization).
-* The following routes are illegal, as they are the same off-board area:
-  * Hamburg to Berlin in north east
-  * Nimwegen to Arnheim in the north
-  * Basel to Frankfurt in south east
-  * C14 to D15 (Östliches Ruhrgebiet)
-  * Two cities on a single bank routes on yellow Rhine Metropolis hexes (see above)
+More information can be found [on the BGG rule forum](https://boardgamegeek.com/thread/2553217/clarification-river-crossing-rules).
 
 # <a name="variants">Variants and Optional Rules</a>  
 
