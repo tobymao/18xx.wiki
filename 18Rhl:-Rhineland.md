@@ -38,11 +38,11 @@
 
 * Corporations floated are incremental cap (with one exception - see next bullet). When they are floated the remaining shares are moved to treasury. Corporation receives the price of the purchased shares as treasury (exception RhE which receives only the price for president share - the price of the remaining 3 shares is received when there is a link Aachen - Düren - Köln). At the end of the SR that the corporation floated, the stock price goes up 1 step (unless it is already at the top).
 
-* For Corporations that float in phase 5 (or later) instead use full capitalization. This means that the Corporation treasury receives corresponding to 100% of the share value. The remaining unsold IPO shares are moved to the Market. Full capitalization Corporations do not the "1 step up" bonus that are mentioned in the previous bullet.
+* For Corporations that float in phase 5 (or later) instead use full capitalization. This means that the Corporation treasury receives corresponding to 100% of the share value. The remaining unsold IPO shares are moved to the Market. Full capitalization Corporations do not get the "1 step up" bonus during the SR that it floats (as are mentioned in the previous bullet).
 
-* When shares are sold, the price goes down one row regardless of how many shares were sold.
+* When shares are sold, the price goes down one row regardless of how many shares were sold and who is selling.
 
-* Towns are not counted for distance. Routes may not start/stop in town.
+* Towns are not counted for distance. Routes may not start/stop in town. 8 trains (see below) ignores towns.
 
 * There are several bonus available for routes:
   * **Eastern Ruhr bonus** (Östliches Ruhrgebeit): A route starting/ending in eastern Ruhr gets from 20M to 50M depending on how many links (1-4) that has been established to this area.
