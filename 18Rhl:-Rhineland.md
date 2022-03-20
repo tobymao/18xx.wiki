@@ -74,10 +74,12 @@ Some effects of this:
 
 When upgraded to brown, the hex becomes a normal 3 slot city.
 
-Here is an example of a route that uses the trajekt in Duisburg, while passing through the other metropolises without using the ferry:
+Here is an example of a route that uses the trajekt in Duisburg, while passing through the other metropolises without using the ferry.
+
 ![image](https://user-images.githubusercontent.com/2631151/159160898-b16ef32c-9332-4ae4-975a-478d86e40e04.png)
 
 In this example BME can route through the east bank of Duisburg and do not have to use the ferry, so Duisburg pays 40 Mark. Even though both slots on the east side of Duisburg are tokened, Duisburg are still passable for BME as the west slot is still open.
+
 ![image](https://user-images.githubusercontent.com/2631151/159161264-3f53f035-90a3-4a6c-8cc1-a6de3c2a4558.png)
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
