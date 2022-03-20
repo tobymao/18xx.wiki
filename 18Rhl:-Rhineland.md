@@ -123,15 +123,17 @@ The gray Duisburg tile (949) has a 20 revenue town, but this tile can only use o
 
 The gray Moers tile has a 10 revenue town. Can be rotated in two ways depending on how the brown Moers tile is rotated.
 
-* The official Ratingen variant will be linked to when it appears on Marflow's homepage. Here are brief explanation of the changes applied for the Ratingen variant:
-  * Private 1 (Angertalbahn) replaces private 1 in base game. The ability of private 1 is changed to giving the owner the possibility for an extra tile lay in hex E12 but requires unblocked track link to E12. Also, using the private 1 ability closes the private.
-  * New map tiles for Hex E10 and E12.
-  * New track tiles 1910 and 1911 that is used to upgrade Hex E10.
+## The Ratingen variant
+
+The official Ratingen variant will be linked to when it appears on Marflow's homepage. Here are brief explanation of the changes applied for the Ratingen variant:
+* Private 1 (Angertalbahn) replaces private 1 in base game. The ability of private 1 is changed to giving the owner the possibility for an extra tile lay in hex E12 but requires unblocked track link to E12. Also, using the private 1 ability closes the private.
+* New map tiles for Hex E10 and E12.
+* New track tiles 1910 and 1911 that is used to upgrade Hex E10.
 ![image](https://user-images.githubusercontent.com/2631151/159161523-3de0bc2e-3920-4dc1-bcb0-8f2ebaa667a6.png)
 ![image](https://user-images.githubusercontent.com/2631151/159161533-b7b1e29e-739e-4eab-b259-4ac152109cf7.png)
 
-  * Hex E12 is barred from laying a yellow tile there until green phase, and only owner of private 1 may place a tile there. This restriction becomes obsolete after beginning of brown phase.
-  * Revenue of any route that includes both E12 and at least one steel mill will get a 30 Mark bonus. Rheingold express trains does not get this bonus as it does not transport Steel.
+* Hex E12 is barred from laying a yellow tile there until green phase, and only owner of private 1 may place a tile there. This restriction becomes obsolete after beginning of brown phase.
+* Revenue of any route that includes both E12 and at least one steel mill will get a 30 Mark bonus. Rheingold express trains does not get this bonus as it does not transport Steel.
 
 # <a name="implementation-notes">Implementation Notes</a>
 
