@@ -34,6 +34,8 @@
 
 * Corporations float at 50% (exception is the orange Krefelder Eisenbahngesellschaft (KEG) corporation that floats at 60% as the first three certificates are 20% each).
 
+![image](https://user-images.githubusercontent.com/2631151/159162022-d2bcdc47-4415-4fd0-b039-0cfe66887a35.png)
+
 * Corporations floated are incremental cap (with one exception - see next bullet). When they are floated the remaining shares are moved to treasury. Corporation receives the price of the purchased shares as treasury (exception RhE which receives only the price for president share - the price of the remaining 3 shares is received when there is a link Aachen - Düren - Köln). At the end of the SR that the corporation floated, the stock price goes up 1 step (unless it is already at the top).
 
 * For Corporations that float in phase 5 (or later) instead use full capitalization. This means that the Corporation treasury receives corresponding to 100% of the share value. The remaining unsold IPO shares are moved to the Market. Full capitalization Corporations do not the "1 step up" bonus that are mentioned in the previous bullet.
