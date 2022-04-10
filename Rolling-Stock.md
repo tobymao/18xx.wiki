@@ -13,7 +13,9 @@
 ## Rolling Stock (V1)
 * Designed by Björn Rabenstein
 * 3-5 Players
-* [Rules](http://rabenste.in/rollingstock/rules.pdf)
+* [Concise rules](http://rabenste.in/rollingstock/rules.pdf)
+* [Learning rules](http://rabenste.in/rollingstock/learning_the_game.pdf)
+* [Player's guide](http://rabenste.in/rollingstock/players_guide.pdf)
 * [BoardGameGeek](https://boardgamegeek.com/boardgame/99630/rolling-stock)
 
 ## Rolling Stock Stars (V2)
