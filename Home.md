@@ -76,6 +76,7 @@ Welcome to the 18xx.games wiki!
 * [[18VA]] (beta)
 * [[18ZOO]]
 * [[21Moon]] (prototype)
+* [Rolling Stock](https://github.com/tobymao/18xx/wiki/Rolling-Stock) (alpha)
 * [Uncle Lachlan's 18 Christmas Eve](https://github.com/tobymao/18xx/wiki/Uncle-Lachlan's-18-Christmas-Eve) (alpha, prototype)
 ***
 
