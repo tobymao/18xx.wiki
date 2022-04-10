@@ -1,0 +1,46 @@
+# Table of Contents
+
+[General Information](#general-information)   
+[Rules Highlights](#rules-highlights)   
+[Rules Clarifications](#rules-clarifications)   
+[Variants and Optional Rules](#variants)  
+[Implementation Notes](#implementation-notes)   
+[Known Problems](#known-problems)   
+
+***
+
+# <a name="general-information">General Information</a>
+## Rolling Stock (V1)
+* Designed by Björn Rabenstein
+* 3-5 Players
+* [Rules](http://rabenste.in/rollingstock/rules.pdf)
+* [BoardGameGeek](https://boardgamegeek.com/boardgame/99630/rolling-stock)
+
+## Rolling Stock Stars (V2)
+* Designed by Björn Rabenstein
+* 2-6 Players
+* [Rules](https://github.com/beorn7/rolling_stock/blob/master/rules.pdf)
+* [Rules](https://boardgamegeek.com/filepage/206631/rolling-stock-stars-rules)
+* [BoardGameGeek](https://boardgamegeek.com/boardgame/298154/rolling-stock-stars)
+
+# <a name="rules-highlights">Rules Highlights</a>
+
+* This is not an 18xx game, but shares many features of one
+* TBD
+
+# <a name="rules-clarifications">Rules Clarifications</a>
+
+* None
+
+# <a name="variants">Variants and Optional Rules</a>
+
+* A short game is an option for V1. No purple companies will be used.
+* Rolling Stock Stars can be selected from the Rolling Stock page
+
+# <a name="implementation-notes">Implementation Notes</a>
+
+* The "Auto" tab allows you to enable auto-passing through Closing rounds. Normally this will disable automatically when the Operating Costs increase, but this may be optionally disabled.
+
+# <a name="known-problems">Known Problems</a>
+
+* https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+Rolling
