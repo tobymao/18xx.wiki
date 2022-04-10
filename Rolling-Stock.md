@@ -40,6 +40,7 @@
 # <a name="implementation-notes">Implementation Notes</a>
 
 * The "Auto" tab allows you to enable auto-passing through Closing rounds. Normally this will disable automatically when the Operating Costs increase, but this may be optionally disabled.
+* Note that the Acquisition and Closing Rounds are quite different from any other game on the site. There is no order defined between players, so everyone can make their moves at the same time. Because of this, in hotseat and in master-mode, there are multiple "pass" buttons - one for each active player.
 
 # <a name="known-problems">Known Problems</a>
 
