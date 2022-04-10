@@ -27,8 +27,12 @@
 
 # <a name="rules-highlights">Rules Highlights</a>
 
-* This is not an 18xx game, but shares many features of one
-* TBD
+* This is not an 18xx game, but shares many features of one. With a lot of squinting, you could call it “18xx – the card game”.
+* Pure financial game without map. The network is modeled by synergies between companies.
+* An (arguably) more realistic and sophisticated stock market.
+* There are many companies, with auctions throughout the game (similar to what was later popularized by [1822](1822)).
+* When bought by corporations, the companies also take the role of trains in conventional 18xx. They don't rust directly but inflict cost of ownership similar to [Harzbahn 1873](Harzbahn-1873).
+* Companies can also do an IPO to start a corporation.
 
 # <a name="rules-clarifications">Rules Clarifications</a>
 
