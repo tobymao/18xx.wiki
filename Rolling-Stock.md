@@ -36,7 +36,7 @@
 
 # <a name="rules-clarifications">Rules Clarifications</a>
 
-* None
+* The designer (Björn) recommends that the highest value company for each color is used in Rolling Stock (this is the rule in Rolling Stock Stars). Based on his and Toby's recommendation, this is the default for Rolling Stock.
 
 # <a name="variants">Variants and Optional Rules</a>
 
