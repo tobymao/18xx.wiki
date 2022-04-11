@@ -12,7 +12,7 @@
 # <a name="general-information">General Information</a>
 ## Rolling Stock (V1)
 * Designed by Björn Rabenstein
-* 3-5 Players
+* 2-6 Players
 * [Concise rules](http://rabenste.in/rollingstock/rules.pdf)
 * [Learning rules](http://rabenste.in/rollingstock/learning_the_game.pdf)
 * [Player's guide](http://rabenste.in/rollingstock/players_guide.pdf)
