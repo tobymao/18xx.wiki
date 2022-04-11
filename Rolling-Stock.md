@@ -21,8 +21,8 @@
 ## Rolling Stock Stars (V2)
 * Designed by Björn Rabenstein
 * 2-6 Players
-* [Base Game Rules](https://github.com/beorn7/rolling_stock/blob/master/rules.pdf)
-* [Stars Rules](https://boardgamegeek.com/filepage/206631/rolling-stock-stars-rules)
+* [Plain PDF of Stars Rules](https://github.com/beorn7/rolling_stock/blob/master/rules.pdf)
+* [BGG Stars Rules with images](https://boardgamegeek.com/filepage/206631/rolling-stock-stars-rules)
 * [BoardGameGeek](https://boardgamegeek.com/boardgame/298154/rolling-stock-stars)
 
 # <a name="rules-highlights">Rules Highlights</a>
