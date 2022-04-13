@@ -22,5 +22,6 @@
 
 # <a name="implementation-notes">Implementation Notes</a>
 
+The Union Bank value is always included in the owning player's value from the beginning of the game, not just added when the game concludes.
 
 # <a name="known-problems">Known Problems</a>
