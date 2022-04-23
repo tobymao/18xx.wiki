@@ -16,7 +16,8 @@ Auto Routing may not find an optimal set of routes for every situation. It may t
 
 Games with large maps and "Lawson" style track are more likely to timeout.
 
-Auto Routing will not always find the optimal routes for games that require the home token to be used for at least one route or that require routes to intersect (such as 1860, 1862 and Harzbahn 1873).
+Auto Routing will not always find the optimal routes for games that require the home token to be used for at least one route or that require routes to intersect (such as 1860, 1862 and Harzbahn 1873). 
+It neither works with title like 18ZOO because of the powers that bends rules (like wings).
 
 Routes are calculated on your local computer (not the server), so it will likely be faster on computers versus phones.
 
