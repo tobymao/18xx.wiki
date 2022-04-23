@@ -27,7 +27,7 @@
 
 # <a name="rules-highlights">Rules Highlights</a>
 
-* This is not an 18xx game, but shares many features of one. With a lot of squinting, you could call it “18xx – the card game”.
+* This is not an 18xx game, but shares some features of one. With a lot of squinting, you could call it “18xx – the card game”. Some players also felt resemblance to _Outpost_ or even _Power Grid_. But in most parts, it's a fairly unique game.
 * Pure financial game without map. The network is modeled by synergies between companies.
 * An (arguably) more realistic and sophisticated stock market.
 * There are many companies, with auctions throughout the game (similar to what was later popularized by [1822](1822)).
