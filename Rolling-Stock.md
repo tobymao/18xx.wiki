@@ -32,7 +32,7 @@
 * An (arguably) more realistic and sophisticated stock market.
 * There are many companies, with auctions throughout the game (similar to what was later popularized by [1822](1822)).
 * When bought by corporations, the companies also take the role of trains in conventional 18xx. They don't rust directly but inflict cost of ownership similar to [Harzbahn 1873](Harzbahn-1873).
-* Companies can also do an IPO to start a corporation.
+* To start a corporation with an IPO, you need a company as a seed subsidiary.
 
 # <a name="rules-clarifications">Rules Clarifications</a>
 
