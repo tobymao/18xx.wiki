@@ -72,7 +72,7 @@ Welcome to the 18xx.games wiki!
 * [[18Texas]] (prototype)
 * [[18TN]]
 * [[18Tokaido]] (prototype)
-* [[18USA]] (alpha)
+* [[18USA]] (beta)
 * [[18VA]] (beta)
 * [[18ZOO]]
 * [[21Moon]] (prototype)
