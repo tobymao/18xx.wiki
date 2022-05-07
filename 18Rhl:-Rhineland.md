@@ -140,6 +140,6 @@ The official Ratingen variant will be linked to when it appears on Marflow's hom
 * The rules do allow for laying tiles via private companies after a train buy. But that could be problematic from an implementation angle, while giving only a small benefit. So therefor this possibility was stopped. [An issue was created on this](https://github.com/tobymao/18xx/issues/7497).
 
 # <a name="known-problems">Known Problems</a>
-* Corporation that has no president after a bankruptcy probably crashes the game; work is ongoing to fix this.
+* Corporation that has no president after a bankruptcy probably crashes the game; work is ongoing to fix this. ((2022-06-08/Per Westling: Fix for this has been created. So I will remove this line when that has been deployed.))
 * Ratingen variants is missing from the linked rules.
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18Rhl)
