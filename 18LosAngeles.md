@@ -34,9 +34,6 @@ Variants and optional rules may be selected when creating a game (with reference
     * Dewey, Cheatham, and Howe: add a private company that allows placement of a station token in a full city; 3+ players (rules p3)  
 
 # <a name="implementation-notes">Implementation Notes</a>  
-* Alpha release, still being tested, games may break.  
-* The LA Citrus private company currently uses the meat-packing tokens from 1846.  
-* The optional private companies are not yet playable.  
 
 # <a name="open-issues">Open Issues</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18+Los+Angeles)
