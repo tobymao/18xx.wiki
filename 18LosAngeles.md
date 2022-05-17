@@ -31,7 +31,6 @@
 Variants and optional rules may be selected when creating a game (with references to the rule book, if appropriate).  
 * Implemented:  
     * Los Angeles Title: add a private company which can lay an Open City token; 3+ players (rules p3)
-* Not Implemented:  
     * Dewey, Cheatham, and Howe: add a private company that allows placement of a station token in a full city; 3+ players (rules p3)  
 
 # <a name="implementation-notes">Implementation Notes</a>  
