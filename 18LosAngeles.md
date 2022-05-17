@@ -5,7 +5,7 @@
 [Variants and Optional Rules](#variants)   
 [Implementation Notes](#implementation-notes)  
 [Open Issues](#open-issues)  
-
+[2nd Edition](#2nd-edition)  
 ***
 
 # <a name="general-information">General Information</a>  
@@ -14,6 +14,7 @@
 * Rules  
     * [1846 Rules](https://s3-us-west-2.amazonaws.com/gmtwebsiteassets/1846/1846-RULES-GMT.pdf)  
     * [18 Los Angeles-specific Rules](https://drive.google.com/file/d/16di_KBlGYnmdAMvjl2ZiqvyeB7wTAJ_4/view?usp=sharing)  
+    * [18 Los Angeles 2nd Edition Rules](https://drive.google.com/file/d/1mno-8gmYlSjUSB91IcfW_Pvtcr1xUWiy/view)
 * [Map](https://18xx.games/map/18%20Los%20Angeles)  
 * [Tiles](https://18xx.games/tiles/18%20Los%20Angeles/all)
 * [Market](https://18xx.games/market/18%20Los%20Angeles)  
@@ -37,3 +38,7 @@ Variants and optional rules may be selected when creating a game (with reference
 
 # <a name="open-issues">Open Issues</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18+Los+Angeles)
+
+# <a name="2nd-edition">2nd Edition</a>  
+* the 2nd Edition is currently implemented as a variant, listed as a separate game; when it is production-ready, it will be the default way to play 18 Los Angeles on 18xx.games, and the 1st Edition will only be available as a checkbox option
+* see the 2nd Edition rulebook (linked under "General Information") for info on what has changed
