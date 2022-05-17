@@ -40,5 +40,5 @@ Variants and optional rules may be selected when creating a game (with reference
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18+Los+Angeles)
 
 # <a name="2nd-edition">2nd Edition</a>  
-* the 2nd Edition is currently implemented as a variant, listed as a separate game; when it is production-ready, it will be the default way to play 18 Los Angeles on 18xx.games, and the 1st Edition will only be available as a checkbox option
+* the 2nd Edition is currently listed as a separate game; when it is production-ready, it will be the default way to play 18 Los Angeles on 18xx.games, and the 1st Edition will only be available as a checkbox option
 * see the 2nd Edition rulebook (linked under "General Information") for info on what has changed
