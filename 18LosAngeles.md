@@ -41,4 +41,4 @@ Variants and optional rules may be selected when creating a game (with reference
 
 # <a name="2nd-edition">2nd Edition</a>  
 * the 2nd Edition is currently listed as a separate game; when it is production-ready, it will be the default way to play 18 Los Angeles on 18xx.games, and the 1st Edition will only be available as a checkbox option
-* see the 2nd Edition rulebook (linked under "General Information") for info on what has changed
+* see the 2nd Edition rulebook (linked under "General Information") and/or [this BGG thread](https://boardgamegeek.com/thread/2869280/18-los-angeles-2nd-edition-changes) for info on what has changed
