@@ -18,13 +18,14 @@
 1877: Stockholm Tramways borrows many rules from 1862 and 18Ireland.
 
 From 1862 it borrows:
+* There are no private companies.
 * Players can not go bankrupt.
 * Not all companies are available at the start of the game.
 * Companies are started via auction.
-* A share may not be sold in the stock round where it was purchased.
+* A share may not be sold in the same stock round as it was purchased.
 * Each revenue location may only be counted once.
 * Mergers, including how the new share price is calculated and how shares are traded.
-* Game ends via reaching the maximum stock price or at the end of the full OR set after the purchase of the first 10H train.
+* Game ends via reaching the maximum stock price or at the end of the OR set after the purchase of the first 10H train.
 * In the final OR set companies can only run trains and pay dividends.
 
 From 18Ireland it borrows hostile takeovers.
