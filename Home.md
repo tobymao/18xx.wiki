@@ -86,5 +86,6 @@ Welcome to the 18xx.games wiki!
 
 * [[Developing for 18xx.games]]
 * [[Developing FAQ]]
+* [Game permission and status list](https://docs.google.com/spreadsheets/d/1ndWr805MZ8pIzSgh94bb6C3zr3Noh4Xpc3Gl2FN_-6g/edit#gid=0)
 
 # <a name="caveats">Caveats</a>
