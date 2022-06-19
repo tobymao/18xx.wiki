@@ -1,6 +1,7 @@
 # Table of Contents
 
 * [General Information](#general-information)
+* [Rules Highlights](#rules-highlights)
 * [Implementation Notes](#implementation-notes)
 * [Open Issues](#open-issues)
 
@@ -14,7 +15,7 @@
 * [Market](https://18xx.games/market/1877-stockholm-tramways)  
 * [BoardGameGeek](https://boardgamegeek.com/boardgame/358601/1877-stockholm-tramways)
 
-# Rules Highlights
+# <a name="rules-highlights">Rules Highlights</a>
 1877: Stockholm Tramways borrows many rules from 1862 and 18Ireland.
 
 From 1862 it borrows:
