@@ -28,7 +28,7 @@ From 1862 it borrows:
 * A share may not be sold in the same stock round as it was bought.
 * Each revenue location may only be counted once.
 * Mergers, including how the new stock price is calculated and how shares are traded.
-* Game ends via reaching the maximum stock price or at the end of the OR set after the first 10H train is bought.
+* The game ends via reaching the maximum stock price or at the end of the OR set after the first 10H train is bought.
 * In the final OR set corporations can only run trains and pay dividends.
 
 From 18Ireland it borrows:
