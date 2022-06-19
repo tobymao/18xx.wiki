@@ -35,9 +35,9 @@ From 18Ireland it borrows:
 * Hex trains
 * Merging with corporations of other players.
 
-It also has:
-* Buying shares of a newly merged company for half their price.
-* An extra train purchase round when the game end is triggered.
+It also features the following unique rules:
+* The president of a newly merged corporation may buy shares of it for half their price.
+* When the game end is triggered, each trainless corporation may buy trains in an extra train round.
 
 
 # <a name="implementation-notes">Implementation Notes</a>
