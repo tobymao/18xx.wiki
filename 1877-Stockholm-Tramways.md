@@ -38,7 +38,13 @@ It also has:
 
 # <a name="implementation-notes">Implementation Notes</a>
 
-All rules have been implemented. If this is not the case please file an issue.
+The color of a company's home station location indicates in which phase it becomes available.
+
+| Phase available | Color of home station location |
+|-----------------|--------------------------------|
+| 2               | Yellow                         |
+| 3               | Green                          |
+| 6               | Brown                          |
 
 # <a name="open-issues">Open Issues</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+1877-stockholm-tramways)
