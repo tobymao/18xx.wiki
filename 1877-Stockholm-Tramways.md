@@ -8,6 +8,7 @@
 ***  
 
 # <a name="general-information">General Information</a>
+
 * Designed by Love Brandefelt
 * [Rules](https://boardgamegeek.com/filepage/236903/official-rules)  
 * [Map](https://18xx.games/map/1877-stockholm-tramways)  
@@ -16,6 +17,7 @@
 * [BoardGameGeek](https://boardgamegeek.com/boardgame/358601/1877-stockholm-tramways)
 
 # <a name="rules-highlights">Rules Highlights</a>
+
 1877: Stockholm Tramways borrows many rules from 1862 and 18Ireland.
 
 From 1862 it borrows:
@@ -47,5 +49,6 @@ The color of a company's home station location indicates in which phase it becom
 | 3               | Green                          |
 | 6               | Brown                          |
 
-# <a name="open-issues">Open Issues</a>  
+# <a name="open-issues">Open Issues</a>
+
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+1877-stockholm-tramways)
