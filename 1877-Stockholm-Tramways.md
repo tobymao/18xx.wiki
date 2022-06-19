@@ -25,7 +25,7 @@ From 1862 it borrows:
 * Players can not go bankrupt.
 * Not all companies are available at the start of the game.
 * Companies are started via auction.
-* A share may not be sold in the same stock round as it was purchased.
+* A share may not be sold in the same stock round as it was bought.
 * Each revenue location may only be counted once.
 * Mergers, including how the new stock price is calculated and how shares are traded.
 * Game ends via reaching the maximum stock price or at the end of the OR set after the first 10H train is bought.
