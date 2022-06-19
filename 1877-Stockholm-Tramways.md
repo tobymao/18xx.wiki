@@ -27,7 +27,7 @@ From 1862 it borrows:
 * Companies are started via auction.
 * A share may not be sold in the same stock round as it was purchased.
 * Each revenue location may only be counted once.
-* Mergers, including how the new share price is calculated and how shares are traded.
+* Mergers, including how the new stock price is calculated and how shares are traded.
 * Game ends via reaching the maximum stock price or at the end of the OR set after the purchase of the first 10H train.
 * In the final OR set companies can only run trains and pay dividends.
 
