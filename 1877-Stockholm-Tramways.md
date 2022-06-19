@@ -43,11 +43,11 @@ It also has:
 
 The color of a company's home station location indicates in which phase it becomes available.
 
-| Phase available | Color of home station location |
-|-----------------|--------------------------------|
-| 2               | Yellow                         |
-| 3               | Green                          |
-| 6               | Brown                          |
+| Color of home station location | Phase available |
+|--------------------------------|-----------------|
+| Yellow                         | 2               |
+| Green                          | 3               |
+| Brown                          | 6               |
 
 # <a name="open-issues">Open Issues</a>
 
