@@ -37,7 +37,7 @@ From 18Ireland it borrows:
 
 It also features the following unique rules:
 * The president of a newly merged corporation may buy shares of it for half their price.
-* When the game end is triggered, each trainless corporation may buy trains in an extra train round.
+* When the game end is triggered, each trainless corporation may buy trains.
 
 
 # <a name="implementation-notes">Implementation Notes</a>
