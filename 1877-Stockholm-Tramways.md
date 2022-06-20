@@ -21,7 +21,7 @@
 1877: Stockholm Tramways borrows many rules from 1862 and 18Ireland.
 
 From 1862 it borrows:
-* There are no private corporations.
+* No private companies.
 * Players can not go bankrupt.
 * Not all corporations are available at the start of the game.
 * Corporations are started via auction.
