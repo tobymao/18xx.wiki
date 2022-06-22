@@ -22,7 +22,7 @@
 * Designed by Björn Rabenstein
 * 2-6 Players
 * [Concise Rules](https://github.com/beorn7/rolling_stock/blob/master/rules.pdf)
-* [Full Rules with images](https://cdn.shopify.com/s/files/1/0252/9371/7588/files/RSS.pdf)
+* [Full Rules with images](https://boardgamegeek.com/filepage/206631/rolling-stock-stars-rules)
 * [BoardGameGeek](https://boardgamegeek.com/boardgame/298154/rolling-stock-stars)
 
 # <a name="rules-highlights">Rules Highlights</a>
