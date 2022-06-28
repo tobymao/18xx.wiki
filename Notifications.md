@@ -1,10 +1,14 @@
+Notifications let you know when a game starts or ends, when it's your turn, and when someone @mentions your username in game chat (but not the main page chat).
+
+18xx.games supports two types of notification delivery: email and webhook. You can also disable notifications completely. Visit the [user settings page](https://18xx.games/profile) to change your notification settings.
+
+![image](https://user-images.githubusercontent.com/1711810/122851881-975fe800-d2c4-11eb-99e2-f5ae18ef25e9.png)
+
+New accounts have email notifications enabled by default, but email notifications have several limitations (see below). If you run into these limitations, consider switching to webhook notifications.
+
 # Email Notifications
 
-By default you will receive an email to the address associated with your profile when a game starts or ends, and when it's your turn. Check your spam folder or allowlist `no-reply@18xx.games` if it seems like emails aren't arriving. 
-
-Email notifications are suppressed while the site is open on your computer. This behavior prevents the site from sending large amounts of emails during active games. If it seems like you're not receiving emails when you should be, check to see if the site is open in a background tab or on your phone.
-
-Email notifications are not sent for pinned games (games that broke due to new code). Webhooks (see below) do work for pinned games.
+Email notifications are sent to the email address associated with your profile. Check your spam folder or allowlist `no-reply@18xx.games` if it seems like emails aren't arriving. 
 
 Note: Emails at the following domains **will not** receive notifications, as Microsoft blocks our email sending service.
 - msn.com
@@ -13,13 +17,15 @@ Note: Emails at the following domains **will not** receive notifications, as Mic
 - live.com
 - passport.com
 
-You can disable email notifications in the [user settings page](https://18xx.games/profile).
+Email notifications are suppressed while the site is open on your computer. This behavior prevents the site from sending large amounts of emails during active games. If it seems like you're not receiving emails when you should be, check to see if the site is open in a background tab or on your phone.
 
-![image](https://user-images.githubusercontent.com/1711810/122851881-975fe800-d2c4-11eb-99e2-f5ae18ef25e9.png)
+Email notifications are also suppressed if they happen too soon after another notification.
 
-# Configuring Webhooks (advanced)
+Email notifications are not sent for pinned games (games that broke due to bug fixes or other code changes).
 
-You can configure notifications to a Slack workspace or Discord server [via webhooks](https://zapier.com/blog/what-are-webhooks/).
+# Webhook Notifications
+
+Webhook notifications can be delivered to any service that supports [webhooks](https://zapier.com/blog/what-are-webhooks/). This includes Slack, Discord, Telegram, and more.
 
 ## 18xx Games Slack Notifications 
 
