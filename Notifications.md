@@ -55,6 +55,15 @@ You can receive notifications in Telegram.
 3. The bot will send you all the settings you need to enter on Profile page. It's important to copy & paste **Webhook URL** correctly.  Webhook User ID can be filled with any value as it's not used.  
 4. Notifications will be sent to your Telegram by the bot
 
+## Google Chat
+
+You can send notifications to a given Space in Google Chat.
+
+1. Create a Space or use an existing one where you have Space Manager privileges.
+1. [Create a Webhook](https://developers.google.com/chat/how-tos/webhooks#step_1_register_the_incoming_webhook) and copy the URL into the `Webhook URL` field.
+1. Open https://get.google.com/albumarchive. A long number will be added to the end of the URL in the address bar. Copy that number into the `Webhook User ID` field
+1. Your notifications will appear in the Space configured above.
+
 ## Custom Notifications
 
 You can configure notifications to [any Slack workspace where you have admin privileges](https://api.slack.com/messaging/webhooks) by setting the `Webhook URL` and `Webhook User ID` fields to the appropriate values that Slack provides. Note that Slack only allows inbound webhooks to send messages to channels (not direct messages).
