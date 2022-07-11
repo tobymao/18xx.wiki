@@ -8,8 +8,6 @@
 
 ***
 
-**1893 is currently in Beta**
-
 # <a name="general-information">General Information</a>
 * Designed by Edwin Eckert
 * [Rules](https://18xx-marflow-games.de/onewebmedia/1893%20-%20Cologne%20Rules%20Version%202.2%20EN.pdf)
