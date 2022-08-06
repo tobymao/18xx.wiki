@@ -31,7 +31,7 @@ Welcome to the 18xx.games wiki!
 * [[1836Jr-56]] (beta)
 * [[1840]] (beta)
 * [[1846]]
-* [[1848]]
+* [[1848]] (pre-alpha)
 * [[1849]]
 * [1852: Missouri](https://github.com/tobymao/18xx/wiki/1852:-Missouri) (prototype)
 * [[1856]] (beta)
