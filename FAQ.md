@@ -17,6 +17,7 @@
     * You can chat with other players who are in a game with you via the chat box
     * Include an @-mention e.g. `@TheirNameHere` in an in-game chat message to send that player a direct email with the message
     * There is no direct messaging system for players who are not in a game with you
+    * You can export the chat logs for a game by clicking `Copy Transcript` above the chat box
     * The 18xx.games homepage has a "general chatroom" which does not retain messages for longer than two days
 * How do I declare a higher dividend for another player's run?
     * Bring up the improved route in game chat and propose Undo-ing to the "Run Routes" step
@@ -27,8 +28,9 @@
 * How do I report an issue with the website?  
     * The best way to report an issue is to [create an "issue"](https://github.com/tobymao/18xx/issues) on this project’s GitHub. Check it out, you can just post normal questions there, you don’t have to be a coder. Include a copy of the game data for bugs if possible. Use [Gist](http://gist.github.com/) for large pieces of game data.  
     * Informal questions can also be asked on the [18xx Slack](https://join.slack.com/t/18xxgames/shared_invite/enQtNjcyMTk5MTIyMjYyLTA5MjY0MmY4NmU1MGI2MjE2ZmViNGZlMzc2YWFhZTk1N2VkYWQ0NWY5MzdkMzliYzU0MWFiYzY0MmQwMzhkMGQ) (on the [#18xxgames channel](https://18xxgames.slack.com/archives/CV3R3HPUZ))  
-* Is there an easy way to export the text box for posterity?  
+* How can I export the game for posterity?  
     * Click `Clone Game` under the `Tools` tab and save the resulting game JSON locally
+    * You may `Create A New Game` and `Import Hotseat Game` to load the game and play all seats locally
 * How can we support the site?  
     * [Patreon](https://www.patreon.com/18xxgames).  
     * [PayPal](http://paypal.me/tmao).
