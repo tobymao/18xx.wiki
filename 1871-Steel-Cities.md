@@ -31,7 +31,7 @@ Each company type has a bid class of A, B, C, or D, and for each bid class there
 
 ![1871 v5 Table 3](https://user-images.githubusercontent.com/115588979/195636478-2f40e653-21fe-4b4f-96c1-44ac7f7e61a4.png)
 
-Bid Processing
+## Bid Processing
 
 Bids are processed for each item one-at-a-time by company type in ascending order of that type's bid number.
 
