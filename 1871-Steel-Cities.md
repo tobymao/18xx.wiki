@@ -2,7 +2,7 @@
 
 # General Information
 * Fred Campbell
-* Rules
+* [Rules](https://www.dropbox.com/sh/9h17e6enxswm4tt/AABYIFqLXX_8aS-Qs-S4zIeza?dl=0)
 * Map
 * Tiles
 
