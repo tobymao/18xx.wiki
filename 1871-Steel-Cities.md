@@ -1,50 +1,45 @@
 
 
-# Overview
+# General Information
+* Fred Campbell
+* Rules
+* Map
+* Tiles
 
-The game is centered around the steelmaking economy of the Great Lakes region of the United States. To capture the importance of the steel industry to this area, the game distinguishes between (1) freight trains that serve square tokens and square dahs only and (2) passenger trains that serve round tokens and round dits only.
+The game is centered on the steelmaking industry in the Great Lakes region of North America. It is the result of extensive historical research on the coal seams, industrial works, and technological inventions that sparked the Gilded Age. A surprisingly large number of well-known companies and critical inventions related to railroads were founded or created within just a few years of the game's namesake year.
 
-It uses a progressive system of company auctions based on 1822, with a similar phase chart and mix of private, minor, and major companies; but uses a sealed-bid second-price auction (aka Vickrey) to speed play.
+# What's Different
 
-### Capital
+The game uses a progressive system of company auctions based on 1822, with a similar phase chart and mix of company types, but uses a sealed-bid second-price auction (aka Vickrey) to speed play. The unique auction rules are summarized below.
 
-![1871 v5 Table 1](https://user-images.githubusercontent.com/115588979/195644642-c07d0bc2-76a1-4d0a-9fa8-393227bdc206.png)
+There are two classes of trains:
+* freight, which service square tokens and square dahs, and
+* passenger, which service round tokens and round dits.
 
-Bank starts with 12,000
+There are four types of trains, two within each class:
+* "H" for hex freight, which run routes like the hex trains in 18NY and other games;
+* "F" for fast freight, which service only the highest revenue hexes on their routes (up to their train limit) and earn double revenue for dahs and hexes with the operating company's tokens;
+* "P" for passenger, which generally run routes like ordinary 18xx trains; and
+* "E" for express passenger, which service only the highest revenue hexes on their routes (up to their train limit) and earn double revenue hexes with the operating company's tokens (but not for dits).
 
-### Certificate Limits# # 
+Minor companies can only run one class of train--either freight or passenger--but not both.
 
-![1871 v5 Table 3](https://user-images.githubusercontent.com/115588979/195644824-252cfe58-3341-4058-bddc-5ab2f3add785.png)
+Major companies can run either class but half of them have only one passenger token and the other half have only one freight token.
 
-At the end of any step in its operating turn, a public company cannot own more than 3 private company certificates.
+From Phase III thru Phase VI (the final phase), major companies can lay either:
+* 3 plain tiles,
+* 2 non-tokenable tiles (inclusive of upgrades), or
+* 1 tokenable upgrade tile.
 
-### Share Limits
+# Summary of Auction Rules
 
-* Players cannot _buy_ more than 60%, but can _own_ up to 100% through share exchanges
-* The Market cannot own more than 50%
-
-**Stock Rounds**
-
-During a stock round, players perform the following steps in order:
-
-1. Auction companies (Phases I-IV only)
-1. Float minor companies (Phases I-IV only)
-1. Repopulate bidding spaces (Phases I-IV only)
-1. Take stock turns
-1. Redetermine player order
-1. Adjust stock markers
-
-**Auction Companies**
-
-There are two sequential auctions in the first stock round: private and minor companies are auctioned first, then paper companies (equivalent to concessions in 1822) are auctioned.
+There are two sequential auctions in the first stock round: private and minor companies are auctioned first, then paper companies (equivalent to concessions in 1822).
 
 Only private and minor companies are auctioned in subsequent stock rounds (because paper companies are no longer available for auction).
 
-**Bidding**
+## Bidding
 
 In each auction, players bid on all available items simultaneously by recording their bids secretly and simultaneously revealing their bid sheets for processing.
-
-A Bidding Order Track is used to resolve tie bids.
 
 Each company type has a bid class of A, B, C, or D, and for each bid class there are 6 available bid prices.
 
@@ -54,9 +49,9 @@ Each company type has a bid class of A, B, C, or D, and for each bid class there
 
 ![1871 v5 Table 3](https://user-images.githubusercontent.com/115588979/195636478-2f40e653-21fe-4b4f-96c1-44ac7f7e61a4.png)
 
-Bid Processing
+## Bid Processing
 
-Bids are processed for each item one-at-a-time by company type in ascending order of that type's bid number.
+Bids are processed for each item one-at-a-time by company type in ascending order of that type's bid number on the Auction House sheet.
 
 To process bids for an item:
 
@@ -64,7 +59,7 @@ To process bids for an item:
 * Determine the winning bid (if any), and
 * Determine the item's processed price (i.e., the amount the winning bidder must pay).
 
-Eligibility
+### Eligibility
 
 A bid is ineligible if:
 
@@ -75,12 +70,12 @@ A bid is ineligible if:
 Cash and certificate limits are applied to each item separately when bids are processed, not when bids are
 placed (because, in a sealed-bid auction, a bidder cannot know in advance whether or which items they will win). A bidder with loan debt should not place any bids.
 
-Determining the Winner
+### Determining the Winner
 
 * _No Sale_: An item remains unsold if it receives no bid or none of the bids placed are eligible.
 * _One Bid Only_: If there is only one eligible bid, the player who made that bid wins the item.
 * _One High Bid_: If there is more than one eligible bid and one bid is higher than all others, the player who placed the highest bid wins the item.
-* _Tie Bids_: If there is a tie for the highest bid, the winner is the bidder whose bid marker is in the lowest-numbered space on the Bidding Order Track.
+* _Tie Bids_: If there is a tie for the highest bid, the winner is the bidder whose bid marker is in the lowest-numbered space on the Bidding Order Track (i.e., space number one).
 
 After a tie is broken, the winning bidder moves their bid order cube to the highest-numbered space on the Bidding Order Track (based on the number of players in the game) and closes the gap by moving the other player’s cubes into their nearest lowered-numbered spaces (i.e., the cube in space number two is moved to space number one, and so on).
 
