@@ -11,6 +11,17 @@ It uses a progressive system of company auctions based on 1822, with a similar p
 * Supports 3 - 5 players, receiving {700, 525, 420}
 * Bank starts with 12,000
 
+# Stock Rounds
+
+During a stock round, players perform the following steps in order:
+
+1. Auction companies (Phases I-IV only)
+1. Float minor companies (Phases I-IV only)
+1. Repopulate bidding spaces (Phases I-IV only)
+1. Take stock turns
+1. Redetermine player order
+1. Adjust stock markers
+
 # Auction
 
 There are two sequential auctions in the first stock round: private and minor companies are auctioned first, then paper companies (equivalent to concessions in 1822) are auctioned.
@@ -66,3 +77,7 @@ After a tie is broken, the winning bidder moves their bid order cube to the high
 * _One Bid Only_: If the winning bidder is the item’s only eligible bidder, the processed price is equal to the minimum available bid price (i.e., the first column price).
 * _High Bid_: If there is more than one eligible bid and the winner’s bid is higher than all others, the processed price is equal to the second-highest bid.
 * _Tie Bids_: If the winning bid was tied with another bid, the processed price is equal to the amount of the tie bid.
+
+
+
+
