@@ -63,7 +63,6 @@ After a tie is broken, the winning bidder moves their bid order cube to the high
 
 ### Determining the Processed Price
 
-* _One Bid Only_: If the winning bidder is the item’s only eligible bidder, the processed price is equal to the minimum available
-* bid price (i.e., the first column price).
+* _One Bid Only_: If the winning bidder is the item’s only eligible bidder, the processed price is equal to the minimum available bid price (i.e., the first column price).
 * _High Bid_: If there is more than one eligible bid and the winner’s bid is higher than all others, the processed price is equal to the second-highest bid.
 * _Tie Bids_: If the winning bid was tied with another bid, the processed price is equal to the amount of the tie bid.
