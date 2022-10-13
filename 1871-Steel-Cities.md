@@ -8,6 +8,6 @@ It uses a progressive system of company auctions based on 1822, with a similar p
 
 **Capital**
 
-Supports 3 - 5 players, receiving {700, 525, 420}
-Bank starts with 12,000
+* Supports 3 - 5 players, receiving {700, 525, 420}
+* Bank starts with 12,000
 
