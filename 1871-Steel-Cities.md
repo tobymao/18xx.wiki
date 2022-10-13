@@ -8,8 +8,20 @@ It uses a progressive system of company auctions based on 1822, with a similar p
 
 # Capital
 
-* Supports 3 - 5 players, receiving {700, 525, 420}
-* Bank starts with 12,000
+![1871 v5 Table 1](https://user-images.githubusercontent.com/115588979/195644642-c07d0bc2-76a1-4d0a-9fa8-393227bdc206.png)
+
+Bank starts with 12,000
+
+# Certificate Limits
+
+![1871 v5 Table 3](https://user-images.githubusercontent.com/115588979/195644824-252cfe58-3341-4058-bddc-5ab2f3add785.png)
+
+At the end of any step in its operating turn, a public company cannot own more than 3 private company certificates.
+
+# Share Limits
+
+* Players cannot _buy_ more than 60%, but can _own_ up to 100% through share exchanges
+* The Market cannot own more than 50%
 
 # Stock Rounds
 
@@ -22,7 +34,7 @@ During a stock round, players perform the following steps in order:
 1. Redetermine player order
 1. Adjust stock markers
 
-# Auction
+# Auction Companies
 
 There are two sequential auctions in the first stock round: private and minor companies are auctioned first, then paper companies (equivalent to concessions in 1822) are auctioned.
 
