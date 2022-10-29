@@ -59,7 +59,7 @@ Welcome to the 18xx.games wiki!
 * [[18EU]] (beta)
 * [[18FL]]
 * [[18GA]]
-* [[18GB]] (alpha)
+* [[18GB]] (beta)
 * [[18Ireland]]
 * [18JP-T](https://github.com/tobymao/18xx/wiki/18JPT) (alpha)
 * [[18LosAngeles]]
