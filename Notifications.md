@@ -63,7 +63,9 @@ You can receive notifications in Telegram.
 
 ## Google Chat
 
-You can send notifications to a given Space in Google Chat.
+You can send notifications to a given Space in Google Chat. 
+
+Note: Space webhooks are only available to Google Workspace users.
 
 1. Create a Space or use an existing one where you have Space Manager privileges.
 1. [Create a Webhook](https://developers.google.com/chat/how-tos/webhooks#step_1_register_the_incoming_webhook) and copy the URL into the `Webhook URL` field.
