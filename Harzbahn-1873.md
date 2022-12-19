@@ -67,7 +67,7 @@ No variants or optional rules are implemented.
 # <a name="implementation-notes">Implementation Notes</a>
 
 * When PMCs buy machines and switchers, the player must indicate which of the component mines will receive them by checking the appropriate boxes.
-* The rules state that PMCs can re-allocate switchers at any point. In this implementation, if moving switchers around could have any effect on revenue, the player is given the chance to do so prior to generating revenue and dividends.
+* When operating PMCs, players may freely transfer switchers among mines during the production step (rule 4.3.1). Players will not be offered the opportunity to transfer switchers on 18xx.games if doing so would not increase revenue. Correspondingly, if you are asked if you would like to transfer switchers during the production step, that will alert you that your revenue could (should) be increased.
 
 # <a name="known-problems">Known Problems</a>
 
