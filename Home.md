@@ -45,6 +45,7 @@ Welcome to the 18xx.games wiki!
 * [Harzbahn 1873](https://github.com/tobymao/18xx/wiki/Harzbahn-1873)
 * [[1877]] Venezuela (prototype)
 * [1877 Stockholm Tramways](https://github.com/tobymao/18xx/wiki/1877-Stockholm-Tramways) (alpha)
+* [[1880]]
 * [[1882]]
 * [[1888]] (prototype)
 * [[1889]]
