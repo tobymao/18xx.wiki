@@ -60,7 +60,7 @@ Welcome to the 18xx.games wiki!
 * [[18EU]] (beta)
 * [[18FL]]
 * [[18GA]]
-* [[18GB]] (beta)
+* [[18GB]]
 * [[18Ireland]]
 * [18JP-T](https://github.com/tobymao/18xx/wiki/18JPT)
 * [[18LosAngeles]]
@@ -70,13 +70,13 @@ Welcome to the 18xx.games wiki!
 * [[18MT:-Big-Sky-Barons]] (beta)
 * [[18NewEngland]] (beta)
 * [18NewEngland 2: Northern States](https://github.com/tobymao/18xx/wiki/18NewEngland-2:-Northern-States) (alpha, prototype)
-* [[18NY]] (beta)
+* [[18NY]]
 * [[18Rhl:-Rhineland]] (alpha)
 * [[18SJ]] (alpha)
 * [[18Texas]] (prototype)
 * [[18TN]]
 * [[18Tokaido]] (prototype)
-* [[18USA]] (beta)
+* [[18USA]]
 * [[18VA]] (beta)
 * [[18ZOO]]
 * [[21Moon]] (prototype)
