@@ -43,7 +43,7 @@ Starting cash:
 
 General
 * The companies always run in normal descending order (not reversed first OR like 1846).
-* East St. Louis counts as a stop.
+* East St. Louis counts as an optional stop.
 * First tile lay costs nothing (except printed costs), second tile costs an additional $20 (plus printed costs).
 * Each company has a teleport printed on its charter, but these spaces are not reserved like in 1846.
 * Mail contract only counts the printed number on the train, not visited stops.
@@ -69,3 +69,4 @@ Playtesting changes to make https://github.com/tobymao/18xx/issues/8786
 # <a name="prototype-changelog">Prototype Changelog</a> 
 2022.02 Initial release
 2022.02.25 Added 5or6 train, changed 5E to $700
+2023.02.03 East St Louis dot is an optional stop
