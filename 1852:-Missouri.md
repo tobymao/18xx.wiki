@@ -64,7 +64,7 @@ E trains (3E/5E) run like a N/∞, in 1846 train parlance.
 * The teleport abilities are shown in the city names and on the charters. The corporation shown on the city name is removed when it is no longer possible to use the ability there.
 
 # <a name="known-problems">Known Problems</a>  
-* None
+Playtesting changes to make https://github.com/tobymao/18xx/issues/8786
 
 # <a name="prototype-changelog">Prototype Changelog</a> 
 2022.02 Initial release
