@@ -14,7 +14,7 @@
 * 2-5 Players
 * Publisher: All Aboard Games
 * Location: Harz Mountains (in Germany)
-* [Rules](https://boardgamegeek.com/thread/2602329/2021-edition-rules-review)
+* [Rules](https://docs.google.com/viewer?a=v&pid=sites&srcid=YWxsLWFib2FyZGdhbWVzLmNvbXxhYWdsbGN8Z3g6MThhODUwM2Q3MWUyMmI2Nw)
 * [Player's Guide](https://boardgamegeek.com/thread/2602329/2021-edition-rules-review)  
 * [Map](https://18xx.games/map/1873)  
 * [Tiles](https://18xx.games/tiles/1873/all)
