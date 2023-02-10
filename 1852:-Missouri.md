@@ -39,14 +39,15 @@ Starting cash:
 * 2 => 600
 * 3 => 425
 * 4 => 400
-* 5 => 385
+* 5 => 400
 
 General
 * The companies always run in normal descending order (not reversed first OR like 1846).
 * East St. Louis counts as an optional stop.
 * First tile lay costs nothing (except printed costs), second tile costs an additional $20 (plus printed costs).
-* Each company has a teleport printed on its charter, but these spaces are not reserved like in 1846.
+* Each company has a $40/$80 teleport printed on its charter, but these spaces are not reserved like in 1846.
 * Mail contract only counts the printed number on the train, not visited stops.
+* No trains "hard rust."
 
 The trains are different, but the counts are the same per rank:
 * Yellow (2Y/3Y): May be bought as a 2 or 3 (both "phase out" on 3E).
