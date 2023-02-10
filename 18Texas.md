@@ -5,7 +5,6 @@
 [Rules Clarifications](#rules-clarifications)   
 [Implementation Notes](#implementation-notes)   
 [Known Problems](#known-problems)  
-[Prototype Changelog](#prototype-changelog)    
 
 ***
 
@@ -39,6 +38,7 @@ The tile laying and teleport abilities are available to use by their president o
 * No sales until the company has completed an operating round (sales or share issue).
 ### Operating Rounds
 * From Phase 3, a company may lay two yellow tiles or one upgrade. 
+* Trains discarded from companies over the train limit are removed from the game.
 * Last step in operation is to redeem or issue shares (redeem limit up to 50%)
 
 ### End of Game
@@ -49,22 +49,7 @@ The tile laying and teleport abilities are available to use by their president o
 * None
 
 # <a name="implementation-notes">Implementation Notes</a>
-* Current status is "early playtest." Significant changes to the map and gameplay are expected throughout August-October 2021.
+* None
 
 # <a name="known-problems">Known Problems</a>  
 * The $60 terrain fee for Dallas/Forth Worth is occluded behind the city label.
-
-# <a name="prototype-changelog">Prototype Changelog</a> 
-2021.08.03 
-* Initial version
-
-2021.08.16
-* Map balance changes
-* Token fee balance changes
-* Randomize which company comes with the private companies
-* Update private company revenue
-* Auction for private companies
-
-2021.08.24
-* Map balance changes
-* Add private company powers
