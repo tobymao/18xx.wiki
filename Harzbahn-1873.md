@@ -68,6 +68,7 @@ No variants or optional rules are implemented.
 
 * When PMCs buy machines and switchers, the player must indicate which of the component mines will receive them by checking the appropriate boxes.
 * When operating PMCs, players may freely transfer switchers among mines during the production step (rule 4.3.1). Players will not be offered the opportunity to transfer switchers on 18xx.games if doing so would not increase revenue. Correspondingly, if you are asked if you would like to transfer switchers during the production step, that will alert you that your revenue could (should) be increased.
+* Hex F7 costs 50M (matches first edition) and the designer prefers this over the second edition's 100M cost for this hex.
 
 # <a name="known-problems">Known Problems</a>
 
