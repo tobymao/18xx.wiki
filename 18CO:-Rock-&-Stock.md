@@ -13,7 +13,8 @@
 * Designed and Implemented by R. Ryan Driskel
 * 3-6 players
 * Location: Colorado, USA
-* [Rules](https://drive.google.com/open?id=0B3lRHMrbLMG_eEp4elBZZ0toYnM)  
+* [Rules](https://drive.google.com/open?id=0B3lRHMrbLMG_eEp4elBZZ0toYnM)
+* [CheatSheet](https://drive.google.com/file/d/1A6l6BgMb7ENu9_TSXskKmPsYfBuzbrU3/view?usp=drive_open)
 * [Map](https://18xx.games/map/18CO)  
 * [Tiles](https://18xx.games/tiles/18CO/all)
 * [Market](https://18xx.games/market/18CO) 
