@@ -62,7 +62,7 @@ The MWR private ability is currently a 5 way brown upgrade. For a long time, it 
 * * * a route containing both an East (E) and West (W) stop gains an additional $100 in revenue
 * * * if a dividend of 2x the current share price is paid, the stock market token is moved up in addition to right
 * * may buy a train, or must if it has no train
-* * * `E` trains are "Express" and count every stop, including towns
+* * * `E` trains are "Express," can travel through an unlimited number of revenue locations, and count every stop, including towns
 * * * emergency issue before emergency president contribution
 * * * if emergency issue and/or contribute, must buy from depot
 * * may sell corporate shares to the market, up to a limit of 50%
