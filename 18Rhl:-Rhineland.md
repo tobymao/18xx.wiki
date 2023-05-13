@@ -8,7 +8,7 @@
 
 ***
 
-**This is still under development and has not yet reached alpha**
+**This game is in beta**
 
 # <a name="general-information">General Information</a>
 * Designed by Wolfram Janich
