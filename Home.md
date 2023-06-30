@@ -29,6 +29,7 @@ Welcome to the 18xx.games wiki!
 * [[1830]]
 * [[1836Jr-30]]
 * [[1836Jr-56]] (beta)
+* [[1841]] (pre-alpha)
 * [[1840]] (beta)
 * [[1846]]
 * [[1848]] (pre-alpha)
