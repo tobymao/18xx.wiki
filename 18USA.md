@@ -22,6 +22,9 @@
 # <a name="faq">Frequently Asked Questions</a>
 * Coal and oil resource tiles and rural junctions can not be run through twice with the same train.
 * The Denver metropolis tile's orientation is determined by the corporation that starts there or the first corporation to lay track to the Denver hex (does not need to connect).
+* Coal pays $10, can be upgraded.
+* Oil pays $10 in yellow and green, $20 in brown and grey, can be upgraded.
+* Ore pays $10, use a tile upgrade action to increase to $20, cannot be upgraded.
 
 # <a name="#variants-and-optional-rules">Variants and Optional Rules</a>
 * 1817 Trains
