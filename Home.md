@@ -41,6 +41,7 @@ Welcome to the 18xx.games wiki!
 * [[1862]]
 * [[1866]] (prototype)
 * [[1867]]
+* [[1868WY]]
 * [[1870]]
 * [The Old Prince 1871](https://github.com/tobymao/18xx/wiki/The-Old-Prince-1871) (prototype)
 * [Harzbahn 1873](https://github.com/tobymao/18xx/wiki/Harzbahn-1873)
