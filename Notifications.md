@@ -34,7 +34,7 @@ You can receive auditory and popup notifications in your browser when a game sta
 1. By default your browser will play a sound and generate a notification when the Monitor triggers
 1. The extension will periodically open/close a browser tab in the background to refresh the 18xx.games home page until the Monitor triggers or is disabled.
 
-This works because the `Created` timestamp element changes to `Updated when the game starts
+This works because the `Created` timestamp element changes to `Updated` when the game starts
 
 # Webhook Notifications
 
