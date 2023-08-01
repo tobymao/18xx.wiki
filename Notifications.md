@@ -23,6 +23,19 @@ Email notifications are also suppressed if they happen too soon after another no
 
 Email notifications are not sent for pinned games (games that broke due to bug fixes or other code changes).
 
+# Browser Notifications
+
+You can receive auditory and popup notifications in your browser when a game starts:
+
+1. Install [the Distill browser extension](https://distill.io/docs/web-monitor/distill-chrome-extension)
+1. Load 18xx.games and click the Distill extension button, then the `+ Monitor parts of page` button to create a 'Monitor'
+1. Use 'element selector' to choose the `Created` element of the game card, then click 'Save selections'. This will open the 'Watchlist' page
+1. Set the `Interval` for your new Monitor to 5 or 10 seconds and click 'Save'
+1. By default your browser will play a sound and generate a notification when the Monitor triggers
+1. The extension will periodically open/close a browser tab in the background to refresh the 18xx.games home page until the Monitor triggers or is disabled.
+
+This works because the `Created` timestamp element changes to `Updated when the game starts
+
 # Webhook Notifications
 
 Webhook notifications can be delivered to any service that supports [webhooks](https://zapier.com/blog/what-are-webhooks/). This includes Slack, Discord, Telegram, and more.
