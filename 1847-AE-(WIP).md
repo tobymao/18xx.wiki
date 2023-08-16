@@ -23,6 +23,7 @@
 # <a name="general-information">Implementation Notes</a>
 
 * Nationalization - price is rounded up (i.e. stock price of 255 results in 383).
-* Quarry may be sold between players but only once per Stock Round - that condition is not enforced.
+* Quarry private companies may be sold between players only once per Stock Round - this condition is not enforced.
 * Presidency change - normally the new president decides the split - not implemented; they always give up two 10% shares (and keep a 20% share) if possible.
+* Mandatory investor exchange - if the associated corporation has not floated, the player receives the investor certificate anyway, but may not sold it until the company floats.
 
