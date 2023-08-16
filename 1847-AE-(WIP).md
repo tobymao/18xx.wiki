@@ -1,5 +1,14 @@
 # WIP
 
+***
+
+# Table of Contents
+
+[General Information](#general-information)   
+[Implementation Notes](#implementation-notes)
+
+***
+
 # <a name="general-information">General Information</a>
 
 * Designed by Wolfram Janich  
