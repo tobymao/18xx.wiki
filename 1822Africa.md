@@ -11,8 +11,8 @@
 **This is still under development and is in alpha testing**
 
 # <a name="general-information">General Information</a>
-* Simon Cutforth
-* Published by [All Aboard Games](https://all-aboardgames.com/)  
+* Scott Petersen
+* Prototype, Expected to be Published by [All Aboard Games](https://all-aboardgames.com/)  
 * [Rules](https://docs.google.com/document/d/159KZG6EXL_Y3EYggsYlMnNI_tdzJZ4znQNEKg00iReU/edit)
 * [BoardGameGeek](https://boardgamegeek.com/thread/3131296/1822africa-design-diary)
 * [Tiles](https://18xx.games/tiles/1822Africa/all)
