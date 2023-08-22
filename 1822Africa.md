@@ -31,6 +31,7 @@ None
 
 # <a name="implementation-notes">Implementation Notes</a>
 * New private companies do not have their special abilities coded yet.
+* Game reserve incorrectly counts as a stop.
 
 # <a name="known-problems">Known Problems</a>
 * During SR, if the active player is in debt, the bids done on privates and minors are not shown. They will appear again when a non-debt player becomes active. 
