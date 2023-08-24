@@ -31,6 +31,7 @@ None
 
 # <a name="implementation-notes">Implementation Notes</a>
 * New private companies do not have their special abilities coded yet.
+* E-trains are not working (5/E, 6/E run as the N number).
 * Game reserve incorrectly counts as a stop.
 
 # <a name="known-problems">Known Problems</a>
