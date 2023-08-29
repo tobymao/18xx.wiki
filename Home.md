@@ -22,7 +22,7 @@ Welcome to the 18xx.games wiki!
 * [[1817NA]]
 * [[1817WO]]
 * [[1822]]
-* [[1822MX]]
+* [[1822MX]] (beta)
 * [[1824]] (pre-alpha)
 * [[1825]] (beta)
 * [[1828.Games]]
@@ -34,19 +34,19 @@ Welcome to the 18xx.games wiki!
 * [[1846]]
 * [[1848]]
 * [[1849]]
-* [1852: Missouri](https://github.com/tobymao/18xx/wiki/1852:-Missouri) (prototype)
+* [1852: Missouri](https://github.com/tobymao/18xx/wiki/1852:-Missouri) (alpha, prototype)
 * [[1856]]
 * [[1860]]
 * [[1861]]
 * [[1862]]
-* [[1866]] (prototype)
+* [[1866]] (alpha, prototype)
 * [[1867]]
 * [[1868-Wyoming]]
 * [[1870]]
-* [The Old Prince 1871](https://github.com/tobymao/18xx/wiki/The-Old-Prince-1871) (prototype)
+* [The Old Prince 1871](https://github.com/tobymao/18xx/wiki/The-Old-Prince-1871) (alpha, prototype)
 * [Harzbahn 1873](https://github.com/tobymao/18xx/wiki/Harzbahn-1873)
 * [[1877]] Venezuela (prototype)
-* [1877 Stockholm Tramways](https://github.com/tobymao/18xx/wiki/1877-Stockholm-Tramways) (alpha)
+* [1877 Stockholm Tramways](https://github.com/tobymao/18xx/wiki/1877-Stockholm-Tramways) (beta)
 * [[1880]]
 * [[1882]]
 * [[1888]] (prototype)
@@ -58,31 +58,31 @@ Welcome to the 18xx.games wiki!
 * [18Chesapeake: Off the Rails](https://github.com/tobymao/18xx/wiki/18Chesapeake:-Off-the-Rails)
 * [18CO: Rock & Stock](https://github.com/tobymao/18xx/wiki/18CO:-Rock-&-Stock)
 * [[18CZ]]
-* [[18DE]] (prorotype)
-* [[18EU]] (beta)
+* [[18DE]] (prototype)
+* [[18EU]]
 * [[18FL]]
 * [[18GA]]
 * [[18GB]]
 * [[18Ireland]]
 * [18JP-T](https://github.com/tobymao/18xx/wiki/18JPT)
-* [[18LosAngeles]]
+* [18 Los Angeles](https://github.com/tobymao/18xx/wiki/18LosAngeles)
 * [[18Mag]]
 * [[18MEX]]
 * [[18MS]]
-* [[18MT:-Big-Sky-Barons]] (beta)
-* [[18NewEngland]] (beta)
+* [18MT: Big Sky Barons](https://github.com/tobymao/18xx/wiki/18MT:-Big-Sky-Barons)
+* [[18NewEngland]]
 * [18NewEngland 2: Northern States](https://github.com/tobymao/18xx/wiki/18NewEngland-2:-Northern-States) (alpha, prototype)
 * [[18NY]]
-* [[18Rhl:-Rhineland]] (alpha)
-* [[18SJ]] (alpha)
+* [18Rhl: Rhineland](https://github.com/tobymao/18xx/wiki/18Rhl:-Rhineland) (beta)
+* [[18SJ]] (beta)
 * [[18Texas]] (prototype)
 * [[18TN]]
-* [[18Tokaido]] (prototype)
+* [[18Tokaido]] (alpha, prototype)
 * [[18USA]]
-* [[18VA]] (beta)
+* [[18VA]]
 * [[18ZOO]]
-* [[21Moon]] (prototype)
-* [Rolling Stock](https://github.com/tobymao/18xx/wiki/Rolling-Stock) (alpha)
+* [[21Moon]] (beta, prototype)
+* [Rolling Stock](https://github.com/tobymao/18xx/wiki/Rolling-Stock)
 * [Uncle Lachlan's 18 Christmas Eve](https://github.com/tobymao/18xx/wiki/Uncle-Lachlan's-18-Christmas-Eve) (alpha, prototype)
 ***
 
