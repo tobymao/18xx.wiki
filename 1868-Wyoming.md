@@ -9,7 +9,7 @@
 # <a name="general-information">General Information</a>
 * Designed by John Harres
 * [Rules - TraXX Mainline Hell on Wheels KS release](https://boardgamegeek.com/filepage/262791/rules-traxx-mainline-hell-wheels-ks-release)
-* [Rules Highlights](https://boardgamegeek.com/filepage/262792/rules-highlights)
+* [Rules Highlights (2-page summary)](https://boardgamegeek.com/filepage/262792/rules-highlights)
 * [Map](https://18xx.games/map/1868WY)  
 * [Tiles](https://18xx.games/tiles/1868WY/all)
 * [Market](https://18xx.games/market/1868WY) 
