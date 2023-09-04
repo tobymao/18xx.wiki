@@ -41,12 +41,12 @@ Welcome to the 18xx.games wiki!
 * [[1862]]
 * [[1866]] (alpha, prototype)
 * [[1867]]
-* [[1868-Wyoming]]
+* [1868: Wyoming](https://github.com/tobymao/18xx/wiki/1868-Wyoming) (alpha)
 * [[1870]]
 * [The Old Prince 1871](https://github.com/tobymao/18xx/wiki/The-Old-Prince-1871) (alpha, prototype)
 * [Harzbahn 1873](https://github.com/tobymao/18xx/wiki/Harzbahn-1873)
-* [[1877]] Venezuela (prototype)
-* [1877 Stockholm Tramways](https://github.com/tobymao/18xx/wiki/1877-Stockholm-Tramways) (beta)
+* [1877: Venezuela](https://github.com/tobymao/18xx/wiki/1877) (prototype)
+* [1877: Stockholm Tramways](https://github.com/tobymao/18xx/wiki/1877-Stockholm-Tramways) (beta)
 * [[1880]]
 * [[1882]]
 * [[1888]] (prototype)
