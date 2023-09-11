@@ -33,18 +33,21 @@ Variants:
 * Pass Priority: order of next stock round is determined by order of passing in previous stock round (only for three or more players where it would matter).
 * No Discard: play with all seven railroad corporations instead of discarding one (for three or fewer players where a corporation would normally be discarded).
 * Limited Express: play with one less 6 train for a faster, meaner game.
+* Waterfall Auction: use a standard waterfall auction instead of the snake draft.  This also lowers the value of the privates slightly, and changes the value that they can be bought into companies to 0.5x - 2x (rounded down).  This also removes the priority order flip on the first stock round.
+* Expanded Tileset: this adds a few extra tiles for a newbie-friendly game.
+* No Yellow Zone: this removes the yellow zone from the stock market for a newbie-friendly game.
 
-Both the second and third variants are meant for more advanced players; the pass-priority variant is because that's my favorite priority method, but the straightforward default priority is just simpler so better for beginners, too.
+Both the second and third variants are meant for more advanced players; the pass-priority variant is because that's my favorite priority method, but the straightforward default priority is just simpler so better for beginners, too.  The waterfall auction makes is meant to make it a more standard game, and the other options are just to make things a little easier for teaching games.
 
 # <a name="design-notes">Design Notes</a>
 18 Tokaido is primarily designed to be used for 3-player teaches on 18xx.games, but supports 2 or 4 players.  It's mostly a straightforward game in the 1830 tree with a few ideas from 18Chesapeake and other places, but meant to be lighter and faster than 18Chesapeake so more fit for teaching at three players.  Overriding design goals are a game that's (1) straightforward, (2) small, and (3) fast.  "Gentle," however, is _not_ one of the design goals; if anything the game might be a bit on the mean side.  I believe if you're teaching the game (interactively, anyway), mean games are good, since you can point out all the land mines as players are exposed to them and they can directly experience how they work.
 
 * Snake draft because it's (1) fast, (2) easy to understand, and (3) I like snake drafts. Limiting private companies to face value also makes them slightly less valuable to help balance out the imbalance inherent in a draft.
-* Sell-then-buy only, no yellow zone, and a flat-ish market limit stock shenanigans to the most essential ones.
+* Sell-then-buy only, and uses a forgiving stock market (the same one as 18Chesapeake) with an option to remove the yellow zone altogether.
 * Fairly simple privates with easy-to-grasp implications, six railroads for ideal two-railroads-per-player at a 3-person player count for exposure to essential train shenanigans.
 * Export plus ending on the E train ensures a train rush which is an essential part of the vast majority of 18xx games, and moves things along for beginners.  Low train count to ensure that the game goes fairly quickly.
 * Relatively small map and low token count, but lots of interesting geographical constraints that make tokening important.  Terrain is relatively cheap, though, and payouts are relatively good in the urban clusters, so money isn't too hard to come by.
-* Tiles are limited but not punishingly so.  Might have to replace a tile to free something up, but not a big part of the game.
+* Tiles are limited but not punishingly so (with an option to make them even more forgiving).  Might have to replace a tile to free something up, but not a big part of the game.
 * Cheaper E trains make the game a little more forgiving with the relatively fast train rush.
 * No special two player rules; if meant for teaching, stick with the same rules so they learn the standard game, even at the expense of balance.
 * In the end, mostly a standard 18xx game: standard stock movement, full cap at 60% float, mostly standard trains (but cheaper D/E trains like 18Chesapeake), standard phases, standard train limits, standard 1-tile lay, mostly standard tiles, etc., etc.
