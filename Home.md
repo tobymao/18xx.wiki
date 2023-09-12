@@ -29,8 +29,8 @@ Welcome to the 18xx.games wiki!
 * [[1830]]
 * [[1836Jr-30]]
 * [[1836Jr-56]] (beta)
+* [[1840]]
 * [[1841]] (alpha)
-* [[1840]] (beta)
 * [[1846]]
 * [[1848]]
 * [[1849]]
@@ -82,7 +82,7 @@ Welcome to the 18xx.games wiki!
 * [[18VA]]
 * [[18ZOO]]
 * [[21Moon]] (beta, prototype)
-* [Rolling Stock](https://github.com/tobymao/18xx/wiki/Rolling-Stock)
+* [Rolling Stock and Rolling Stock Stars](https://github.com/tobymao/18xx/wiki/Rolling-Stock)
 * [Uncle Lachlan's 18 Christmas Eve](https://github.com/tobymao/18xx/wiki/Uncle-Lachlan's-18-Christmas-Eve) (alpha, prototype)
 ***
 
