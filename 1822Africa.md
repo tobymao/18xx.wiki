@@ -30,9 +30,7 @@ TO BE DONE
 None
 
 # <a name="implementation-notes">Implementation Notes</a>
-* New private companies do not have their special abilities coded yet.
-* E-trains are not working (5/E, 6/E run as the N number).
-* Game reserve incorrectly counts as a stop.
+ None
 
 # <a name="known-problems">Known Problems</a>
 * During SR, if the active player is in debt, the bids done on privates and minors are not shown. They will appear again when a non-debt player becomes active. 
