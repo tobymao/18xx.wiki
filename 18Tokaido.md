@@ -28,7 +28,7 @@ These are the main differences from a "standard" 18xx game:
 
 # <a name="variants">Variants</a>
 
-There are a number of variants, some to make the game simpler for newbies, some to make it more brutal for experienced players, some just because they were previously part of the game and it was easier just to make them an optional rule instead of rewriting everything.
+There are a number of variants on 18xx.games, some to make the game simpler for newbies, some to make it more brutal for experienced players, some just because they were previously part of the game and it was easier just to make them an optional rule instead of rewriting everything.
 
 * Pass Priority: order of next stock round is determined by order of passing in previous stock round (only for three or more players where it would matter).
 * No Discard: play with all seven railroad corporations instead of discarding one (for three or fewer players where a corporation would normally be discarded).
