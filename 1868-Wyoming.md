@@ -20,4 +20,4 @@
 
 # <a name="implementation-notes">Implementation Notes</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+1868WY)  
-
+* Auto-routing cannot find the Golden and Northern Spikes  
