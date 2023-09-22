@@ -72,6 +72,7 @@ Welcome to the 18xx.games wiki!
 * [18MT: Big Sky Barons](https://github.com/tobymao/18xx/wiki/18MT:-Big-Sky-Barons)
 * [[18NewEngland]]
 * [18NewEngland 2: Northern States](https://github.com/tobymao/18xx/wiki/18NewEngland-2:-Northern-States) (alpha, prototype)
+* [[18NL]](https://github.com/tobymao/18xx/wiki/18NL) (alpha)
 * [[18NY]]
 * [18Rhl: Rhineland](https://github.com/tobymao/18xx/wiki/18Rhl:-Rhineland) (beta)
 * [[18SJ]] (beta)
