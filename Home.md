@@ -22,7 +22,9 @@ Welcome to the 18xx.games wiki!
 * [[1817NA]]
 * [[1817WO]]
 * [[1822]]
+* [[1822Africa]] (beta, prototype)
 * [[1822MX]] (beta)
+* [[1822PNW]] (beta)
 * [[1824]] (pre-alpha)
 * [[1825]] (beta)
 * [[1828.Games]]
@@ -31,12 +33,16 @@ Welcome to the 18xx.games wiki!
 * [[1836Jr-56]] (beta)
 * [[1840]]
 * [[1841]] (alpha)
+* [[1844]] (alpha)
 * [[1846]]
+* [1847 AE](https://github.com/tobymao/18xx/wiki/1847-AE) (alpha)
 * [[1848]]
 * [[1849]]
+* [1849: Kingdom of the Two Sicilies](https://github.com/tobymao/18xx/wiki/1849:-Kingdom-of-the-Two-Sicilies) (prototype)
+* [[1850]] (alpha)
 * [1852: Missouri](https://github.com/tobymao/18xx/wiki/1852:-Missouri) (alpha, prototype)
 * [[1856]]
-* [[1858]]
+* [[1858]] (alpha)
 * [[1860]]
 * [[1861]]
 * [[1862]]
@@ -47,10 +53,10 @@ Welcome to the 18xx.games wiki!
 * [The Old Prince 1871](https://github.com/tobymao/18xx/wiki/The-Old-Prince-1871) (alpha, prototype)
 * [Harzbahn 1873](https://github.com/tobymao/18xx/wiki/Harzbahn-1873)
 * [1877: Venezuela](https://github.com/tobymao/18xx/wiki/1877) (prototype)
-* [1877: Stockholm Tramways](https://github.com/tobymao/18xx/wiki/1877-Stockholm-Tramways) (beta)
+* [1877: Stockholm Tramways](https://github.com/tobymao/18xx/wiki/1877-Stockholm-Tramways)
 * [[1880]]
 * [[1882]]
-* [[1888]] (prototype)
+* [[1888]]
 * [[1889]]
 * [[1893]]
 * [[18AL]]
@@ -70,7 +76,7 @@ Welcome to the 18xx.games wiki!
 * [[18Mag]]
 * [[18MEX]]
 * [[18MS]]
-* [18MT: Big Sky Barons](https://github.com/tobymao/18xx/wiki/18MT:-Big-Sky-Barons)
+* [18MT: Big Sky Barons](https://github.com/tobymao/18xx/wiki/18MT:-Big-Sky-Barons) (prototype)
 * [[18NewEngland]]
 * [18NewEngland 2: Northern States](https://github.com/tobymao/18xx/wiki/18NewEngland-2:-Northern-States) (alpha, prototype)
 * [[18NL]] (alpha)
@@ -79,7 +85,7 @@ Welcome to the 18xx.games wiki!
 * [[18SJ]] (beta)
 * [[18Texas]] (prototype)
 * [[18TN]]
-* [[18Tokaido]] (alpha, prototype)
+* [[18Tokaido]] (beta, prototype)
 * [[18USA]]
 * [[18VA]]
 * [[18ZOO]]
