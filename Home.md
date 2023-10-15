@@ -42,7 +42,7 @@ Welcome to the 18xx.games wiki!
 * [[1850]] (alpha)
 * [1852: Missouri](https://github.com/tobymao/18xx/wiki/1852:-Missouri) (alpha, prototype)
 * [[1856]]
-* [[1858]] (alpha)
+* [[1858]] (beta)
 * [[1860]]
 * [[1861]]
 * [[1862]]
