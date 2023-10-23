@@ -11,6 +11,16 @@ Directory structure
 * map.rb - Tiles and maps constants needed for the game (just constants)
 * entities.rb - Corporations and companies needed for the game (just constants)
 
+### Developing on Macbooks with Apple M1/M2 chip
+
+Some modules don't fully support Apple Silicon chips yet so you need preparations:
+
+1. If you use Docker Desktop, enable `Use Rosetta for x86/amd64 emulation on Apple Silicon` in Docker Desktop / Preferences / Features in development
+1. Edit `Dockerfile`, replacing `FROM` in line 1 with `FROM --platform=linux/amd64`
+1. Edit `db/Dockerfile`, removing [lines 3 to 9](https://github.com/tobymao/18xx/blob/943f42ef2afc23342fa62b2c5e2be94073dde23f/db/Dockerfile#L3-L9)
+1. Create a file named `.rerun` with following line in it `--force-polling`
+1. Follow usual steps on starting the app
+
 ### Developing on Windows
 
 This section will show you how to setup a development environment on Windows using the Windows Subsystem for Linux (WSL).
@@ -49,14 +59,6 @@ If running low on disk space on default C: drive and you want to move the large 
 At this point, VS Code can find files again, and you can successfully 'make' to build and run the server.
 
 There you go, 14gb of VHDs moved in about 10 minutes.
-
-### Developing on Macbooks with Apple M1 / M1 Pro / M1 Max chip
-
-Unfortunately some modules don't fully support Apple Silicon chips so you need some preparations:
-
-1. Edit `Dockerfile`, replacing `FROM` in line 1 with `FROM --platform=linux/amd64`
-2. Create a file named `.rerun` with following line in it `--force-polling`
-3. Follow usual steps on starting the app
 
 ## Architecture of Design
 ### Backend - `lib/engine/`
