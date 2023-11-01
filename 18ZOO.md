@@ -127,8 +127,6 @@ Since the start of the game it is known all powers that will be available on eac
 * Base 2: Center map with ”less money”. The 3x3 hexagons (G7 G9 G11, H8 H10 H12, I7 I9 I11) are replaced with 4 mountains/hills
 * Base 3: Center map with ”more money”. The 3x3 hexagons (G7 G9 G11, H8 H10 H12, I7 I9 I11) are replaced with water and a Y station
 
-**Avoid the “wait-sell in order tecnique”:** selling the same share in the same SR doesn't push down the value more than the first time (just once)
-
 # <a name="implementation-notes">Implementation Notes</a>
 
 **FORCED PURCHASE**      
