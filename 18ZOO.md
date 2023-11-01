@@ -54,6 +54,7 @@ Please read the rules.
 * One row is colored **blue **(the row 10-15 value) and labelled with "PRESIDENT BONUS": when you get the dividend, there is am added bonus for the president. _i.e. if revenue is 3$, each share gets 3$ and president 3$ more as bonus_.
 * Shares from the **market** can be **bought over the 80%** limit; _so it's possible to buy 4 shares the first SR and then sell 1 share, next SR buy 1 share more from IPO and then buy the last share from market and own 100%_.
 * **Shares** in the **market** give 2$N to the company at the start of each OR.
+* One share sold by more than one player (not the president) reduce reputation just once (6.2.1)
 
 ### IPO A COMPANY
 * Buy the President share and the company is operative next OR
