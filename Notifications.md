@@ -4,7 +4,7 @@ Notifications let you know when a game starts or ends, when it's your turn, and 
 
 ![image](https://user-images.githubusercontent.com/1711810/122851881-975fe800-d2c4-11eb-99e2-f5ae18ef25e9.png)
 
-New accounts have email notifications enabled by default, but email notifications have several limitations (see below). If you run into these limitations, consider switching to webhook notifications.
+New accounts have no notifications enabled and you must opt in. Email notifications have several limitations (see below). If you run into these limitations, consider switching to webhook notifications.
 
 # Email Notifications
 
