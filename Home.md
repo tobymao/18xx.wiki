@@ -15,6 +15,7 @@ Welcome to the 18xx.games wiki!
 * [[18xx Online Communities, Media, and Resources]]
 * [[Common Rule Interpretations]]
 * [[Notifications]]
+* [[Individual Statistics]]
 
 
 # <a name="games">Games</a>
