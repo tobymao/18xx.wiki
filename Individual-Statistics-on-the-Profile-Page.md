@@ -1,0 +1,1 @@
+Turn on individual statistics on your profile page. The default is "off."
