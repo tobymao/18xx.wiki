@@ -1,0 +1,1 @@
+Enable individual statistics on your profile page. The default selection is "unchecked."
