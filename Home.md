@@ -60,6 +60,7 @@ Welcome to the 18xx.games wiki!
 * [[1888]]
 * [[1889]]
 * [[1893]]
+* [[1894]]
 * [[18AL]]
 * [[18Carolinas]] (prototype)
 * [[18Chesapeake]]
