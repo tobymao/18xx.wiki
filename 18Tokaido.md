@@ -30,7 +30,7 @@ These are the main differences from a "standard" 18xx game:
 
 There are a number of variants on 18xx.games, some to make the game simpler for newbies, some to make it more brutal for experienced players, some just because they were previously part of the game and it was easier just to make them an optional rule instead of rewriting everything.
 
-* Local 普通 [newbie variant]: adds a few extra tiles and removes the yellow zone from the stock market; this was basically the original design before making those and other minor changes to make it possible to print as an 18Chesapeake expansion.
+* Local 普通 [newbie variant]: adds a few extra tiles and removes the yellow zone from the stock market; this was (more or less) the original design before making those and other minor changes to make it possible to print as an 18Chesapeake expansion.
 * Limited Express 特急 [off-the-rails style brutal variant]: removes a 6 train, raises the price of the D train to 1100 (and increases the trade-in value to 300 from 200), switches to the 1882-style stock market (and adds the ability to end the game on stock value), floats companies at 50%, and allows buy-sell-buy actions in the stock round.
 * Pass Priority: order of next stock round is determined by order of passing in previous stock round (only for three or more players where it would matter).
 * No Discard: play with all seven railroad corporations instead of discarding one (for three or fewer players where a corporation would normally be discarded).
