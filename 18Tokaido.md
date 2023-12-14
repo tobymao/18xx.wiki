@@ -30,13 +30,12 @@ These are the main differences from a "standard" 18xx game:
 
 There are a number of variants on 18xx.games, some to make the game simpler for newbies, some to make it more brutal for experienced players, some just because they were previously part of the game and it was easier just to make them an optional rule instead of rewriting everything.
 
+* Local 普通 [newbie variant]: adds a few extra tiles and removes the yellow zone from the stock market; this was basically the original design before making those and other minor changes to make it possible to print as an 18Chesapeake expansion.
+* Limited Express 特急 [off-the-rails style brutal variant]: removes a 6 train, raises the price of the D train to 1100 (and increases the trade-in value to 300 from 200), switches to the 1882-style stock market (and adds the ability to end the game on stock value), floats companies at 50%, and allows buy-sell-buy actions in the stock round.
 * Pass Priority: order of next stock round is determined by order of passing in previous stock round (only for three or more players where it would matter).
 * No Discard: play with all seven railroad corporations instead of discarding one (for three or fewer players where a corporation would normally be discarded).
-* Limited Express: play with one less 6 train for a faster, meaner game.
 * Snake draft: this was originally in the game, now it's an option.  If this option is chosen, the player order reverses after the draft in the first stock round.
 * Waterfall Auction: use a standard waterfall auction.  This also lowers the value of the privates, and changes the value that they can be bought into companies to 0.5x - 2x (rounded down).
-* Expanded Tileset: this adds a few extra tiles for a newbie-friendly game.
-* No Yellow Zone: this removes the yellow zone from the stock market for a newbie-friendly game.
 
 # <a name="design-notes">Design Notes</a>
 I primarily designed 18Tokaido to be used for three-player teaching games on the 18xx.games server during the pandemic.  At the time, online play was the big thing, and as a lot of the friends that I still play with from time to time are spread across the country (and occasionally the world), online play has continued to be how I play as often as not.  For teaching 18xx specifically, I used to use 18Chesapeake before 18Tokaido existed (and still recommend it to new players as the first physical game they should purchase and play on the table), but I found it a little unwieldy for three-player games and wanted something a little bit smaller and faster.  And eventually, when 18xx.games got going and I got around to it, 18Tokaido happened.
