@@ -4,7 +4,6 @@
 - [Rules Highlights](#rules-highlights)
 - [Variants](#variants)
 - [Design Notes](#design-notes)
-- [Implementation Notes](#implementation-notes)
 - [Open Issues](#open-issues)
 
 ***
@@ -38,4 +37,10 @@ There are a number of variants on 18xx.games, one to make the game simpler for n
 * Snake draft: this was originally in the game, now it's an option.  If this option is chosen, the player order reverses after the draft in the first stock round.
 * Waterfall Auction: use a standard waterfall auction.  This also lowers the value of the privates, and changes the value that they can be bought into companies to 0.5x - 2x (rounded down).
 
+# <a name="design-notes">Design Notes</a>
+
 The rest of the [design notes](https://boardgamegeek.com/blogpost/156018/18tokaido-design-notes) have been moved to BGG.
+
+# <a name="open-issues">Open Issues</a>
+
+[Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18+Tokaido)
