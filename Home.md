@@ -16,7 +16,7 @@ Welcome to the 18xx.games wiki!
 * [[Common Rule Interpretations]]
 * [[Notifications]]
 * [[Individual Statistics]]
-
+* [[Random Seeds]]
 
 # <a name="games">Games</a>
 * [[1817]]
