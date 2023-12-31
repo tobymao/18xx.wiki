@@ -1,5 +1,3 @@
-(This feature is not yet released, random seeds still only affect player order. This notice will be removed when the feature is released.)
-
 # What is the random seed?
 
 When creating a new game, you can enter a number into the "Optional random seed" field, and it will determine player order and the outcome of random events within the game--for example, which corporation's presidency comes with the Cornelius Vanderbilt private company in 18Chesapeake, or the order of the private companies up for auction in 1822.
