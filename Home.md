@@ -96,7 +96,7 @@ Welcome to the 18xx.games wiki!
 * [Uncle Lachlan's 18 Christmas Eve](https://github.com/tobymao/18xx/wiki/Uncle-Lachlan's-18-Christmas-Eve) (alpha, prototype)
 ***
 
-# <a name="devlopers">Developers</a>
+# <a name="developers">Developers</a>
 
 * [[Developing for 18xx.games]]
 * [[Developing FAQ]]
