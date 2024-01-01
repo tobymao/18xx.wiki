@@ -34,7 +34,7 @@ Welcome to the 18xx.games wiki!
 * [[1836Jr-56]] (beta)
 * [[1840]]
 * [[1841]] (alpha)
-* [[1844]] (alpha)
+* [[1844]] (beta)
 * [[1846]]
 * [1847 AE](https://github.com/tobymao/18xx/wiki/1847-AE) (alpha)
 * [[1848]]
