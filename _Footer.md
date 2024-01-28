@@ -1,0 +1,1 @@
+https://github.com/tobymao/18xx/issues/10202
