@@ -28,7 +28,7 @@
 * Corporate Round (CR) occurs after each SR. During this round, a company can issue shares to get to the 50% needed to float. Unfloated companies do not change stock price on issue/sale.
 * Red hexes contain minerals which are randomly distributed when the game starts. Each mineral has a different progression per tile color. The local bases are always worth 30.
 * Corporations have two bases and store their transports separately per base (2 per base). The Space Port (SP) base pays earnings to shareholders. The local base withholds earnings. One transport may be moved to the other base before running them.
-* E-W bonus adds 50 earnings to each off-board area. Additionally, the corporation receives bonus tokens for completing E-W runs that provide a further endgame bonus. Each bonus token adds 50 to the company's stock value at the end of the game. Each company may earn one token from each off-board area (there are only four tokens per area).
+* E-W bonus adds 40 earnings to each off-board area. Additionally, the corporation receives bonus tokens for completing E-W runs that provide a further endgame bonus. Each bonus token adds 50 to the company's stock value at the end of the game. Each company may earn one token from each off-board area (there are only four tokens per area).
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
 
