@@ -26,7 +26,7 @@
 
 # <a name="random-seeds">Random Seeds</a>
 
-Random seeds can be specified during game creation to get a preset selection of companies. Below is a table where an X is used to show which company president' share is come **Cornelius Vanderbilt** with.
+Random seeds can be specified during game creation to get a preset selection of companies. Below is a table where an X is used to show which company president' share comes **Cornelius Vanderbilt** with.
 <br>
 
 | Seed | C&O | N&W | SRR | LV | PRR | B&O | C&A | PLE |
