@@ -2,7 +2,7 @@
 
 [General Information](#general-information)  
 [Rules Clarifications](#rules-clarifications)  
-[Implementation Notes](#implementation-notes)
+[Implementation Notes](#implementation-notes)  
 [Random Seeds](#random-seeds)
 
 ***
