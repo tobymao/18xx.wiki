@@ -23,6 +23,7 @@
 * Once the Chesapeake and Ohio Canal private is owned by a corporation, Berlin (D2) will be shown as an available track lay during the corporation's track laying step. To also place a token there, click the city during the corporation's token laying step. Despite this tile being greyed out, the token will be placed there. 
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18Chesapeake)  
 
+
 | Seed | C&O | N&W | SRR | LV | PRR | B&O | C&A | PLE |
 | ---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |0| | | | | | | |x|
