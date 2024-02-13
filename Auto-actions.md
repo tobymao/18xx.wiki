@@ -11,8 +11,8 @@ Auto actions will disable themselves if:
 * Someone pars a new corporation (and it is currently legal for shares in that corporation to be sold by players)
 * Someone sells any shares
 * Someone shorts a share
-* Someone buys in an corporation where the presidency is not secure (i.e., doesn't have 50%/60%)
-* Someone is buying in the corporation you're buying in and they could become the president with one more buy action
+* Someone buys a share in an corporation where the presidency is not secure (i.e., the president doesn't have 50%/60%)
+* Someone buys a share in the same corporation you're buying shares in and they could become the president with one more buy action
 * 1849: The 20% last share of any corporation is purchasable
 * 1822: Someone outbids you
 * It is the end of the round in which they are turned on. 
