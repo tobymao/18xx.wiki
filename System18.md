@@ -26,6 +26,7 @@
 * It is up to the map designer to provide rule differences from the base System18 rules.
 * System18 is expected to be published with two rulesets: Full Capitalization Rules and Incremental Capitalization Rules. These are currently unpublished, but the implementations are generally close to 18Chesapeake and 18Texas. A list of rules differences will be provided later.
 * Game End: Bankruptcy (full capitalization rules), one player remains (incremental capitalization rules), Complete one full set of operating rounds after the final phase has begun (full and incremental capitalization rules)
+* 1846 rules for dealing with bankrupt players' companies if it does not end the game
 
 # <a name="map-special-rules">Map Special Rules</a>  
 
