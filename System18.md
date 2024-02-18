@@ -45,6 +45,7 @@ UK Limited (Scott Petersen)
 * Only trains of the current phase can be purchased from the bank (the “limited” aspect of this map)
 * If no train is available from the bank or bank pool, the corporation is relieved of its need to own a train at the end of its turn.
 * At the end of each OR (and as the last step of completing an OR), remove from the game all the unpurchased new trains of the current phase on offer from the bank (except don’t do this for the unlimited D-trains). The phase changes to the next phase as if a train of that next phase was already purchased.
+* Game end: Bankruptcy or complete two full OR sets after Phase D is activated
 
 Twisting Tracks (Scott Petersen)
 * Full capitalization rules
