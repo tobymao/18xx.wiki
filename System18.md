@@ -57,7 +57,7 @@ China Rapid Development (Scott Petersen)
 * Add tiles X1-X9
 * Remove tiles 12-13, 53, 61, 205-206
 * Corporation value increases one space for each town or city tile company lays/upgrades (may lay 2 yellows or upgrade 1)
-* Corporation must pay their current market value for each build that contains a town or city (move price after each build)
+* Corporation must pay half their current market value for each build that contains a town or city (rounded up, move price after each build)
 * If the corporation does not build, its value goes down one space
 * There is no stock price movement for revenue
 
