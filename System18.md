@@ -31,7 +31,7 @@
 
 Northeast US (Scott Petersen)
 * Full capitalization rules
-* Add tiles X1-X2
+* Add tiles 54, 62, X1-X2
 * Remove tiles 5-6, 12-13, 205-206, 619
 
 France (Scott Petersen)
