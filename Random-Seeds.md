@@ -8,7 +8,7 @@ To get the seed for an existing game, open the game, go to the Tools tab, and cl
 
 # Generating a seed for a specific outcome
 
-In an IRB console, run `require_relative 'scripts/find_seed`. Then you can run the function `find_seed`, passing in a game title, array of player names, and a block that returns true when the given game has the setup you want. `find_seed` iterates on the seed number until the given block returns true, and then it returns the seed. For example, this block shows how to find a seed that will let you set up an 1822 game with the private companies P1, P3, and P12 being the first three companies available to auction:
+In an IRB console, run `require_relative 'scripts/find_seed'`. Then you can run the function `find_seed`, passing in a game title, array of player names, and a block that returns true when the given game has the setup you want. `find_seed` iterates on the seed number until the given block returns true, and then it returns the seed. For example, this block shows how to find a seed that will let you set up an 1822 game with the private companies P1, P3, and P12 being the first three companies available to auction:
 
 ```
 companies = %w[P1 P3 P12].sort
