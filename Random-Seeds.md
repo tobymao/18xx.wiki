@@ -8,43 +8,13 @@ To get the seed for an existing game, open the game, go to the Tools tab, and cl
 
 # Generating a seed for a specific outcome
 
-In an IRB console, paste in the `find_seed()` function below. You can pass it a block that tests for the setup you want. `find_seed` iterates on the seed number until the given block returns true, and then it returns the seed. The `example()` function shows how to find a seed that will let you set up an 1822 game with the private companies P1, P3, and P12 being the first three companies available to auction.
+In an IRB console, run `require_relative 'scripts/find_seed`. Then you can run the function `find_seed`, passing in a game title, array of player names, and a block that returns true when the given game has the setup you want. `find_seed` iterates on the seed number until the given block returns true, and then it returns the seed. For example, this block shows how to find a seed that will let you set up an 1822 game with the private companies P1, P3, and P12 being the first three companies available to auction:
 
 ```
-# frozen_string_literal: true
+companies = %w[P1 P3 P12].sort
 
-require 'engine'
-
-# find a useful seed by creating games with increasing seed values until the
-# given block returns true
-#
-# title - string
-# player_names - passed as `names` arg to game class
-# log_every - log the number of tried seeds seed periodically; pass 0 to never log
-# kwargs - passed to game class; if an id is given it will be used instead of 0
-#          for the first game
-# block - takes a Game instance, returns true if the desired conditions are met
-def find_seed(title, player_names, log_every: 50, **kwargs)
-  game_class = Engine.game_by_title(title)
-  attempted = 0
-  seed = kwargs.delete(:seed) || 0
-  loop do
-    puts "Checked #{attempted} seeds..." if !log_every.zero? && (seed % log_every).zero? && !seed.zero?
-    game = game_class.new(player_names, seed: seed, **kwargs)
-    break if yield(game)
-
-    attempted += 1
-    seed += 1
-  end
-  seed
-end
-
-def example
-  companies = %w[P1 P3 P12].sort
-
-  find_seed('1822', %w[a b c d]) do |game|
-    game.bank_companies('P').slice(0, 3).map(&:id).sort == companies
-  end
+find_seed('1822', %w[a b c d]) do |game|
+  game.bank_companies('P').slice(0, 3).map(&:id).sort == companies
 end
 ```
 
