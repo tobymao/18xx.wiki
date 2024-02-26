@@ -24,6 +24,7 @@ Welcome to the 18xx.games wiki!
 * [[1817WO]]
 * [[1822]]
 * [[1822Africa]] (beta, prototype)
+* [[1822CA]] (alpha)
 * [[1822MX]] (beta)
 * [[1822PNW]] (beta)
 * [[1824]] (pre-alpha)
@@ -33,23 +34,24 @@ Welcome to the 18xx.games wiki!
 * [[1836Jr-30]]
 * [[1836Jr-56]] (beta)
 * [[1840]]
-* [[1841]] (alpha)
+* [[1841]] (beta)
 * [[1844]] (beta)
 * [[1846]]
-* [1847 AE](https://github.com/tobymao/18xx/wiki/1847-AE) (alpha)
+* [1847 AE](https://github.com/tobymao/18xx/wiki/1847-AE) (beta)
 * [[1848]]
 * [[1849]]
-* [1849: Kingdom of the Two Sicilies](https://github.com/tobymao/18xx/wiki/1849:-Kingdom-of-the-Two-Sicilies) (prototype)
+* [1849: Kingdom of the Two Sicilies](https://github.com/tobymao/18xx/wiki/1849:-Kingdom-of-the-Two-Sicilies)
 * [[1850]] (alpha)
+* [[1850Jr]] (alpha)
 * [1852: Missouri](https://github.com/tobymao/18xx/wiki/1852:-Missouri) (alpha, prototype)
 * [[1856]]
 * [[1858]] (beta)
 * [[1860]]
 * [[1861]]
 * [[1862]]
-* [[1866]] (alpha, prototype)
+* [[1866]] (beta, prototype)
 * [[1867]]
-* [1868: Wyoming](https://github.com/tobymao/18xx/wiki/1868-Wyoming) (alpha)
+* [1868: Wyoming](https://github.com/tobymao/18xx/wiki/1868-Wyoming) (beta)
 * [[1870]]
 * [The Old Prince 1871](https://github.com/tobymao/18xx/wiki/The-Old-Prince-1871) (alpha, prototype)
 * [Harzbahn 1873](https://github.com/tobymao/18xx/wiki/Harzbahn-1873)
@@ -60,7 +62,7 @@ Welcome to the 18xx.games wiki!
 * [[1888]]
 * [[1889]]
 * [[1893]]
-* [[1894]]
+* [[1894]] (beta, prototype)
 * [[18AL]]
 * [[18Carolinas]] (prototype)
 * [[18Chesapeake]]
@@ -68,6 +70,7 @@ Welcome to the 18xx.games wiki!
 * [18CO: Rock & Stock](https://github.com/tobymao/18xx/wiki/18CO:-Rock-&-Stock)
 * [[18CZ]]
 * [[18DE]] (prototype)
+* [[18ESP]] (alpha)
 * [[18EU]] (beta)
 * [[18FL]]
 * [[18GA]]
@@ -80,18 +83,18 @@ Welcome to the 18xx.games wiki!
 * [[18MS]]
 * [18MT: Big Sky Barons](https://github.com/tobymao/18xx/wiki/18MT:-Big-Sky-Barons) (prototype)
 * [[18NewEngland]]
-* [18NewEngland 2: Northern States](https://github.com/tobymao/18xx/wiki/18NewEngland-2:-Northern-States) (alpha, prototype)
-* [[18NL]] (alpha)
+* [18NewEngland 2: Northern States](https://github.com/tobymao/18xx/wiki/18NewEngland-2:-Northern-States)
+* [[18NL]] (beta)
 * [[18NY]]
 * [18Rhl: Rhineland](https://github.com/tobymao/18xx/wiki/18Rhl:-Rhineland) (beta)
 * [[18SJ]] (beta)
-* [[18Texas]] (prototype)
+* [[18Texas]]
 * [[18TN]]
 * [[18Tokaido]] (beta, prototype)
 * [[18USA]]
 * [[18VA]]
 * [[18ZOO]]
-* [[21Moon]] (beta, prototype)
+* [[21Moon]] (beta)
 * [Rolling Stock and Rolling Stock Stars](https://github.com/tobymao/18xx/wiki/Rolling-Stock)
 * [[System18]] (alpha, prototype)
 * [Uncle Lachlan's 18 Christmas Eve](https://github.com/tobymao/18xx/wiki/Uncle-Lachlan's-18-Christmas-Eve) (alpha, prototype)
