@@ -24,7 +24,7 @@ Welcome to the 18xx.games wiki!
 * [[1817WO]]
 * [[1822]]
 * [[1822Africa]] (beta, prototype)
-* [[1822CA]] (alpha)
+* [[1822CA]] (beta)
 * [[1822MX]] (beta)
 * [[1822PNW]] (beta)
 * [[1824]] (pre-alpha)
@@ -51,7 +51,7 @@ Welcome to the 18xx.games wiki!
 * [[1862]]
 * [[1866]] (beta, prototype)
 * [[1867]]
-* [1868: Wyoming](https://github.com/tobymao/18xx/wiki/1868-Wyoming) (beta)
+* [1868: Wyoming](https://github.com/tobymao/18xx/wiki/1868-Wyoming)
 * [[1870]]
 * [The Old Prince 1871](https://github.com/tobymao/18xx/wiki/The-Old-Prince-1871) (alpha, prototype)
 * [Harzbahn 1873](https://github.com/tobymao/18xx/wiki/Harzbahn-1873)
