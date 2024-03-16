@@ -42,7 +42,7 @@ Webhook notifications can be delivered to any service that supports [webhooks](h
 
 ## 18xx Games Slack Notifications 
 
-As a convenience, `18oggs.slack.com` is provided as a pre-configured option for Slack notifications.
+The community-operated `18oggs.slack.com` supports pre-configured Slack notifications for its members
 
 ![image](https://user-images.githubusercontent.com/1711810/122852241-27059680-d2c5-11eb-892b-34aaf77402f5.png)
 
@@ -53,7 +53,7 @@ As a convenience, `18oggs.slack.com` is provided as a pre-configured option for 
 
 ## Discord Notifications 
 
-You can send notifications to a given channel on a Discord server.
+There is a community-operated Discord Server that supports pre-configured Discord notifications for its members, [see instructions here](https://discord.com/channels/692794539169284186/742750919527104605/841718534940917831)
 
 ![117835166-c3a83380-b245-11eb-9187-8e49db5a7e63](https://user-images.githubusercontent.com/1711810/122858607-66d17b80-d2cf-11eb-9fb9-eed931ad6afb.png)
 
