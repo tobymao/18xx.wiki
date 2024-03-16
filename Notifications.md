@@ -1,10 +1,15 @@
-Notifications let you know when a game starts or ends, when it's your turn, and when someone @mentions your username in game chat (but not the main page chat).
+Notifications are sent when the following happens:
+- A game you've created or joined starts ends
+- When it's your turn
+- When someone @mentions your username in game chat (this does not apply to the public chatbox on the homepage)
 
-18xx.games supports two types of notification delivery: email and webhook. You can also disable notifications completely. Visit the [user settings page](https://18xx.games/profile) to change your notification settings.
+Note: New accounts have notifications disabled by default. 
+
+Two types of notification are supported: Email or Webhook. These can be configured on the [user settings page](https://18xx.games/profile).
 
 ![image](https://user-images.githubusercontent.com/1711810/122851881-975fe800-d2c4-11eb-99e2-f5ae18ef25e9.png)
 
-New accounts have no notifications enabled and you must opt in. Email notifications have several limitations (see below). If you run into these limitations, consider switching to webhook notifications.
+Email notifications have several limitations (see below). If you run into these limitations, consider switching to Webhook notifications.
 
 # Email Notifications
 
@@ -19,16 +24,16 @@ Note: Emails at the following domains **will not** receive notifications, as Mic
 
 Email notifications are suppressed while the site is open on your computer. This behavior prevents the site from sending large amounts of emails during active games. If it seems like you're not receiving emails when you should be, check to see if the site is open in a background tab or on your phone.
 
-Email notifications are also suppressed if they happen too soon after another notification.
+Email notifications are also suppressed if they happen in a short time window after the previous notification.
 
-Email notifications are not sent for pinned games (games that broke due to bug fixes or other code changes).
+Email notifications are not sent for "pinned" games (i.e. games where bugfixes have rendered the "old" game state unplayable).
 
 # Browser Notifications
 
 You can receive auditory and popup notifications in your browser when a game starts:
 
 1. Install [the Distill browser extension](https://distill.io/docs/web-monitor/distill-chrome-extension)
-1. Load 18xx.games and click the Distill extension button, then the `+ Monitor parts of page` button to create a 'Monitor'
+1. Load `18xx.games` and click the Distill extension button, then the `+ Monitor parts of page` button to create a 'Monitor'
 1. Use 'element selector' to choose the `Created` element of the game card, then click 'Save selections'. This will open the 'Watchlist' page
 1. Set the `Interval` for your new Monitor to 5 or 10 seconds and click 'Save'
 1. By default your browser will play a sound and generate a notification when the Monitor triggers
@@ -40,7 +45,7 @@ This works because the `Created` timestamp element changes to `Updated` when the
 
 Webhook notifications can be delivered to any service that supports [webhooks](https://zapier.com/blog/what-are-webhooks/). This includes Slack, Discord, Telegram, and more.
 
-## 18xx Games Slack Notifications 
+## Slack Notifications 
 
 The community-operated `18oggs.slack.com` supports pre-configured Slack notifications for its members
 
