@@ -58,7 +58,7 @@ The community-operated `18oggs.slack.com` supports pre-configured Slack notifica
 
 ## Discord Notifications 
 
-There is a community-operated Discord Server that supports pre-configured Discord notifications for its members, [see instructions here](https://discord.com/channels/692794539169284186/742750919527104605/841718534940917831)
+There is a community-operated Discord Server that supports pre-configured Discord notifications for its members. First [join the server](https://discord.gg/MCWD2jqGEy) and [follow the setup instructions](https://discord.com/channels/692794539169284186/742750919527104605/841718534940917831)
 
 ![117835166-c3a83380-b245-11eb-9187-8e49db5a7e63](https://user-images.githubusercontent.com/1711810/122858607-66d17b80-d2cf-11eb-9fb9-eed931ad6afb.png)
 
