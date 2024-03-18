@@ -1,60 +1,19 @@
-Notifications are sent when the following happens:
-- A game you've created or joined starts ends
+Notifications are sent when any of the following happens:
+- When a game you've a member of starts or ends
 - When it's your turn
-- When someone @mentions your username in game chat (this does not apply to the public chatbox on the homepage)
+- When your username is @-mentioned in your game's chat (Note: This does not apply to the homepage chatbox)
 
-Note: New accounts have notifications disabled by default. 
+Notifications can be configured at account creation time or at your [user settings page](https://18xx.games/profile).
 
-Two types of notification are supported: Email or Webhook. These can be configured on the [user settings page](https://18xx.games/profile).
+You can receive notifications via Webhook (Discord, Slack, Telegram) or via Email.
 
-![image](https://user-images.githubusercontent.com/1711810/122851881-975fe800-d2c4-11eb-99e2-f5ae18ef25e9.png)
+![image](https://github.com/tobymao/18xx/assets/1711810/07ce3f28-9ec3-4a94-910d-0967013db34e)
 
-Email notifications have several limitations (see below). If you run into these limitations, consider switching to Webhook notifications.
+# Webhook Notifications (Preferred)
 
-# Email Notifications
+Email notifications are quite expensive to send, so using one of the below (free) community-supported Webhook notifications is recommended.
 
-Email notifications are sent to the email address associated with your profile. Check your spam folder or allowlist `no-reply@18xx.games` if it seems like emails aren't arriving. 
-
-Note: Emails at the following domains **will not** receive notifications, as Microsoft blocks our email sending service.
-- msn.com
-- hotmail.com
-- outlook.com
-- live.com
-- passport.com
-
-Email notifications are suppressed while the site is open on your computer. This behavior prevents the site from sending large amounts of emails during active games. If it seems like you're not receiving emails when you should be, check to see if the site is open in a background tab or on your phone.
-
-Email notifications are also suppressed if they happen in a short time window after the previous notification.
-
-Email notifications are not sent for "pinned" games (i.e. games where bugfixes have rendered the "old" game state unplayable).
-
-# Browser Notifications
-
-You can receive auditory and popup notifications in your browser when a game starts:
-
-1. Install [the Distill browser extension](https://distill.io/docs/web-monitor/distill-chrome-extension)
-1. Load `18xx.games` and click the Distill extension button, then the `+ Monitor parts of page` button to create a 'Monitor'
-1. Use 'element selector' to choose the `Created` element of the game card, then click 'Save selections'. This will open the 'Watchlist' page
-1. Set the `Interval` for your new Monitor to 5 or 10 seconds and click 'Save'
-1. By default your browser will play a sound and generate a notification when the Monitor triggers
-1. The extension will periodically open/close a browser tab in the background to refresh the 18xx.games home page until the Monitor triggers or is disabled.
-
-This works because the `Created` timestamp element changes to `Updated` when the game starts
-
-# Webhook Notifications
-
-Webhook notifications can be delivered to any service that supports [webhooks](https://zapier.com/blog/what-are-webhooks/). This includes Slack, Discord, Telegram, and more.
-
-## Slack Notifications 
-
-The community-operated `18oggs.slack.com` supports pre-configured Slack notifications for its members
-
-![image](https://user-images.githubusercontent.com/1711810/122852241-27059680-d2c5-11eb-892b-34aaf77402f5.png)
-
-1. Join the 18oggs (18xx Online Global Games) Slack workspace via [invite link](https://join.slack.com/t/18oggs/shared_invite/zt-edobavk0-i4bH1FoRPt600WfEPMZ5gw)
-1. [Find your Slack User ID](https://www.workast.com/help/articles/61000165203/) and enter it into the `Webhook User ID` field. It will start with a `U` and be in the form `U12345678`. This is **not** your username.
-1. Your notifications will appear in the [`#18xxgamesnotifications` channel](https://18oggs.slack.com/archives/C02TZT08E81). This is a shared channel with other people's game notifications.
-1. (optional) Configure Slack [to only notify when you are mentioned](https://slack.com/help/articles/360056534254-Manage-notifications-for-specific-channels-and-direct-messages) to make it easier to see your own notifications.
+Webhook notifications can be delivered to Discord, Slack, Telegram, or any service that supports [webhooks](https://zapier.com/blog/what-are-webhooks/).
 
 ## Discord Notifications 
 
@@ -67,6 +26,21 @@ There is a community-operated Discord Server that supports pre-configured Discor
 1. Obtain [the webhook URL for the Discord channel on the server where you want notifications to be sent](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks) and enter it into the `Webhook URL` field
 1. [Find your Discord User ID](https://support.playhive.com/discord-user-id/) and enter it into the `Webhook User ID` field. It will be an eighteen-digit number. This is **not** your username.
 1. Your notifications will appear in the Discord channel configured above.
+
+## Slack Notifications 
+
+The community-operated `18oggs.slack.com` supports pre-configured Slack notifications for its members
+
+![image](https://user-images.githubusercontent.com/1711810/122852241-27059680-d2c5-11eb-892b-34aaf77402f5.png)
+
+1. Join the 18oggs (18xx Online Global Games) Slack workspace via [invite link](https://join.slack.com/t/18oggs/shared_invite/zt-edobavk0-i4bH1FoRPt600WfEPMZ5gw)
+1. [Find your Slack User ID](https://www.workast.com/help/articles/61000165203/) and enter it into the `Webhook User ID` field. It will start with a `U` and be in the form `U12345678`. This is **not** your username.
+1. Your notifications will appear in the [`#18xxgamesnotifications` channel](https://18oggs.slack.com/archives/C02TZT08E81). This is a shared channel with other people's game notifications.
+1. (optional) Configure Slack [to only notify when you are @-mentioned](https://slack.com/help/articles/360056534254-Manage-notifications-for-specific-channels-and-direct-messages) to make it easier to see your own notifications.
+
+Alternatively, you can configure notifications for [any Slack workspace where you have admin privileges](https://api.slack.com/messaging/webhooks) by setting the `Webhook URL` and `Webhook User ID` fields to the appropriate values. 
+
+Note: Slack restricts webhooks to only send messages to channels (not as direct messages to you).
 
 ## Telegram Notifications
 
@@ -90,8 +64,45 @@ Note: Space webhooks are only available to Google Workspace users.
 1. Open https://get.google.com/albumarchive. A long number will be added to the end of the URL in the address bar. Copy that number into the `Webhook User ID` field
 1. Your notifications will appear in the Space configured above.
 
-## Custom Notifications
+## Custom Webhook Notifications
 
-You can configure notifications to [any Slack workspace where you have admin privileges](https://api.slack.com/messaging/webhooks) by setting the `Webhook URL` and `Webhook User ID` fields to the appropriate values that Slack provides. Note that Slack only allows inbound webhooks to send messages to channels (not direct messages).
+You can integrate with any server that accepts inbound webhooks by setting `Webhook URL` to the appropriate endpoint. The inbound webhook payload contains a JSON blob [under a top-level `text` field](https://github.com/tobymao/18xx/blob/master/lib/hooks.rb#L23) containing notification data.
 
-For developers, you can integrate with any server that accepts inbound webhooks by setting `Webhook URL` to the appropriate endpoint. The inbound webhook payload contains a JSON blob [under a top-level `text` field](https://github.com/tobymao/18xx/blob/master/lib/hooks.rb#L23) containing notification data.
+# Email Notifications
+
+To reduce the cost of running the site, Webhook notifications are preferable. 
+
+Turn notifications can only be sent to the email address associated with your profile.
+
+Emails notifications will not be sent when:
+- The site 18xx.games is open on your computer
+- They occur very shortly after the previous notification
+- The game is "pinned" (i.e. bugfixes have deprecated the game state).
+
+If you're not receiving emails when you should be, first check to see if the site is open in a background tab or on your phone.
+
+Add `no-reply@18xx.games` to [your Contacts list](https://support.google.com/contacts/answer/1069522?sjid=4728878451556792651-NC) to reduce the likelihood of them being filtered as spam.
+
+## Caveats
+
+Note: Email addresses for the following domains **will not** receive email notifications, as Microsoft blocks our email sending service.
+- msn.com
+- hotmail.com
+- outlook.com
+- live.com
+- passport.com
+
+# Browser Notifications (Chrome-specific)
+
+You can receive auditory and popup notifications in your browser when a game starts:
+
+1. Install [the Distill browser extension](https://distill.io/docs/web-monitor/distill-chrome-extension)
+1. Load `18xx.games` and click the Distill extension button, then the `+ Monitor parts of page` button to create a 'Monitor'
+1. Use 'element selector' to choose the `Created` element of the game card, then click 'Save selections'. This will open the 'Watchlist' page
+1. Set the `Interval` for your new Monitor to 5 or 10 seconds and click 'Save'
+1. By default your browser will play a sound and generate a notification when the Monitor triggers
+1. The extension will periodically open/close a browser tab in the background to refresh the 18xx.games home page until the Monitor triggers or is disabled.
+
+This works because the `Created` timestamp element changes to `Updated` when the game starts
+
+You can also create a Monitor alert for your turn by selecting the page header, as the header changes color (e.g. orange) on your turn.
