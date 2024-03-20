@@ -19,7 +19,8 @@ Webhook notifications can be delivered to Discord, Slack, Telegram, or any servi
 
 The easiest way to configure Discord notifications is to choose `Discord: 18xx Online Friends` in your Webhook configuration, [join that server](https://discord.gg/MCWD2jqGEy) and [follow their setup instructions](https://discord.com/channels/692794539169284186/742750919527104605/841718534940917831) to enable notifications. This is an unofficial server and not controlled by `18xx.games`.
 
-![117835166-c3a83380-b245-11eb-9187-8e49db5a7e63](https://user-images.githubusercontent.com/1711810/122858607-66d17b80-d2cf-11eb-9fb9-eed931ad6afb.png)
+![image](https://github.com/tobymao/18xx/assets/1711810/c88ba05e-db5a-4e3a-84a8-465a0ac5eab7)
+
 
 Your notifications will appear in the shared [`⁠🤖-misc-18xxgames-notifications` channel](https://discord.com/channels/692794539169284186/747222914419523644) with an @-mention to your Discord username.
 
@@ -42,7 +43,8 @@ Alternatively, set a `Custom` Webhook in your settings and configure notificatio
 
 The easiest way to configure Slack notifications is to choose `Slack: 18xx Online Global Games` in your Webhook configuration, [join that server](https://join.slack.com/t/18oggs/shared_invite/zt-edobavk0-i4bH1FoRPt600WfEPMZ5gw) then follow the below instructions to enable notifications. This is an unofficial server and not controlled by `18xx.games`.
 
-![image](https://user-images.githubusercontent.com/1711810/122852241-27059680-d2c5-11eb-892b-34aaf77402f5.png)
+![image](https://github.com/tobymao/18xx/assets/1711810/f85c0354-a7c9-4145-abcb-036047e02e2c)
+
 
 Your notifications will appear in the shared [`#18xxgamesnotifications` channel](https://18oggs.slack.com/archives/C02TZT08E81) with an @-mention to your Slack username.
 
