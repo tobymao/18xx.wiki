@@ -9,35 +9,27 @@ You can receive notifications via Webhook (Discord, Slack, Telegram) or via Emai
 
 # Webhook Notifications (Preferred)
 
-Email notifications are quite expensive to send, so using one of the below (free) community-supported Webhook notifications is recommended.
-
-Webhook notifications can be delivered to Discord, Slack, Telegram, or any service that supports [webhooks](https://zapier.com/blog/what-are-webhooks/). Default community servers are provided as options under Webhook settings.
+Emails are unreliable and expensive to send, so configuring Webhooks is recommended.
 
 ![image](https://github.com/tobymao/18xx/assets/1711810/07ce3f28-9ec3-4a94-910d-0967013db34e)
 
+Webhook notifications are delivered immediately to Discord, Slack, Telegram, or any service that supports [webhooks](https://zapier.com/blog/what-are-webhooks/). You can configure those services to notify you via push notification, email or any other supported method on their end.
+
 ## Discord Notifications 
 
-The easiest way to configure Discord notifications is to choose `Discord: 18xx Online Friends` in your Webhook configuration, [join that server](https://discord.gg/MCWD2jqGEy) and [follow their setup instructions](https://discord.com/channels/692794539169284186/742750919527104605/841718534940917831) to enable notifications. This is an unofficial server and not controlled by `18xx.games`.
+The easiest way to configure Discord notifications is to choose `Discord: 18xx Online Friends` in your Webhook configuration, then [join that server](https://discord.gg/MCWD2jqGEy) and [follow their setup instructions](https://discord.com/channels/692794539169284186/742750919527104605/841718534940917831) (also reproduced below) to enable notifications. This is an unofficial server and not controlled by `18xx.games`.
 
 ![image](https://github.com/tobymao/18xx/assets/1711810/c88ba05e-db5a-4e3a-84a8-465a0ac5eab7)
 
-
-Your notifications will appear in the shared [`⁠🤖-misc-18xxgames-notifications` channel](https://discord.com/channels/692794539169284186/747222914419523644) with an @-mention to your Discord username.
+1. [Find your Discord User ID](https://support.playhive.com/discord-user-id/) and enter it into the `Webhook User ID` field. It will be an eighteen-digit number. This is **not** your username.
+1. Save your user settings using the button at the bottom.
+1. Your notifications will appear in the shared [`⁠🤖-misc-18xxgames-notifications` channel](https://discord.com/channels/692794539169284186/747222914419523644) with an @-mention to your Discord username.
 
 Check your [notification settings](https://support.discord.com/hc/en-us/articles/215253258-Notifications-Settings-101) if you aren't receiving them, especially if you've changed your settings from Discord's defaults.
 
-You can also [enable notifications emails from Discord](https://support.discord.com/hc/en-us/articles/4408820335767-How-can-I-manage-my-email-notifications-settings) (Enable `Communication Emails` under Settings). 
+You can also [enable notifications emails from Discord](https://support.discord.com/hc/en-us/articles/4408820335767-How-can-I-manage-my-email-notifications-settings) (Enable `Communication Emails` under Settings). Note: Clicking the `Unsubscribe` link on a Discord notification email will **permanently** disable all emails from Discord which [cannot be undone](https://superuser.com/a/1423882).
 
-Note: Clicking the `Unsubscribe` link on a Discord notification email will permanently disable all emails and they [cannot be re-enabled](https://superuser.com/a/1423882).
-
-Alternatively, you can configure your own Discord server:
-
-1. Either  or configure an existing server where you have administrator privileges.
-1. Obtain [the webhook URL for the Discord channel on the server where you want notifications to be sent](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks) and enter it into the `Webhook URL` field.
-1. [Find your Discord User ID](https://support.playhive.com/discord-user-id/) and enter it into the `Webhook User ID` field. It will be an eighteen-digit number. This is **not** your username.
-1. Your notifications will appear in the channel configured above with an @-mention to your Discord username.
-
-Alternatively, set a `Custom` Webhook in your settings and configure notifications for [your own server](https://support.discord.com/hc/en-us/articles/204849977-How-do-I-create-a-server-) or any server where you have administrator privileges](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks) by enabling Webhooks and setting the `Webhook URL` and `Webhook User ID` fields to the appropriate values.
+(optional) To integrate with your [own server](https://support.discord.com/hc/en-us/articles/204849977-How-do-I-create-a-server-) instead, set a `Custom` Webhook in your [user settings page](https://18xx.games/profile), [enable Webhooks on your server](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks) and set the `Webhook URL` and `Webhook User ID` fields to the appropriate values.
 
 ## Slack Notifications 
 
@@ -45,16 +37,15 @@ The easiest way to configure Slack notifications is to choose `Slack: 18xx Onlin
 
 ![image](https://github.com/tobymao/18xx/assets/1711810/f85c0354-a7c9-4145-abcb-036047e02e2c)
 
-
-Your notifications will appear in the shared [`#18xxgamesnotifications` channel](https://18oggs.slack.com/archives/C02TZT08E81) with an @-mention to your Slack username.
-
 1. [Find your Slack User ID](https://www.workast.com/help/articles/61000165203/) and enter it into the `Webhook User ID` field. It will start with a `U` and be in the form `U12345678`. This is **not** your username.
-1. Your notifications will appear in the configured channel with an @-mention to your Discord username.
-1. You may wish to [to only be notified when you are @-mentioned](https://slack.com/help/articles/360056534254-Manage-notifications-for-specific-channels-and-direct-messages) since the above channel is public.
+1. Save your user settings using the button at the bottom.
+1. Your notifications will appear in the [`#18xxgamesnotifications` channel](https://18oggs.slack.com/archives/C02TZT08E81) with an @-mention to your Discord username.
+
+You may wish to [to only be notified when you are @-mentioned](https://slack.com/help/articles/360056534254-Manage-notifications-for-specific-channels-and-direct-messages).
 
 Note: Slack restricts webhooks to only send messages to a channel (not as direct messages to you).
 
-Alternatively, set a `Custom` Webhook in your settings and configure notifications for your own Slack instance or [any instance where you have administrator privileges](https://api.slack.com/messaging/webhooks) by enabling Webhooks and setting the `Webhook URL` and `Webhook User ID` fields to the appropriate values. 
+(optional) To integrate with your [own server](https://slack.com/help/articles/206845317-Create-a-Slack-workspace) instead, set a `Custom` Webhook in your [user settings page](https://18xx.games/profile), [enable Webhooks on your instance](https://api.slack.com/messaging/webhooks) and set the `Webhook URL` and `Webhook User ID` fields to the appropriate values.
 
 ## Telegram Notifications
 
