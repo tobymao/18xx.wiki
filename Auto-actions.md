@@ -7,7 +7,7 @@ Auto Buy and Auto Pass have shenanigan protection built in.
 They will try to operate in a fail-safe way as possible. This means that they can over-cautiously disable themselves; this is intentional to ensure that the behaviour is as safe as possible.
 
 Auto actions will disable themselves if:
-* An action other than Buy, Short or Par is performed. These may be improved in future (e.g., 1822 bid passes)
+* An action other than Buy or Par is performed. These may be improved in future (e.g., 1822 bid passes)
 * Someone pars a new corporation (and it is currently legal for shares in that corporation to be sold by players)
 * Someone sells any shares
 * Someone shorts a share
