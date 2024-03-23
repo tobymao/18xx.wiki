@@ -1,34 +1,36 @@
-Auto Actions are available on the Auto tab in each game.
+Auto Actions allow you to pre-program actions in certain rounds using the `Auto` tab on the far right:
 
-# Stock rounds
+![image](https://github.com/tobymao/18xx/assets/1711810/b6a95c8a-24bf-4e6d-b725-4fadc85e8b0d)
 
-Auto Buy and Auto Pass have shenanigan protection built in.
+Auto Actions attempt to operate in a fail-safe mode, deactivating if other players take actions that would affect you.
 
-They will try to operate in a fail-safe way as possible. This means that they can over-cautiously disable themselves; this is intentional to ensure that the behaviour is as safe as possible.
+**Note**: This behavior is retroactive, deactivating if any such action took place after your last turn
 
-Auto actions will disable themselves if:
-* An action other than Buy or Par is performed. These may be improved in future (e.g., 1822 bid passes)
-* Someone pars a new corporation (and it is currently legal for shares in that corporation to be sold by players)
-* Someone sells any shares
-* Someone shorts a share
-* Someone buys a share in an corporation where the presidency is not secure (i.e., the president doesn't have 50%/60%)
-* Someone buys a share in the same corporation you're buying shares in and they could become the president with one more buy action
-* 18Mex, et.al: Non-standard share sizes such as 5% are available 
+e.g. with turn order Alice -> Bob -> Carol
+* Alice buys a share
+* Bob sells a share
+* Alice sets Auto Pass
+* Carol passes
+* Alice's Auto Pass deactivates
+
+# During Stock Rounds
+
+Share purchases and passes can be pre-programmed to execute during Stock Rounds.
+
+Auto Actions deactivate when:
+* Shares are sold
+* Corporation is parred (if players are allowed to sell its shares this round)
+* Shares are purchased in your insecure corporation
+* Shares are purchased in an insecure corporation you own any shares of where they could become the president with one more buy action
+* Shares are shorted
+
+Some games include other conditions:
+* 18MEX (et.al): Non-standard share sizes are purchasable (e.g. 5%) 
 * 1849: The 20% last share of any corporation is purchasable
-* 1822: Someone outbids you
-* It is the end of the round in which they are turned on. 
 
-Note that auto actions are canceled if a triggering event occurred since your last action. Thus, for example:
+# During Auction Rounds
 
-* Sally buys a share of stock.
-* George sells a share and buys another.
-* Sally sets auto-pass.
-
-When Sally's next turn comes up, the auto-pass is canceled due to George's stock sale - even though Sally set the auto-pass after George's action.
-
-# Auction rounds
-
-Currently available in 18EU (modified dutch) and 18MT (waterfall) only. It will be expanded to other games after use and feedback.
+Generally Auction Rounds cannot be pre-programmed, with the exception of `18EU`'s Dutch auction and `18MT`'s Waterfall auction. This may be expanded to other games after any bugs are shaken out.
 
 ## 18EU's Modified Dutch Auction
 
@@ -52,6 +54,6 @@ Only one minor can be selected for auto bidding at a time. If a player chooses a
 **Checking "Pass After"**
 (1) In both cases, instead of returning control to the player, passes, leaving the auction
 
-# Merger and Acquisition Rounds
+# During Merger Rounds
 
-_need text here_
+You can Auto Pass on proposing a merger in certain games with merger rounds.
