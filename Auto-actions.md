@@ -13,6 +13,7 @@ Auto actions will disable themselves if:
 * Someone shorts a share
 * Someone buys a share in an corporation where the presidency is not secure (i.e., the president doesn't have 50%/60%)
 * Someone buys a share in the same corporation you're buying shares in and they could become the president with one more buy action
+* 18Mex, et.al: Non-standard share sizes such as 5% are available 
 * 1849: The 20% last share of any corporation is purchasable
 * 1822: Someone outbids you
 * It is the end of the round in which they are turned on. 
