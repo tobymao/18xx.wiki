@@ -85,7 +85,7 @@ Welcome to the 18xx.games wiki!
 * [[18Neb]] (alpha)
 * [[18NewEngland]]
 * [18NewEngland 2: Northern States](https://github.com/tobymao/18xx/wiki/18NewEngland-2:-Northern-States)
-* [[18NL]] (beta)
+* [[18NL]]
 * [[18NY]]
 * [18Rhl: Rhineland](https://github.com/tobymao/18xx/wiki/18Rhl:-Rhineland) (beta)
 * [[18SJ]] (beta)
