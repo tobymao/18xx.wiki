@@ -76,6 +76,7 @@ Welcome to the 18xx.games wiki!
 * [[18GA]]
 * [[18GB]]
 * [[18Ireland]]
+* [[18Hiawatha]] (alpha)
 * [18JP-T](https://github.com/tobymao/18xx/wiki/18JPT)
 * [18 Los Angeles](https://github.com/tobymao/18xx/wiki/18LosAngeles)
 * [[18Mag]]
