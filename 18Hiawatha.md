@@ -21,6 +21,7 @@
 * Corporations start as 5-share corporations, and can start as 10-share as of phase 3.
 * Loans cannot be paid off the same round they are taken.
 * Both tile lays are free.
+* There is a route bonus for running a train from Milwaukee to Rockford (+40) and Milwaukee to Great Lakes (+20).
 
 # <a name="open-issues">Open Issues</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18hiawatha)
