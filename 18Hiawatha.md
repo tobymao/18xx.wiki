@@ -22,6 +22,7 @@
 * Loans cannot be paid off the same round they are taken.
 * Both tile lays are free.
 * There is a route bonus for running a train from Milwaukee to Rockford (+40) and Milwaukee to Great Lakes (+20).
+* Trains bought between companies are always exactly at face value (no more, no less).
 
 # <a name="open-issues">Open Issues</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18hiawatha)
