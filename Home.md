@@ -89,6 +89,7 @@ Welcome to the 18xx.games wiki!
 * [[18NL]]
 * [[18NY]]
 * [18Rhl: Rhineland](https://github.com/tobymao/18xx/wiki/18Rhl:-Rhineland) (beta)
+* [[18RoyalGorge]] (alpha, prototype)
 * [[18SJ]] (beta)
 * [[18Texas]]
 * [[18TN]]
