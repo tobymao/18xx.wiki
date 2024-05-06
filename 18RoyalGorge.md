@@ -17,5 +17,3 @@
 # <a name="rules-clarifications">Rules Clarifications</a>  
 
 # <a name="implementation-notes">Implementation Notes</a>  
-
-* VGC and CF&I have no president or operations. For simplicity in fitting in with the 18xx.games system, these companies are presented as having a president, but this has no effect beyond the "president's" share having an asterisk next to it on the entity cards. The log also refers to these companies entering receivership at the start of the game, or if all shares are sold, but this has no real effect.
