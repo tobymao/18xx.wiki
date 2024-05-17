@@ -2,7 +2,8 @@
 
 * [General Information](#general-information)
 * [Differences from 1817](#differences-1817)   
-* [Open Issues](#open-issues) 
+* [Open Issues](#open-issues)
+* [FAQ](#FAQ)
 
 ***  
 
@@ -26,3 +27,7 @@
 
 # <a name="open-issues">Open Issues</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18hiawatha)
+
+# <a name="FAQ">Frequently Asked Questions</a>
+* The rules say that the Farmer's Union tiles are additional tile lays. This is incorrect, confirmed with the designers.
+* The rules say that the Freight Company lets you place a station token in an off-board that gives a $10 bonus. Confirmed with the designers that this is just a bonus marker, and not a corporation station token. 
