@@ -30,3 +30,10 @@ _Typing the tab's letter when already on the tab brings the interface back to th
 - [-] zoom out
 - [0] reset zoom
 - [+] zoom in
+
+### Running Corporations
+These were added to facilitate quick final ORs, particularly when one player is running all corps in Master Mode.
+- [1] Pass/Skip track, token, buy trains, and any other pass/skip functions
+- [2] Clear All (during Select Routes)
+- [3] Auto (during Select Routes)
+- [Enter] Submit/Payout
