@@ -35,7 +35,7 @@ Welcome to the 18xx.games wiki!
 * [[1836Jr-56]] (beta)
 * [[1840]]
 * [[1841]] (beta)
-* [[1844]] (beta)
+* [[1844]]
 * [[1846]]
 * [1847 AE](https://github.com/tobymao/18xx/wiki/1847-AE) (beta)
 * [[1848]]
@@ -83,7 +83,7 @@ Welcome to the 18xx.games wiki!
 * [[18MEX]]
 * [[18MS]]
 * [18MT: Big Sky Barons](https://github.com/tobymao/18xx/wiki/18MT:-Big-Sky-Barons) (prototype)
-* [[18Neb]] (alpha)
+* [[18Neb]]
 * [[18NewEngland]]
 * [18NewEngland 2: Northern States](https://github.com/tobymao/18xx/wiki/18NewEngland-2:-Northern-States)
 * [[18NL]]
