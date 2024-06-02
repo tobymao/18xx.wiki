@@ -11,7 +11,7 @@
 # <a name="general-information">General Information</a>
 * Designed by Jonas Jones and Scott Petersen
 * Published by [All-Aboard Games](https://all-aboardgames.com/)  
-* [Play Test Rules](https://docs.google.com/document/d/1MZvnXckp2bGI7sHy8lAdKJ0tJ-tQi9BNpfmfax3pGHw/edit)  
+* [Rules](https://boardgamegeek.com/filepage/263361/21moon-rules)  
 * [Map](https://18xx.games/map/21Moon)  
 * [Tiles](https://18xx.games/tiles/21Moon/all)
 * [Market](https://18xx.games/market/21Moon)  
@@ -19,9 +19,6 @@
 * [Differences from 1830](https://18xx.hcarver.com/?game_1=1830%20v3&game_2=21Moon)  
 
 # <a name="rules-highlights">Rules Highlights</a>
-
-**21Moon is currently in the playtest phase. The game mechanics have been recently reworked and need to be tested. Thus games are likely to be deleted often as changes to the game rules are made.**
-[Playtest Feedback Thread (BGG)](https://boardgamegeek.com/thread/2813192/21moon-playtesting-18xxgames)
 
 * Fixed round sequence, four sets of 2 ORs, then one final set of 3 ORs.
 * 1830-style private company auction.
