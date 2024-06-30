@@ -11,7 +11,7 @@
 # <a name="general-information">General Information</a>
 * Base Game Designed by Scott Petersen
 * Published by [All-Aboard Games](https://all-aboardgames.com/)  
-* [Rules](https://github.com/tobymao/18xx/wiki/System18)  
+* [Rules](https://docs.google.com/document/d/105S_1JeopE9Kc-oJhfe3dYt3Y8-5SKRCBW_8vPznBxs/mobilebasic)  
 * [Map](https://18xx.games/map/System18)  
 * [Tiles](https://18xx.games/tiles/System18/all)
 * [Market](https://18xx.games/market/System18)  
