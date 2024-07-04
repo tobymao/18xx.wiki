@@ -42,10 +42,12 @@ France (Scott Petersen)
 UK Limited (Scott Petersen)
 * Full capitalization rules
 * Remove tiles 12-13, 205-206
-* Only trains of the current phase can be purchased from the bank (the “limited” aspect of this map)
-* If no train is available from the bank or bank pool, the corporation is relieved of its need to own a train at the end of its turn.
-* At the end of each OR (and as the last step of completing an OR), remove from the game all the unpurchased new trains of the current phase on offer from the bank (except don’t do this for the unlimited D-trains). The phase changes to the next phase as if a train of that next phase was already purchased.
-* Game end: Bankruptcy or complete two full OR sets after Phase D is activated
+* For the cities that are outlined circles with no fill, when tiles are built in these hexes, the player laying the tile may choose to place it as either a city or plain tile and the hex retains that type for the rest of the game, upgrades are as usual.
+* Trains do not rust based on new train purchases.
+* There is a new tracker for the rusting schedule. At the end of each OR, increment the rusting round tracker. First and second ORs have no effects.
+* At the end of the third OR, the 2-trains rust.
+* At the end of the fourth OR, the 3-trains rust.
+* At the end of the fifth OR, the 4-trains rust.
 
 Twisting Tracks (Scott Petersen)
 * Full capitalization rules
@@ -53,7 +55,7 @@ Twisting Tracks (Scott Petersen)
 * Add new D trains in phases Pink, Purple, Orange, Navy
 * Add tiles X1-X6, 2× 59
 * Remove tiles 1-2, 7-9, 12-13, 23-29, 39-47, 53, 55-56, 61, 69, 205-206
-* [NEW RULE TO IMPLEMENT] Each corporation has three extra "ticket counters." When a company's home hex is upgraded to a 14/15/619 tile, the company that upgrades it must immediately place a ticket counter in that hex as their station marker placement. Ticket counters may be placed in the same hex as a company’s own station marker (maximum one ticket counter and one station marker per company per hex). Ticket counters may also be placed following the rules for placing station markers for $25. Ticket Counters function like tokens (including blocking other companies and operating trains), but each route can only pass through ONE of the company's own ticket counters. Ticket counters can be bypassed if there is an open slot in the city or if the city contains the company's own token.
+* Each corporation has three extra "ticket counters." When a company's home hex is upgraded to a 14/15/619 tile, the company that upgrades it must immediately place a ticket counter in that hex as their station marker placement. Ticket counters may be placed in the same hex as a company’s own station marker (maximum one ticket counter and one station marker per company per hex). Ticket counters may also be placed following the rules for placing station markers for $25. Ticket Counters function like tokens (including blocking other companies and operating trains), but each route can only pass through ONE of the company's own ticket counters. Ticket counters can be bypassed if there is an open slot in the city or if the city contains the company's own token.
 
 China Rapid Development (Scott Petersen)
 * Incremental capitalization rules
@@ -63,6 +65,19 @@ China Rapid Development (Scott Petersen)
 * Corporation must pay half their current market value for each build that contains a town or city (rounded up, move price after each build)
 * If the corporation does not build, its value goes down one space
 * There is no stock price movement for revenue
+
+Poland (Ian Wilson)
+* Partial cap.
+* Extra tiles: Green ‘D’ tile like #12 for Danzig. ’61 Moscow green & brown for Warsaw, plus grey (three slots, value 100). Also, two more #8 tiles, and two grey B tiles (two slots, value 70).
+* Remove tiles #59, #64, #65, #66, #67, #68, #12, #13, #205 & #206.
+* The map is divided into three countries: Russia, Prussia & Austria.
+* Before each SR there is a PR (Parliament Round). In their turn, a player may start an (upwards) auction for the right to start a company in the subsequent SR. Minimum bid $0, bids in multiples of $5. (Use the charters to show the winners.) The round ends when all players pass. Winning bid money is paid to the Bank.
+* The priority does not change during a PR.
+* A player may only buy the presidents certificate of a company if they acquired the rights in the preceding PR.
+* If a player does not buy the presidents certificate, the rights lapse at the end of the SR.
+* Prior to phase 5, a company may not lay a token outside their home country.
+* There is a bonus for running North-South and East-West (see map).
+* If no company is floated during the first stock round, then the game ends immediately at the end of that round.
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
 
