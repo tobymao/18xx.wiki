@@ -37,7 +37,7 @@ Welcome to the 18xx.games wiki!
 * [[1841]] (beta)
 * [[1844]]
 * [[1846]]
-* [1847 AE](https://github.com/tobymao/18xx/wiki/1847-AE) (beta)
+* [1847 AE](https://github.com/tobymao/18xx/wiki/1847-AE)
 * [[1848]]
 * [[1849]]
 * [1849: Kingdom of the Two Sicilies](https://github.com/tobymao/18xx/wiki/1849:-Kingdom-of-the-Two-Sicilies)
