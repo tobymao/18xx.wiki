@@ -1,0 +1,21 @@
+# Table of Contents
+* [General Information](https://github.com/tobymao/18xx/wiki/18India#general-information)
+* [Rules Clarifications](https://github.com/tobymao/18xx/wiki/18India#rules-clarifications)
+* [Implementation Notes](https://github.com/tobymao/18xx/wiki/18India#implementation-notes)
+
+## General Information
+* Designed by Michael Carter, Anthony Fryer, John Harres, and Nick Neylon
+* Published Buy [GMT Games](https://www.gmtgames.com/p-948-18-india.aspx)
+* [Rules](https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/18India/18-India_Rules_Final_lo-res.pdf)
+* [Map](https://18xx.games/map/18India)
+* [Tiles](https://18xx.games/tiles/18India/all)
+* [Market](https://18xx.games/market/18India)
+* [BoardGameGeek](https://boardgamegeek.com/boardgame/344937/18-india)
+
+## Rules Clarifications
+* [BGG FAQ Post](https://boardgamegeek.com/thread/3208484/official-living-faq-for-18-india)
+
+## Implementation Notes
+* Game implementation is currently in pre-alpha development phase
+
+## Known Problems
