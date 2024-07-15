@@ -75,6 +75,7 @@ Welcome to the 18xx.games wiki!
 * [[18FL]]
 * [[18GA]]
 * [[18GB]]
+* [[18India]] (pre-alpha)
 * [[18Ireland]]
 * [[18Hiawatha]] (alpha)
 * [18JP-T](https://github.com/tobymao/18xx/wiki/18JPT)
