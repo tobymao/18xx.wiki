@@ -6,7 +6,7 @@
 
 ## General Information
 * Designed by Michael Carter, Anthony Fryer, John Harres, and Nick Neylon
-* Published Buy [GMT Games](https://www.gmtgames.com/p-948-18-india.aspx)
+* Published By [GMT Games](https://www.gmtgames.com/p-948-18-india.aspx)
 * [Original Rules](https://gmtwebsiteassets.s3.us-west-2.amazonaws.com/18India/18-India_Rules_Final_lo-res.pdf) NOTE: See draft revision below
 * [Map](https://18xx.games/map/18India)
 * [Tiles](https://18xx.games/tiles/18India/all)
