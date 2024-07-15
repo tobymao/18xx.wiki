@@ -2,6 +2,7 @@
 * [General Information](https://github.com/tobymao/18xx/wiki/18India#general-information)
 * [Rules Clarifications](https://github.com/tobymao/18xx/wiki/18India#rules-clarifications)
 * [Implementation Notes](https://github.com/tobymao/18xx/wiki/18India#implementation-notes)
+* [Known Problems](https://github.com/tobymao/18xx/wiki/18India#known-problems)
 
 ## General Information
 * Designed by Michael Carter, Anthony Fryer, John Harres, and Nick Neylon
