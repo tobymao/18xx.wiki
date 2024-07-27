@@ -3,8 +3,6 @@ Set up your development environment using the information in [DEVELOPMENT.md](ht
 
 ### Adding new games ###
 
-Source of JSON for new games: [18xx-maker](https://github.com/18xx-maker/18xx-maker)
-
 Directory structure
 * meta.rb - Metadata, player count etc
 * game.rb - Main game code
