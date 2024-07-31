@@ -18,6 +18,7 @@
 * [BGG FAQ Post](https://boardgamegeek.com/thread/3208484/official-living-faq-for-18-india)
 
 ## Implementation Notes
-* Game implementation is currently in pre-alpha development phase
+* Game implementation is currently in alpha development phase
+* Note: Variable Value Cities on the map show the minimum value they would generate (i.e. assumes a default non-city value of 20). 
 
 ## Known Problems
