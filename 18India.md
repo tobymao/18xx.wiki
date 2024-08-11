@@ -19,6 +19,16 @@
 
 ## Implementation Notes
 * Game implementation is currently in alpha development phase
-* Note: Variable Value Cities on the map show the minimum value they would generate (i.e. assumes a default non-city value of 20). 
+* Note: Variable Value Cities on the map show the minimum value they would generate (i.e. it assumes a default non-city value of 20).
+* Commodities:
+  * Cotton +40 to Chennai, Karachi
+  * Gold +50 to Kochi
+  * Oil +30 to Chennai, Mumbai
+  * Opium +100 to Halida, Lahore
+  * Ore +50 to Karachi
+  * Rice +30 to Nepal, China
+  * Spices to Nepal +40, China +40, Halida +30, Visakhapatnam +30, Chennai +50, Columbo +50, Kochi +70, Mumbai +40, Karachi +30, Lahore +40
+  * Tea +70 to Visakhapatnam
+  * Jewelry (special)
 
 ## Known Problems
