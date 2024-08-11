@@ -84,7 +84,7 @@ The train roster is:
 | 4H/2M | 3         | 200/100 | 6E/5M          | 2nd grey train | Green           |
 | 6H/3M | 3         | 300/200 | 2nd grey train | 4th grey train | Green           |
 | 5E/4M | 2         | 500/400 | Permanent      | Permanent      | Brown           |
-| 6E/5M | 1         | 700/600 | Permanent      | Permanent      | Grey            |
+| 6E/5M | Unlimited | 700/600 | Permanent      | Permanent      | Grey            |
 | 5D    | Unlimited | 1100    | Permanent      | Permanent      | Grey            |
 
 
