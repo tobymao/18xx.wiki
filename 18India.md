@@ -20,25 +20,31 @@
 ## Implementation Notes
 * Game implementation is currently in alpha development phase
 * Note: Variable Value Cities on the map show the minimum value they would generate (i.e. it assumes a default non-city value of 20).
+* Commodities:
 
-Commodities:
 | Commodity | Value | Destination |
 | --------- | ----- | ----------- |
 | Cotton    | 40    | Chennai, Karachi |
-  * Cotton +40 to Chennai, Karachi
-  * Gold +50 to Kochi
-  * Oil +30 to Chennai, Mumbai
-  * Opium +100 to Halida, Lahore
-  * Ore +50 to Karachi
-  * Rice +30 to Nepal, China
-  * Spices to Nepal +40, China +40, Halida +30, Visakhapatnam +30, Chennai +50, Columbo +50, Kochi +70, Mumbai +40, Karachi +30, Lahore +40
-  * Tea +70 to Visakhapatnam
-  * Jewelry (special)
+| Gold      | 50    | Kochi            |
+| Oil       | 30    | Chennai, Mumbai  |
+| Opium     | 100   | Halida, Lahore   |
+| Ore       | 50    | Karachi          |
+| Rice      | 30    | Nepal, China     |
+| Spices    | 30    | Halida, Visakhapatnam, Karachi |
+| Spices    | 40    | Nepal, China, Mumbai, Lahore |
+| Spices    | 50    | Chennai, Columbo |
+| Spices    | 70    | Kochi            |
+| Tea       | 70    | Visakhapatnam    |
+| Jewelry   | Special | - |
+
 * Connections:
-  * Delhi to Kochi +100
-  * Karachi to Channai +80
-  * Lahore to Kolkata +80
-  * Nepal to Mumbai +70
+
+| Connection        | Value |
+| ----------------- | ----- |
+| Delhi - Kochi     | +100 |
+| Karachi - Channai | +80 |
+| Lahore - Kolkata  | +80 |
+| Nepal - Mumbai    | +70 |
 
 ## Known Problems
 * [Open Issues 18India](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18India) or [Open Issues 18 India](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18%20India)
