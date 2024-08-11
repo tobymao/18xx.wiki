@@ -30,5 +30,10 @@
   * Spices to Nepal +40, China +40, Halida +30, Visakhapatnam +30, Chennai +50, Columbo +50, Kochi +70, Mumbai +40, Karachi +30, Lahore +40
   * Tea +70 to Visakhapatnam
   * Jewelry (special)
+* Connections:
+  * Delhi to Kochi +100
+  * Karachi to Channai +80
+  * Lahore to Kolkata +80
+  * Nepal to Mumbai +70
 
 ## Known Problems
