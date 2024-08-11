@@ -37,3 +37,4 @@
   * Nepal to Mumbai +70
 
 ## Known Problems
+* [Open Issues 18India](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18India) or [Open Issues 18 India](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18%20India)
