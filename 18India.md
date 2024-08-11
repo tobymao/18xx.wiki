@@ -20,7 +20,11 @@
 ## Implementation Notes
 * Game implementation is currently in alpha development phase
 * Note: Variable Value Cities on the map show the minimum value they would generate (i.e. it assumes a default non-city value of 20).
-* Commodities:
+
+Commodities:
+| Commodity | Value | Destination |
+| --------- | ----- | ----------- |
+| Cotton    | 40    | Chennai, Karachi |
   * Cotton +40 to Chennai, Karachi
   * Gold +50 to Kochi
   * Oil +30 to Chennai, Mumbai
