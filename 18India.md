@@ -35,7 +35,7 @@
 | Spices    | 50    | Chennai, Columbo |
 | Spices    | 70    | Kochi            |
 | Tea       | 70    | Visakhapatnam    |
-| Jewelry   | Special | - |
+| Jewelry   | 20    | Any of the above |
 
 * Connections:
 
