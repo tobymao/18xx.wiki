@@ -43,6 +43,6 @@ Tojo Railway | ¥220 | - | The initial purchaser of the TR private company immed
 |4 |4 | ¥300 |2 |3 ||2 |Can buy companies
 |5 |2 | ¥500 |- |2 |+brown |3 |Companies close
 |6 |7 | ¥630 |3 |2 ||3 |Diesel available
-|D |∞ | ¥900 |4 |2 | |3|
+|D |∞ | ¥1100 |4 |2 |+grey |3|
 
 * There is no discount when buying Diesel-trains
