@@ -13,7 +13,7 @@
 # <a name="general-information">General Information</a>
 * Scott Petersen
 * Prototype, Expected to be Published by [All-Aboard Games](https://all-aboardgames.com/)  
-* [Rules](https://docs.google.com/document/d/159KZG6EXL_Y3EYggsYlMnNI_tdzJZ4znQNEKg00iReU/edit)
+* [Rules](https://docs.google.com/document/d/1tgRiGEqSKZSQrJ92Wq-rbb0kS2xBZAr0hao3RMjKqcI/edit)
 * [BoardGameGeek](https://boardgamegeek.com/thread/3131296/1822africa-design-diary)
 * [Tiles](https://18xx.games/tiles/1822Africa/all)
 
