@@ -8,7 +8,7 @@
 
 # <a name="general-information">General Information</a>
 * Designed by Kayla Ross & Denman Scofield
-* [Rules](https://boardgamegeek.com/filepage/265148/prototype-rules-11)  
+* [Rules](https://boardgamegeek.com/filepage/284918/graphic-rulebook-preliminary)  
 * [Map](https://18xx.games/map/18RoyalGorge)  
 * [Tiles](https://18xx.games/tiles/18RoyalGorge/all)
 * [Market](https://18xx.games/market/18RoyalGorge) 
