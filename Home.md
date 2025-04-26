@@ -25,25 +25,25 @@ Welcome to the 18xx.games wiki!
 * [[1822]]
 * [[1822Africa]] (beta, prototype)
 * [[1822CA]] (beta)
-* [[1822MX]] (beta)
-* [[1822PNW]] (beta)
+* [[1822MX]]
+* [[1822PNW]]
 * [[1824]] (pre-alpha)
-* [[1825]] (beta)
+* [[1825]]
 * [[1828.Games]]
 * [[1830]]
 * [[1836Jr-30]]
-* [[1836Jr-56]] (beta)
+* [[1836Jr-56]]
 * [[1837]] (alpha)
 * [[1840]]
-* [[1841]] (beta)
+* [[1841]]
 * [[1844]]
 * [[1846]]
 * [1847 AE](https://github.com/tobymao/18xx/wiki/1847-AE)
 * [[1848]]
 * [[1849]]
 * [1849: Kingdom of the Two Sicilies](https://github.com/tobymao/18xx/wiki/1849:-Kingdom-of-the-Two-Sicilies)
-* [[1850]] (alpha)
-* [[1850Jr]] (alpha)
+* [[1850]] (beta)
+* [[1850Jr]] (beta)
 * [1852: Missouri](https://github.com/tobymao/18xx/wiki/1852:-Missouri) (alpha, prototype)
 * [[1856]]
 * [[1858]]
@@ -74,13 +74,13 @@ Welcome to the 18xx.games wiki!
 * [[18CZ]]
 * [[18DE]] (prototype)
 * [[18ESP]] (alpha)
-* [[18EU]] (beta)
+* [[18EU]]
 * [[18FL]]
 * [[18GA]]
 * [[18GB]]
-* [[18India]] (pre-alpha)
+* [[18India]] (alpha)
 * [[18Ireland]]
-* [[18Hiawatha]] (alpha)
+* [[18Hiawatha]] (beta)
 * [18JP-T](https://github.com/tobymao/18xx/wiki/18JPT)
 * [18 Los Angeles](https://github.com/tobymao/18xx/wiki/18LosAngeles)
 * [[18Mag]]
@@ -92,16 +92,16 @@ Welcome to the 18xx.games wiki!
 * [18NewEngland 2: Northern States](https://github.com/tobymao/18xx/wiki/18NewEngland-2:-Northern-States)
 * [[18NL]]
 * [[18NY]]
-* [18Rhl: Rhineland](https://github.com/tobymao/18xx/wiki/18Rhl:-Rhineland) (beta)
-* [[18RoyalGorge]] (alpha, prototype)
-* [[18SJ]] (beta)
+* [18Rhl: Rhineland](https://github.com/tobymao/18xx/wiki/18Rhl:-Rhineland)
+* [[18RoyalGorge]] (beta)
+* [[18SJ]]
 * [[18Texas]]
 * [[18TN]]
 * [[18Tokaido]] (beta, prototype)
 * [[18USA]]
 * [[18VA]]
 * [[18ZOO]]
-* [[21Moon]] (beta)
+* [[21Moon]]
 * [Rolling Stock and Rolling Stock Stars](https://github.com/tobymao/18xx/wiki/Rolling-Stock)
 * [[System18]] (alpha, prototype)
 * [Uncle Lachlan's 18 Christmas Eve](https://github.com/tobymao/18xx/wiki/Uncle-Lachlan's-18-Christmas-Eve) (alpha, prototype)
