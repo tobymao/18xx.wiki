@@ -46,7 +46,8 @@ Welcome to the 18xx.games wiki!
 * [[1850Jr]] (alpha)
 * [1852: Missouri](https://github.com/tobymao/18xx/wiki/1852:-Missouri) (alpha, prototype)
 * [[1856]]
-* [[1858]] (beta)
+* [[1858]]
+* [[1858-Switzerland]] (alpha, prototype)
 * [[1860]]
 * [[1861]]
 * [[1862]]
@@ -65,6 +66,7 @@ Welcome to the 18xx.games wiki!
 * [[1893]]
 * [[1894]] (beta, prototype)
 * [[18AL]]
+* [[18Ardennes]]
 * [[18Carolinas]] (prototype)
 * [[18Chesapeake]]
 * [18Chesapeake: Off the Rails](https://github.com/tobymao/18xx/wiki/18Chesapeake:-Off-the-Rails)
