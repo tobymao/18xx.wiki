@@ -47,7 +47,7 @@ Welcome to the 18xx.games wiki!
 * [1852: Missouri](https://github.com/tobymao/18xx/wiki/1852:-Missouri) (alpha, prototype)
 * [[1856]]
 * [[1858]]
-* [[1858-Switzerland]] (alpha, prototype)
+* [1858 Switzerland](https://github.com/tobymao/18xx/wiki/1858-Switzerland) (alpha, prototype)
 * [[1860]]
 * [[1861]]
 * [[1862]]
@@ -78,7 +78,7 @@ Welcome to the 18xx.games wiki!
 * [[18FL]]
 * [[18GA]]
 * [[18GB]]
-* [[18India]] (alpha)
+* [18 India](https://github.com/tobymao/18xx/wiki/18India) (alpha)
 * [[18Ireland]]
 * [[18Hiawatha]] (beta)
 * [18JP-T](https://github.com/tobymao/18xx/wiki/18JPT)
