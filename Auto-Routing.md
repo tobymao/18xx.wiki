@@ -1,6 +1,6 @@
 ## Usage
 
-When initially creating a game, enable <samp>Auto Routing</samp> under _Game Options_. Auto Routing is disabled by default.
+When initially creating a game, enable <samp>Auto Routing</samp> under <samp>Game Options</samp>. Auto Routing is disabled by default.
 
 While choosing routes, press the <kbd><samp>Auto</samp></kbd> button to run Auto Routing to find the highest-paying routes.<br>
 ![Screenshot 2021-06-20 1 08 25 PM](https://user-images.githubusercontent.com/1711810/122790110-d95d3f80-d26c-11eb-9ff5-d65e08cf5157.png)<br>
