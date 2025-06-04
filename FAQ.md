@@ -12,14 +12,14 @@ This site implements games in [the 18XX system](https://en.wikipedia.org/wiki/18
 
 # <a name="system">System</a>  
 * What games are you planning to add to the site?
-    * We only add games for which we have permission from the rights holders. If a title you want is not on the [list of games](https://docs.google.com/spreadsheets/d/1ndWr805MZ8pIzSgh94bb6C3zr3Noh4Xpc3Gl2FN_-6g/edit), forward an email to Toby with the written permission of the rights holder. You can message @toby on the [18xx Slack](https://join.slack.com/t/18xxgames/shared_invite/enQtNjcyMTk5MTIyMjYyLTA5MjY0MmY4NmU1MGI2MjE2ZmViNGZlMzc2YWFhZTk1N2VkYWQ0NWY5MzdkMzliYzU0MWFiYzY0MmQwMzhkMGQ) if you need his contact information.
+   * We only add games for which we have permission from the rights holders. If a title you want is not on the [list of games](https://docs.google.com/spreadsheets/d/1ndWr805MZ8pIzSgh94bb6C3zr3Noh4Xpc3Gl2FN_-6g/edit), forward an email to Toby with the written permission of the rights holder. You can message @toby on the [18xx Slack](https://join.slack.com/t/18xxgames/shared_invite/enQtNjcyMTk5MTIyMjYyLTA5MjY0MmY4NmU1MGI2MjE2ZmViNGZlMzc2YWFhZTk1N2VkYWQ0NWY5MzdkMzliYzU0MWFiYzY0MmQwMzhkMGQ) if you need his contact information.
    * As the implementation are done as a community effort the order they are implemented tends to be personal choice
    * We're always looking for more people to help out
 * Can I message other players?  
     * You can chat with other players who are in a game with you via the chat box
-    * Include an @-mention e.g. `@TheirNameHere` in an in-game chat message to send that player a direct email with the message
+    * Include an @-mention e.g. <kbd>@PlayerNameHere</kbd> in an in-game chat message to send that player a direct email with the message
     * There is no direct messaging system for players who are not in a game with you
-    * You can export the chat logs for a game by clicking `Copy Transcript` above the chat box
+    * You can export the chat logs for a game by clicking <kbd><samp>Copy Transcript</samp></kbd> above the chat box
     * The 18xx.games homepage has a "general chatroom" which does not retain messages for longer than two days
 * How do I declare a higher dividend for another player's run?
     * Bring up the improved route in game chat and propose Undo-ing to the "Run Routes" step
@@ -31,8 +31,9 @@ This site implements games in [the 18XX system](https://en.wikipedia.org/wiki/18
     * The best way to report an issue is to [create an "issue"](https://github.com/tobymao/18xx/issues) on this project’s GitHub. Check it out, you can just post normal questions there, you don’t have to be a coder. Include a copy of the game data for bugs if possible. Use [Gist](http://gist.github.com/) for large pieces of game data.  
     * Informal questions can also be asked on the [18xx Slack](https://join.slack.com/t/18xxgames/shared_invite/enQtNjcyMTk5MTIyMjYyLTA5MjY0MmY4NmU1MGI2MjE2ZmViNGZlMzc2YWFhZTk1N2VkYWQ0NWY5MzdkMzliYzU0MWFiYzY0MmQwMzhkMGQ) (on the [#18xxgames channel](https://18xxgames.slack.com/archives/CV3R3HPUZ))  
 * How can I export the game for posterity?  
-    * Click `Clone Game` under the `Tools` tab and save the resulting game JSON locally
-    * You may `Create A New Game` and `Import Hotseat Game` to load the game and play all seats locally
+    * Under the <kbd><samp>Tools</samp></kbd> tab, select <kbd><samp>Clone Game</samp></kbd> and save the resulting game JSON locally.
+      
+      You may <kbd><samp>Create A New Game</samp></kbd> and <kbd><samp>Import Hotseat Game</samp></kbd> to load the game and play all seats locally
 * How can we support the site?  
     * [Patreon](https://www.patreon.com/18xxgames).  
     * [PayPal](http://paypal.me/tmao).
@@ -57,7 +58,7 @@ This site implements games in [the 18XX system](https://en.wikipedia.org/wiki/18
     * Join the [18xx Slack](https://join.slack.com/t/18xxgames/shared_invite/zt-8ksy028m-CSZC~G5QtiFv60_jdqqulQ) (note that discussion of the 18xx.games site itself is in the #18xxgames and #18xxgamesdev channels)  
     * Join the [18xx groups.io](https://18xx.groups.io/)  
 * What games can I join?  
-    * In general, games are listed as Private or Open. Please do not join private games but feel free to join any open game. If the description requests a certain number of moves per day, make sure you can keep up. If in doubt, make your own game with the description: “Open - My first online game” and members of the community will join knowing you might need some help or advice.  
+    * In general, games are listed as _Private_ or _Open_. Please do not join private games but feel free to join any open game. If the description requests a certain number of moves per day, make sure you can keep up. If in doubt, make your own game with the description: “Open - My first online game” and members of the community will join knowing you might need some help or advice.  
 * Is there any etiquette for online play I should be aware of?  
     * Stock Rounds can sometimes take awhile. Try to use the auto-actions so that you can speed up the stock rounds.
 * Why doesn't the site ask my permission when another player buys my company's train?
