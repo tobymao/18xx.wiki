@@ -1,39 +1,39 @@
 ## <a name="hotkeys">Hotkeys and Shortcuts</a>
 At least on Firefox you need to click once to focus the game area for hotkeys to work ([details](https://github.com/tobymao/18xx/pull/3811#issue-572563297)).
 ### History
-- [←] previous action
-- [→] next action
-- [↑] jump to beginning of round/previous round
-- [↓] jump to next round
-- [Home / fn+←] jump to beginning of game
-- [End / fn+→] jump to current action / end of game
-- [Ctrl+z] undo previous action
-- [Ctrl+y] redo previously undone action
+- <kbd>←</kbd> previous action
+- <kbd>→</kbd> next action
+- <kbd>↑</kbd> jump to beginning of round/previous round
+- <kbd>↓</kbd> jump to next round
+- <kbd>Home</kbd> / <kbd>Fn</kbd> + <kbd>←</kbd> jump to beginning of game
+- <kbd>End</kbd> / <kbd>Fn</kbd> + <kbd>→</kbd> jump to current action / end of game
+- <kbd>Ctrl</kbd> / <kbd>⌘</kbd> + <kbd>z</kbd> undo previous action
+- <kbd>Ctrl</kbd> / <kbd>⌘</kbd> + <kbd>y</kbd> redo previously undone action
 
 ### Tabs
-_Typing the tab's letter when already on the tab brings the interface back to the "Game" tab. This facilitates a "quick look" feature. For example, type "m" two times to see the Map and toggle back to the Game tab._
-- [G]ame
-- [E]ntities
-- [M]ap
-- Mar[k]et
-- [I]nfo
-- [T]iles
-- [S]preadsheet
-- T[o]ols
-- [A]sync
+_Typing the tab's letter when already on the tab brings the interface back to the "Game" tab. This facilitates a "quick look" feature. For example, type <kbd>m</kbd> two times to see the Map and toggle back to the Game tab._
+- <kbd>G</kbd>ame
+- <kbd>E</kbd>ntities
+- <kbd>M</kbd>ap
+- Mar<kbd>k</kbd>et
+- <kbd>I</kbd>nfo
+- <kbd>T</kbd>iles
+- <kbd>S</kbd>preadsheet
+- T<kbd>o</kbd>ols
+- <kbd>A</kbd>sync
 
 ### Chat
-- [c] activate chat input
-- [esc] exit chat
+- <kbd>c</kbd> activate chat input
+- <kbd>Esc</kbd> exit chat
 
 ### Map
-- [-] zoom out
-- [0] reset zoom
-- [+] zoom in
+- <kbd>-</kbd> zoom out
+- <kbd>0</kbd> reset zoom
+- <kbd>+</kbd> zoom in
 
 ### Running Corporations
 These were added to facilitate quick final ORs, particularly when one player is running all corps in Master Mode.
-- [1] Pass/Skip track, token, buy trains, and any other pass/skip functions
-- [2] Clear All (during Select Routes)
-- [3] Auto (during Select Routes)
-- [Enter] Submit/Payout
+- <kbd>1</kbd> Pass/Skip track, token, buy trains, and any other pass/skip functions
+- <kbd>2</kbd> Clear All (during Select Routes)
+- <kbd>3</kbd> Auto (during Select Routes)
+- <kbd>Enter</kbd> Submit/Payout
