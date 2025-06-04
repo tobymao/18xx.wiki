@@ -7,8 +7,8 @@ At least on Firefox you need to click once to focus the game area for hotkeys to
 - <kbd>↓</kbd> jump to next round
 - <kbd>Home</kbd> / <kbd><kbd>Fn</kbd> + <kbd>←</kbd></kbd> jump to beginning of game
 - <kbd>End</kbd> / <kbd><kbd>Fn</kbd> + <kbd>→</kbd></kbd> jump to current action / end of game
-- <kbd><kbd>Ctrl</kbd> / <kbd>⌘</kbd> + <kbd>z</kbd></kbd> undo previous action
-- <kbd><kbd>Ctrl</kbd> / <kbd>⌘</kbd> + <kbd>y</kbd></kbd> redo previously undone action
+- <kbd><kbd><kbd>Ctrl</kbd> / <kbd>⌘</kbd></kbd> + <kbd>z</kbd></kbd> undo previous action
+- <kbd><kbd><kbd>Ctrl</kbd> / <kbd>⌘</kbd></kbd> + <kbd>y</kbd></kbd> redo previously undone action
 
 ### Tabs
 _Typing the tab's letter when already on the tab brings the interface back to the "Game" tab. This facilitates a "quick look" feature. For example, type <kbd>m</kbd> two times to see the Map and toggle back to the Game tab._
