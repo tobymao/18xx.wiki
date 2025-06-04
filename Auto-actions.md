@@ -1,4 +1,4 @@
-Auto Actions allow you to pre-program actions in certain rounds using the `Auto` tab on the far right:
+Auto Actions allow you to pre-program actions in certain rounds using the <kbd><samp>Auto</samp></kbd> tab on the far right:
 
 ![image](https://github.com/tobymao/18xx/assets/1711810/b6a95c8a-24bf-4e6d-b725-4fadc85e8b0d)
 
@@ -6,7 +6,7 @@ Auto Actions attempt to operate in a fail-safe mode, deactivating if other playe
 
 **Note**: This behavior is retroactive, deactivating if any such action took place after your last turn
 
-e.g. with turn order Alice -> Bob -> Carol
+e.g. with turn order Alice → Bob → Carol
 * Alice buys a share
 * Bob sells a share
 * Alice sets Auto Pass
@@ -25,14 +25,14 @@ Auto Actions deactivate when:
 * Shares are shorted
 
 Some games include other conditions:
-* 18MEX (et.al): Non-standard share sizes are purchasable (e.g. 5%) 
-* 1849: The 20% last share of any corporation is purchasable
+* [[18MEX]] (et al): Non-standard share sizes are purchasable (e.g. 5%) 
+* [[1849]]: The 20% last share of any corporation is purchasable
 
 # During Auction Rounds
 
-Generally Auction Rounds cannot be pre-programmed, with the exception of `18EU`'s Dutch auction and `18MT`'s Waterfall auction. This may be expanded to other games after any bugs are shaken out.
+Generally Auction Rounds cannot be pre-programmed, with the exception of [[18EU]]'s Dutch auction and [[18MT]]'s Waterfall auction. This may be expanded to other games after any bugs are shaken out.
 
-## 18EU's Modified Dutch Auction
+## [[18EU]]'s Modified Dutch Auction
 
 Only one minor can be selected for auto bidding at a time. If a player chooses a minor that is different from the one you've selected, your auto bid will be disabled. You can then fill in an auto bid for the current minor.
 
