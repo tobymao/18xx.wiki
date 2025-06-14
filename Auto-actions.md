@@ -1,6 +1,6 @@
 Auto Actions allow you to pre-program actions in certain rounds using the <kbd><samp>Auto</samp></kbd> tab on the far right:
 
-![image](https://github.com/tobymao/18xx/assets/1711810/b6a95c8a-24bf-4e6d-b725-4fadc85e8b0d)
+![Tabs in navigation menu](https://github.com/tobymao/18xx/assets/1711810/b6a95c8a-24bf-4e6d-b725-4fadc85e8b0d)
 
 Auto Actions attempt to operate in a fail-safe mode, deactivating if other players take actions that would affect you.
 
@@ -22,6 +22,7 @@ Auto Actions attempt to operate in a fail-safe mode, deactivating if other playe
 Share purchases and passes can be pre-programmed to execute during Stock Rounds.
 
 Auto Actions deactivate when:
+
 * Shares are sold
 * Corporation is parred (if players are allowed to sell its shares this round)
 * Shares are purchased in your insecure corporation
@@ -29,6 +30,7 @@ Auto Actions deactivate when:
 * Shares are shorted
 
 Some games include other conditions:
+
 * [[18MEX]] (et al): Non-standard share sizes are purchasable (e.g. 5%) 
 * [[1849]]: The 20% last share of any corporation is purchasable
 
