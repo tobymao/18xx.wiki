@@ -35,7 +35,7 @@ Check your [notification settings](https://support.discord.com/hc/en-us/articles
 
 You can also [enable notifications emails from Discord](https://support.discord.com/hc/en-us/articles/4408820335767-How-can-I-manage-my-email-notifications-settings) (Enable <samp>Communication Emails</samp> under Settings). Note: Clicking the <samp>Unsubscribe</samp> link on a Discord notification email will **permanently** disable all emails from Discord which [cannot be undone](https://superuser.com/a/1423882).
 
-(optional) To integrate with your [own server](https://support.discord.com/hc/en-us/articles/204849977-How-do-I-create-a-server-) instead, set a <samp>Custom</samp> Webhook in your [user settings page](https://18xx.games/profile), [enable Webhooks on your server](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks) and set the <samp>Webhook URL</samp> and <samp>Webhook User ID</samp> fields to the appropriate values.
+(optional) To integrate with your [own server](https://support.discord.com/hc/en-us/articles/204849977-How-do-I-create-a-server-) instead, set a <kbd><samp>Custom</samp><kbd> Webhook in your [user settings page](https://18xx.games/profile), [enable Webhooks on your server](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks) and set the <samp>Webhook URL</samp> and <samp>Webhook User ID</samp> fields to the appropriate values.
 
 ### Slack Notifications 
 
@@ -52,7 +52,7 @@ You may wish to [to only be notified when you are @-mentioned](https://slack.com
 
 _Note:_ Slack restricts webhooks to only send messages to a channel (not as direct messages to you).
 
-_(optional)_ To integrate with your [own server](https://slack.com/help/articles/206845317-Create-a-Slack-workspace) instead, set a <samp>Custom</samp> Webhook in your [user settings page](https://18xx.games/profile), [enable Webhooks on your instance](https://api.slack.com/messaging/webhooks) and set the <samp>Webhook URL</samp> and <samp>Webhook User ID</samp> fields to the appropriate values.
+_(optional)_ To integrate with your [own server](https://slack.com/help/articles/206845317-Create-a-Slack-workspace) instead, set a <kbd><samp>Custom</samp></kbd> Webhook in your [user settings page](https://18xx.games/profile), [enable Webhooks on your instance](https://api.slack.com/messaging/webhooks) and set the <samp>Webhook URL</samp> and <samp>Webhook User ID</samp> fields to the appropriate values.
 
 ### Telegram Notifications
 
@@ -78,7 +78,7 @@ Note: Space webhooks are only available to Google Workspace users.
 
 ## Custom Webhook Notifications
 
-Set a <samp>Custom</samp> Webhook in your settings and integrate with any service that accepts inbound webhooks by setting <samp>Webhook URL</samp> to the appropriate endpoint.
+Set a <kbd><samp>Custom</samp></kbd> Webhook in your settings and integrate with any service that accepts inbound webhooks by setting <samp>Webhook URL</samp> to the appropriate endpoint.
 
 This is an advanced usecase. For technical details on the Webhook JSON payload please refer to [this file](https://github.com/tobymao/18xx/blob/master/lib/hooks.rb#L23).
 
