@@ -1,12 +1,14 @@
 ## Table of Contents
 
-[General Information](#general-information)
-[Background](#background)
-[Implementation Notes](#implementation-notes)
-[Rules Highlights](#rules-highlights)
-[Gameplay Notes](#gameplay-notes)
-[Random Seeds](#random-seeds)
-[Prototype Changelog](#prototype-changelog)
+[General Information](#general-information)  
+[Background](#background)  
+[Implementation Notes](#implementation-notes)  
+[Rules Highlights](#rules-highlights)  
+[Gameplay Notes](#gameplay-notes)  
+[Random Seeds](#random-seeds)  
+[Prototype Changelog](#prototype-changelog)  
+
+
 
 ***
 
