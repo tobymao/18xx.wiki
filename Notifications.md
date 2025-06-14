@@ -22,7 +22,8 @@ Webhook notifications are delivered immediately to Discord, Slack, Telegram, or 
 
 ### Discord Notifications 
 
-The easiest way to configure Discord notifications is to choose <kbd><samp>Discord: 18xx Online Friends</samp></kbd> in your Webhook configuration, then [join that server](https://discord.gg/MCWD2jqGEy) and [follow their setup instructions](https://discord.com/channels/692794539169284186/742750919527104605/841718534940917831) (also reproduced below) to enable notifications. This is an unofficial server and not controlled by 18xx.games.
+The easiest way to configure Discord notifications is to choose <kbd><samp>Discord: 18xx Online Friends</samp></kbd> in your Webhook configuration, then [join that server](https://discord.gg/MCWD2jqGEy) and [follow their setup instructions](https://discord.com/channels/692794539169284186/742750919527104605/841718534940917831) (also reproduced below) to enable notifications.
+This is an unofficial server and not controlled by 18xx.Games.
 
 ![image](https://github.com/tobymao/18xx/assets/1711810/c88ba05e-db5a-4e3a-84a8-465a0ac5eab7)
 
@@ -38,7 +39,8 @@ You can also [enable notifications emails from Discord](https://support.discord.
 
 ### Slack Notifications 
 
-The easiest way to configure Slack notifications is to choose <kbd><samp>Slack: 18xx Online Global Games</samp></kbd> in your Webhook configuration, [join that server](https://join.slack.com/t/18oggs/shared_invite/zt-edobavk0-i4bH1FoRPt600WfEPMZ5gw) then follow the below instructions to enable notifications. This is an unofficial server and not controlled by 18xx.games.
+The easiest way to configure Slack notifications is to choose <kbd><samp>Slack: 18xx Online Global Games</samp></kbd> in your Webhook configuration, [join that server](https://join.slack.com/t/18oggs/shared_invite/zt-edobavk0-i4bH1FoRPt600WfEPMZ5gw) then follow the below instructions to enable notifications.
+This is an unofficial server and not controlled by 18xx.Games.
 
 ![image](https://github.com/tobymao/18xx/assets/1711810/f85c0354-a7c9-4145-abcb-036047e02e2c)
 
@@ -88,7 +90,7 @@ Turn notifications can only be sent to the email address associated with your pr
 
 Emails notifications will not be sent when:
 
-* The site 18xx.games is open on your computer
+* The site 18xx.Games is open on your computer
 * They occur very shortly after the previous notification
 * The game is "pinned" (i.e. bugfixes have deprecated the game state).
 
@@ -115,7 +117,7 @@ You can receive auditory and popup notifications in your browser when a game sta
 3. Use 'element selector' to choose the <samp>Created</samp> element of the game card, then click <kbd><samp>Save selections</samp></kbd>. This will open the <samp>Watchlist</samp> page
 4. Set the <samp>Interval</samp> for your new Monitor to 5 or 10 seconds and click <kbd><samp>Save</samp></kbd>
 5. By default your browser will play a sound and generate a notification when the Monitor triggers
-6. The extension will periodically open/close a browser tab in the background to refresh the 18xx.games home page until the Monitor triggers or is disabled.
+6. The extension will periodically open/close a browser tab in the background to refresh the 18xx.Games home page until the Monitor triggers or is disabled.
 
 This works because the <samp>Created</samp> timestamp element changes to <samp>Updated</samp> when the game starts
 
