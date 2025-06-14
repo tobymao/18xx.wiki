@@ -1,4 +1,4 @@
-# Table of Contents
+## Table of Contents
 
 Welcome to the 18xx.games wiki!
 
@@ -7,7 +7,7 @@ Welcome to the 18xx.games wiki!
 [Developers](#developers)    
 [Caveats](#caveats)     
 
-# <a name="resources">Resources</a>
+## <a name="resources">Resources</a>
 
 * [[FAQ]]
 * [[Power User Features]]
@@ -19,7 +19,7 @@ Welcome to the 18xx.games wiki!
 * [[Individual Statistics]]
 * [[Random Seeds]]
 
-# <a name="games">Games</a>
+## <a name="games">Games</a>
 
 * [[1817]]
 * [[1817NA]]
@@ -111,10 +111,10 @@ Welcome to the 18xx.games wiki!
 
 ---
 
-# <a name="developers">Developers</a>
+## <a name="developers">Developers</a>
 
 * [[Developing for 18xx.games]]
 * [[Developing FAQ]]
 * [Game permission and status list](https://docs.google.com/spreadsheets/d/1ndWr805MZ8pIzSgh94bb6C3zr3Noh4Xpc3Gl2FN_-6g/edit#gid=0)
 
-# <a name="caveats">Caveats</a>
+## <a name="caveats">Caveats</a>
