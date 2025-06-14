@@ -1,13 +1,18 @@
 Notifications are sent when any of the following happens:
-- When a game you've a member of starts or ends
-- When it's your turn
-- When your username is @-mentioned in your game's chat (_Note:_ This does not apply to the homepage chatbox)
+
+* When a game you've a member of starts or ends
+* When it's your turn
+* When your username is @-mentioned in your game's chat (_Note:_ This does not apply to the homepage chatbox)
 
 Notifications can be configured at account creation time or at your [user settings page](https://18xx.games/profile).
 
-You can receive notifications via Webhook (Discord, Slack, Telegram) or via Email.
+You can receive notifications via:
 
-# Webhook Notifications (Preferred)
+* Webhook (Discord, Slack, Telegram, Google Chat)
+* Email
+* Your web browser
+
+## Webhook Notifications (Preferred)
 
 Emails are unreliable and expensive to send, so configuring Webhooks is recommended.
 
@@ -15,7 +20,7 @@ Emails are unreliable and expensive to send, so configuring Webhooks is recommen
 
 Webhook notifications are delivered immediately to Discord, Slack, Telegram, or any service that supports [webhooks](https://zapier.com/blog/what-are-webhooks/). You can configure those services to notify you via push notification, email or any other supported method on their end.
 
-## Discord Notifications 
+### Discord Notifications 
 
 The easiest way to configure Discord notifications is to choose <kbd><samp>Discord: 18xx Online Friends</samp></kbd> in your Webhook configuration, then [join that server](https://discord.gg/MCWD2jqGEy) and [follow their setup instructions](https://discord.com/channels/692794539169284186/742750919527104605/841718534940917831) (also reproduced below) to enable notifications. This is an unofficial server and not controlled by 18xx.games.
 
@@ -31,7 +36,7 @@ You can also [enable notifications emails from Discord](https://support.discord.
 
 (optional) To integrate with your [own server](https://support.discord.com/hc/en-us/articles/204849977-How-do-I-create-a-server-) instead, set a <samp>Custom</samp> Webhook in your [user settings page](https://18xx.games/profile), [enable Webhooks on your server](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks) and set the <samp>Webhook URL</samp> and <samp>Webhook User ID</samp> fields to the appropriate values.
 
-## Slack Notifications 
+### Slack Notifications 
 
 The easiest way to configure Slack notifications is to choose <kbd><samp>Slack: 18xx Online Global Games</samp></kbd> in your Webhook configuration, [join that server](https://join.slack.com/t/18oggs/shared_invite/zt-edobavk0-i4bH1FoRPt600WfEPMZ5gw) then follow the below instructions to enable notifications. This is an unofficial server and not controlled by `18xx.games`.
 
@@ -43,11 +48,11 @@ The easiest way to configure Slack notifications is to choose <kbd><samp>Slack: 
 
 You may wish to [to only be notified when you are @-mentioned](https://slack.com/help/articles/360056534254-Manage-notifications-for-specific-channels-and-direct-messages).
 
-Note: Slack restricts webhooks to only send messages to a channel (not as direct messages to you).
+_Note:_ Slack restricts webhooks to only send messages to a channel (not as direct messages to you).
 
-(optional) To integrate with your [own server](https://slack.com/help/articles/206845317-Create-a-Slack-workspace) instead, set a <samp>Custom</samp> Webhook in your [user settings page](https://18xx.games/profile), [enable Webhooks on your instance](https://api.slack.com/messaging/webhooks) and set the <samp>Webhook URL</samp> and <samp>Webhook User ID</samp> fields to the appropriate values.
+_(optional)_ To integrate with your [own server](https://slack.com/help/articles/206845317-Create-a-Slack-workspace) instead, set a <samp>Custom</samp> Webhook in your [user settings page](https://18xx.games/profile), [enable Webhooks on your instance](https://api.slack.com/messaging/webhooks) and set the <samp>Webhook URL</samp> and <samp>Webhook User ID</samp> fields to the appropriate values.
 
-## Telegram Notifications
+### Telegram Notifications
 
 You can receive notifications in Telegram.
 
@@ -58,7 +63,7 @@ You can receive notifications in Telegram.
 3. The bot will send you all the settings you need to enter on Profile page. It's important to copy & paste <samp>**Webhook URL**</samp> correctly.  <samp>Webhook User ID</samp> can be filled with any value as it's not used.  
 4. Notifications will be sent to your Telegram by the bot
 
-## Google Chat
+### Google Chat
 
 You can send notifications to a given Space in Google Chat. 
 
@@ -66,7 +71,7 @@ Note: Space webhooks are only available to Google Workspace users.
 
 1. Create a Space or use an existing one where you have Space Manager privileges.
 2. [Create a Webhook](https://developers.google.com/chat/how-tos/webhooks#step_1_register_the_incoming_webhook) and copy the URL into the <samp>Webhook URL</samp> field.
-3. Open https://get.google.com/albumarchive. A long number will be added to the end of the URL in the address bar. Copy that number into the <samp>Webhook User ID</samp> field
+3. ~~Open https://get.google.com/albumarchive. A long number will be added to the end of the URL in the address bar. Copy that number into the <samp>Webhook User ID</samp> field~~ **No longer work after 2023 due to Album Archive closing - please review.**
 4. Your notifications will appear in the Space configured above.
 
 ## Custom Webhook Notifications
@@ -75,7 +80,7 @@ Set a <samp>Custom</samp> Webhook in your settings and integrate with any servic
 
 This is an advanced usecase. For technical details on the Webhook JSON payload please refer to [this file](https://github.com/tobymao/18xx/blob/master/lib/hooks.rb#L23).
 
-# Email Notifications
+## Email Notifications
 
 To reduce the cost of running the site, Webhook notifications are preferable. 
 
@@ -91,7 +96,7 @@ If you're not receiving emails when you should be, first check to see if the sit
 
 Add `no-reply@18xx.games` to [your Contacts list](https://support.google.com/contacts/answer/1069522?sjid=4728878451556792651-NC) to reduce the likelihood of them being filtered as spam.
 
-## Caveats
+### Caveats
 
 Note: Email addresses for the following domains **will not** receive email notifications, as Microsoft blocks our email sending service.
 
@@ -101,7 +106,7 @@ Note: Email addresses for the following domains **will not** receive email notif
 * `live.com`
 * `passport.com`
 
-# Browser Notifications (Chrome-specific)
+## Browser Notifications (Chrome-specific)
 
 You can receive auditory and popup notifications in your browser when a game starts:
 
