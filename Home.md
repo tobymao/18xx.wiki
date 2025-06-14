@@ -2,10 +2,10 @@
 
 Welcome to the 18xx.games wiki!
 
-[Resources](#resources)     
-[Games](#games)   
-[Developers](#developers)    
-[Caveats](#caveats)     
+[Resources](#resources)
+[Games](#games)
+[Developers](#developers)
+[Caveats](#caveats)
 
 ## <a name="resources">Resources</a>
 
