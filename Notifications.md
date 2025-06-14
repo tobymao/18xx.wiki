@@ -1,7 +1,7 @@
 Notifications are sent when any of the following happens:
 - When a game you've a member of starts or ends
 - When it's your turn
-- When your username is @-mentioned in your game's chat (Note: This does not apply to the homepage chatbox)
+- When your username is @-mentioned in your game's chat (_Note:_ This does not apply to the homepage chatbox)
 
 Notifications can be configured at account creation time or at your [user settings page](https://18xx.games/profile).
 
@@ -33,7 +33,7 @@ You can also [enable notifications emails from Discord](https://support.discord.
 
 ## Slack Notifications 
 
-The easiest way to configure Slack notifications is to choose `Slack: 18xx Online Global Games` in your Webhook configuration, [join that server](https://join.slack.com/t/18oggs/shared_invite/zt-edobavk0-i4bH1FoRPt600WfEPMZ5gw) then follow the below instructions to enable notifications. This is an unofficial server and not controlled by `18xx.games`.
+The easiest way to configure Slack notifications is to choose <kbd><samp>Slack: 18xx Online Global Games</samp></kbd> in your Webhook configuration, [join that server](https://join.slack.com/t/18oggs/shared_invite/zt-edobavk0-i4bH1FoRPt600WfEPMZ5gw) then follow the below instructions to enable notifications. This is an unofficial server and not controlled by `18xx.games`.
 
 ![image](https://github.com/tobymao/18xx/assets/1711810/f85c0354-a7c9-4145-abcb-036047e02e2c)
 
@@ -82,9 +82,10 @@ To reduce the cost of running the site, Webhook notifications are preferable.
 Turn notifications can only be sent to the email address associated with your profile.
 
 Emails notifications will not be sent when:
-- The site 18xx.games is open on your computer
-- They occur very shortly after the previous notification
-- The game is "pinned" (i.e. bugfixes have deprecated the game state).
+
+* The site 18xx.games is open on your computer
+* They occur very shortly after the previous notification
+* The game is "pinned" (i.e. bugfixes have deprecated the game state).
 
 If you're not receiving emails when you should be, first check to see if the site is open in a background tab or on your phone.
 
@@ -93,22 +94,23 @@ Add `no-reply@18xx.games` to [your Contacts list](https://support.google.com/con
 ## Caveats
 
 Note: Email addresses for the following domains **will not** receive email notifications, as Microsoft blocks our email sending service.
-- msn.com
-- hotmail.com
-- outlook.com
-- live.com
-- passport.com
+
+* `msn.com`
+* `hotmail.com`
+* `outlook.com`
+* `live.com`
+* `passport.com`
 
 # Browser Notifications (Chrome-specific)
 
 You can receive auditory and popup notifications in your browser when a game starts:
 
 1. Install [the Distill browser extension](https://distill.io/docs/web-monitor/distill-chrome-extension)
-1. Load [18xx.games](https://18xx.games/) and click the Distill extension button, then the <kbd><samp>+ Monitor parts of page</samp></kbd> button to create a 'Monitor'
-1. Use 'element selector' to choose the <samp>Created</samp> element of the game card, then click <kbd><samp>Save selections</samp></kbd>. This will open the <samp>Watchlist</samp> page
-1. Set the <samp>Interval</samp> for your new Monitor to 5 or 10 seconds and click <samp></kbd>Save</samp></kbd>
-1. By default your browser will play a sound and generate a notification when the Monitor triggers
-1. The extension will periodically open/close a browser tab in the background to refresh the 18xx.games home page until the Monitor triggers or is disabled.
+2. Load [18xx.games](https://18xx.games/) and click the Distill extension button, then the <kbd><samp>+ Monitor parts of page</samp></kbd> button to create a 'Monitor'
+3. Use 'element selector' to choose the <samp>Created</samp> element of the game card, then click <kbd><samp>Save selections</samp></kbd>. This will open the <samp>Watchlist</samp> page
+4. Set the <samp>Interval</samp> for your new Monitor to 5 or 10 seconds and click <kbd><samp>Save</samp></kbd>
+5. By default your browser will play a sound and generate a notification when the Monitor triggers
+6. The extension will periodically open/close a browser tab in the background to refresh the 18xx.games home page until the Monitor triggers or is disabled.
 
 This works because the <samp>Created</samp> timestamp element changes to <samp>Updated</samp> when the game starts
 
