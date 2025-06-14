@@ -8,6 +8,7 @@ Welcome to the 18xx.games wiki!
 [Caveats](#caveats)     
 
 # <a name="resources">Resources</a>
+
 * [[FAQ]]
 * [[Power User Features]]
 * [[Auto actions]]
@@ -19,6 +20,7 @@ Welcome to the 18xx.games wiki!
 * [[Random Seeds]]
 
 # <a name="games">Games</a>
+
 * [[1817]]
 * [[1817NA]]
 * [[1817WO]]
@@ -78,9 +80,9 @@ Welcome to the 18xx.games wiki!
 * [[18FL]]
 * [[18GA]]
 * [[18GB]]
+* [[18Hiawatha]] (beta)
 * [[18India]] (alpha)
 * [[18Ireland]]
-* [[18Hiawatha]] (beta)
 * [[18JP-T|18JPT]]
 * [[18 Los Angeles|18LosAngeles]]
 * [[18Mag]]
