@@ -38,7 +38,7 @@ You can also [enable notifications emails from Discord](https://support.discord.
 
 ### Slack Notifications 
 
-The easiest way to configure Slack notifications is to choose <kbd><samp>Slack: 18xx Online Global Games</samp></kbd> in your Webhook configuration, [join that server](https://join.slack.com/t/18oggs/shared_invite/zt-edobavk0-i4bH1FoRPt600WfEPMZ5gw) then follow the below instructions to enable notifications. This is an unofficial server and not controlled by `18xx.games`.
+The easiest way to configure Slack notifications is to choose <kbd><samp>Slack: 18xx Online Global Games</samp></kbd> in your Webhook configuration, [join that server](https://join.slack.com/t/18oggs/shared_invite/zt-edobavk0-i4bH1FoRPt600WfEPMZ5gw) then follow the below instructions to enable notifications. This is an unofficial server and not controlled by 18xx.games.
 
 ![image](https://github.com/tobymao/18xx/assets/1711810/f85c0354-a7c9-4145-abcb-036047e02e2c)
 
