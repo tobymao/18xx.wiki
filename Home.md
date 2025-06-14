@@ -38,27 +38,27 @@ Welcome to the 18xx.games wiki!
 * [[1841]]
 * [[1844]]
 * [[1846]]
-* [1847 AE](https://github.com/tobymao/18xx/wiki/1847-AE)
+* [[1847 AE]]
 * [[1848]]
 * [[1849]]
-* [1849: Kingdom of the Two Sicilies](https://github.com/tobymao/18xx/wiki/1849:-Kingdom-of-the-Two-Sicilies)
+* [[1849: Kingdom of the Two Sicilies]]
 * [[1850]] (beta)
 * [[1850Jr]] (beta)
-* [1852: Missouri](https://github.com/tobymao/18xx/wiki/1852:-Missouri) (alpha, prototype)
+* [[1852: Missouri]] (alpha, prototype)
 * [[1856]]
 * [[1858]]
-* [1858 Switzerland](https://github.com/tobymao/18xx/wiki/1858-Switzerland) (alpha, prototype)
+* [[1858 Switzerland]] (alpha, prototype)
 * [[1860]]
 * [[1861]]
 * [[1862]]
 * [[1866]] (beta, prototype)
 * [[1867]]
-* [1868: Wyoming](https://github.com/tobymao/18xx/wiki/1868-Wyoming)
+* [[1868: Wyoming|1868 Wyoming]]
 * [[1870]]
-* [The Old Prince 1871](https://github.com/tobymao/18xx/wiki/The-Old-Prince-1871) (alpha, prototype)
-* [Harzbahn 1873](https://github.com/tobymao/18xx/wiki/Harzbahn-1873)
-* [1877: Venezuela](https://github.com/tobymao/18xx/wiki/1877) (prototype)
-* [1877: Stockholm Tramways](https://github.com/tobymao/18xx/wiki/1877-Stockholm-Tramways)
+* [[The Old Prince 1871]] (alpha, prototype)
+* [[Harzbahn 1873]]
+* [[1877: Venezuela|1877]] (prototype)
+* [[1877: Stockholm Tramways|1877 Stockholm Tramways]]
 * [[1880]]
 * [[1882]]
 * [[1888]]
@@ -69,8 +69,8 @@ Welcome to the 18xx.games wiki!
 * [[18Ardennes]]
 * [[18Carolinas]] (prototype)
 * [[18Chesapeake]]
-* [18Chesapeake: Off the Rails](https://github.com/tobymao/18xx/wiki/18Chesapeake:-Off-the-Rails)
-* [18CO: Rock & Stock](https://github.com/tobymao/18xx/wiki/18CO:-Rock-&-Stock)
+* [[18Chesapeake: Off the Rails]]
+* [[18CO: Rock & Stock]]
 * [[18CZ]]
 * [[18DE]] (prototype)
 * [[18ESP]] (alpha)
@@ -78,22 +78,22 @@ Welcome to the 18xx.games wiki!
 * [[18FL]]
 * [[18GA]]
 * [[18GB]]
-* [18 India](https://github.com/tobymao/18xx/wiki/18India) (alpha)
+* [[18India]] (alpha)
 * [[18Ireland]]
 * [[18Hiawatha]] (beta)
-* [18JP-T](https://github.com/tobymao/18xx/wiki/18JPT)
-* [18 Los Angeles](https://github.com/tobymao/18xx/wiki/18LosAngeles)
+* [[18JP-T|18JPT]]
+* [[18 Los Angeles|18LosAngeles]]
 * [[18Mag]]
 * [[18MEX]]
 * [[18MS]]
-* [18MT: Big Sky Barons](https://github.com/tobymao/18xx/wiki/18MT:-Big-Sky-Barons) (prototype)
+* [[18MT: Big Sky Barons]] (prototype)
 * [[18Neb]]
 * [[18NewEngland]]
-* [18NewEngland 2: Northern States](https://github.com/tobymao/18xx/wiki/18NewEngland-2:-Northern-States)
+* [[18NewEngland 2: Northern States]]
 * [[18NL]]
 * [[18Norway]]
 * [[18NY]]
-* [18Rhl: Rhineland](https://github.com/tobymao/18xx/wiki/18Rhl:-Rhineland)
+* [[18Rhl: Rhineland]]
 * [[18RoyalGorge]] (beta)
 * [[18SJ]]
 * [[18Texas]]
@@ -103,10 +103,11 @@ Welcome to the 18xx.games wiki!
 * [[18VA]]
 * [[18ZOO]]
 * [[21Moon]]
-* [Rolling Stock and Rolling Stock Stars](https://github.com/tobymao/18xx/wiki/Rolling-Stock)
+* [[Rolling Stock and Rolling Stock Stars|Rolling Stock]]
 * [[System18]] (alpha, prototype)
-* [Uncle Lachlan's 18 Christmas Eve](https://github.com/tobymao/18xx/wiki/Uncle-Lachlan's-18-Christmas-Eve) (alpha, prototype)
-***
+* [[Uncle Lachlan's 18 Christmas Eve]] (alpha, prototype)
+
+---
 
 # <a name="developers">Developers</a>
 
