@@ -4,16 +4,18 @@ Auto Actions allow you to pre-program actions in certain rounds using the <kbd><
 
 Auto Actions attempt to operate in a fail-safe mode, deactivating if other players take actions that would affect you.
 
-**Note**: This behavior is retroactive, deactivating if any such action took place after your last turn
+**Note**: This behavior is retroactive, deactivating if any such action took place after your last turn.
 
-
-Example with turn order Alice → Bob → Carol:
+<details open>
+<summary>Example with turn order Alice → Bob → Carol</summary>
 
 1. Alice buys a share
 2. Bob sells a share
 3. Alice sets Auto Pass
 4. Carol passes
 5. Alice's Auto Pass deactivates
+
+</details>
 
 ## During Stock Rounds
 
