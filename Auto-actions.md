@@ -6,14 +6,16 @@ Auto Actions attempt to operate in a fail-safe mode, deactivating if other playe
 
 **Note**: This behavior is retroactive, deactivating if any such action took place after your last turn
 
-e.g. with turn order Alice → Bob → Carol
-* Alice buys a share
-* Bob sells a share
-* Alice sets Auto Pass
-* Carol passes
-* Alice's Auto Pass deactivates
 
-# During Stock Rounds
+Example with turn order Alice → Bob → Carol:
+
+1. Alice buys a share
+2. Bob sells a share
+3. Alice sets Auto Pass
+4. Carol passes
+5. Alice's Auto Pass deactivates
+
+## During Stock Rounds
 
 Share purchases and passes can be pre-programmed to execute during Stock Rounds.
 
@@ -28,11 +30,11 @@ Some games include other conditions:
 * [[18MEX]] (et al): Non-standard share sizes are purchasable (e.g. 5%) 
 * [[1849]]: The 20% last share of any corporation is purchasable
 
-# During Auction Rounds
+## During Auction Rounds
 
-Generally Auction Rounds cannot be pre-programmed, with the exception of [[18EU]]'s Dutch auction and [[18MT]]'s Waterfall auction. This may be expanded to other games after any bugs are shaken out.
+Generally Auction Rounds cannot be pre-programmed, with the exception of [[18EU]]'s Dutch auction and [[18MT|18MT: Big Sky Barons]]'s Waterfall auction. This may be expanded to other games after any bugs are shaken out.
 
-## [[18EU]]'s Modified Dutch Auction
+### [[18EU]]'s Modified Dutch Auction
 
 Only one minor can be selected for auto bidding at a time. If a player chooses a minor that is different from the one you've selected, your auto bid will be disabled. You can then fill in an auto bid for the current minor.
 
@@ -52,8 +54,8 @@ Only one minor can be selected for auto bidding at a time. If a player chooses a
 * If someone has bid (starting the auction), will follow the steps for checking "Maximum Bid"
 
 **Checking "Pass After"**
-(1) In both cases, instead of returning control to the player, passes, leaving the auction
+<br>(1) In both cases, instead of returning control to the player, passes, leaving the auction
 
-# During Merger Rounds
+## During Merger Rounds
 
 You can Auto Pass on proposing a merger in certain games with merger rounds.
