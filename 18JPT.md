@@ -23,7 +23,7 @@ Tojo Railway | ¥220 | - | The initial purchaser of the TR private company immed
 ## Corporations
 | Name |Japanese |Abbrev. |Home |Color |Abilities|
 |---|---|---|---|---|---|
-|Tobu Railway | 東武 | TR | A77 + H76 | grey | If Tobu places a token in Asakusa (H84), it may lay or upgrade a tile twice in each subsequent operating round. The same hex may be upgraded twice.
+|Tobu Railway | 東武 | TR | A77 + H76 | grey | 1. Starts the game with three 10% shares in the bank pool. <br/> 2. If Tobu places a token in Asakusa (H84), it may lay or upgrade a tile twice in each subsequent operating round. The same hex may be upgraded twice.
 |Seibu Railway | 西武 | SER | F84 | yellow | 1. Double income from Tokorozawa (A81)<br/> 2. SR gets a subsidy of ¥100 from the bank to treasury whenever it places a tile with a town or two.
 |Odakyu Electric Railway | 小田急 | OER | F86 | dark green | Double income from Odawara (A91)
 |Keio Corporation | 京王 | KC | F86 | purple | Double income from Hachioji (A87)
