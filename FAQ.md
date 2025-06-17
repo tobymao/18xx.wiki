@@ -29,7 +29,7 @@ This site implements games in [the 18XX system](https://en.wikipedia.org/wiki/18
     * Sometimes email providers erroneously block emails from the site. Ask the `#18xxgames` channel on the [18xx Slack](https://join.slack.com/t/18xxgames/shared_invite/enQtNjcyMTk5MTIyMjYyLTA5MjY0MmY4NmU1MGI2MjE2ZmViNGZlMzc2YWFhZTk1N2VkYWQ0NWY5MzdkMzliYzU0MWFiYzY0MmQwMzhkMGQ) to troubleshoot if you are sure that all 18xx.games tabs are closed on all browsers, and there is nothing in your Spam folder.
 * How do I report an issue with the website?  
     * The best way to report an issue is to [create an "issue"](https://github.com/tobymao/18xx/issues) on this project’s GitHub. Check it out, you can just post normal questions there, you don’t have to be a coder. Include a copy of the game data for bugs if possible. Use [Gist](http://gist.github.com/) for large pieces of game data.  
-    * Informal questions can also be asked on the [18xx Slack](https://join.slack.com/t/18xxgames/shared_invite/enQtNjcyMTk5MTIyMjYyLTA5MjY0MmY4NmU1MGI2MjE2ZmViNGZlMzc2YWFhZTk1N2VkYWQ0NWY5MzdkMzliYzU0MWFiYzY0MmQwMzhkMGQ) (on the [#18xxgames channel](https://18xxgames.slack.com/archives/CV3R3HPUZ))  
+    * Informal questions can also be asked on the [18xx Slack](https://join.slack.com/t/18xxgames/shared_invite/enQtNjcyMTk5MTIyMjYyLTA5MjY0MmY4NmU1MGI2MjE2ZmViNGZlMzc2YWFhZTk1N2VkYWQ0NWY5MzdkMzliYzU0MWFiYzY0MmQwMzhkMGQ) (on the [`#18xxgames` channel](https://18xxgames.slack.com/archives/CV3R3HPUZ))  
 * How can I export the game for posterity?  
     * Under the <kbd><samp>Tools</samp></kbd> tab, select <kbd><samp>Clone Game</samp></kbd> and save the resulting game JSON locally.
       
@@ -55,7 +55,7 @@ This site implements games in [the 18XX system](https://en.wikipedia.org/wiki/18
 * Routing problem: I have two trains. The first routes as I wish. When I specify the second train, it reuses a track segment from the first one. How do I solve this?  
     * Clicking on the last revenue center of the second route toggles different route options until you see the route you expect.  
 * Where can I meet other players interested in 18xx and online games?  
-    * Join the [18xx Slack](https://join.slack.com/t/18xxgames/shared_invite/zt-8ksy028m-CSZC~G5QtiFv60_jdqqulQ) (note that discussion of the 18xx.games site itself is in the #18xxgames and #18xxgamesdev channels)  
+    * Join the [18xx Slack](https://join.slack.com/t/18xxgames/shared_invite/zt-8ksy028m-CSZC~G5QtiFv60_jdqqulQ) (note that discussion of the 18xx.games site itself is in the `#18xxgames` and `#18xxgamesdev` channels)  
     * Join the [18xx groups.io](https://18xx.groups.io/)  
 * What games can I join?  
     * In general, games are listed as _Private_ or _Open_. Please do not join private games but feel free to join any open game. If the description requests a certain number of moves per day, make sure you can keep up. If in doubt, make your own game with the description: “Open - My first online game” and members of the community will join knowing you might need some help or advice.  
