@@ -71,8 +71,8 @@ There you go, 14gb of VHDs moved in about 10 minutes.
 
 ## Submitting Edits
 
-* Make sure you run `docker-compose exec rack rake` before submitting your PR
-* To automatically fix Rubocop violations: `docker-compose exec rack rubocop -a`
+* Make sure you run `docker compose exec rack rake` before submitting your PR
+* To automatically fix Rubocop violations: `docker compose exec rack rubocop -a`
 
 ## Testing
 
