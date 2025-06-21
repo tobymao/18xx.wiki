@@ -1,9 +1,9 @@
 ### Running specific tests
 ```
-docker-compose exec rack rspec spec/lib/x_spec.rb -e 'desc'
-docker-compose exec rack rspec spec/lib/x_spec.rb:5:10
-docker-compose exec rack rspec spec/lib/x_spec.rb:134
-docker-compose exec rack rspec --only-failures
+docker compose exec rack rspec spec/lib/x_spec.rb -e 'desc'
+docker compose exec rack rspec spec/lib/x_spec.rb:5:10
+docker compose exec rack rspec spec/lib/x_spec.rb:134
+docker compose exec rack rspec --only-failures
 ```
 
 More RSpec CLI documentation: https://relishapp.com/rspec/rspec-core/docs/command-line
@@ -11,9 +11,9 @@ More RSpec CLI documentation: https://relishapp.com/rspec/rspec-core/docs/comman
 ### RuboCop
 
 ```
-docker-compose exec rack rubocop -A  # run with auto-correct, fixes most trivial issues
-docker-compose exec rack rubocop -A lib/engine/game/meta.rb  # run against specific file
-docker-compose exec rack rubocop -A lib/engine/game/  # run against all files in a directory
+docker compose exec rack rubocop -A  # run with auto-correct, fixes most trivial issues
+docker compose exec rack rubocop -A lib/engine/game/meta.rb  # run against specific file
+docker compose exec rack rubocop -A lib/engine/game/  # run against all files in a directory
 ```
 
 More RuboCop CLI documentation: https://docs.rubocop.org/rubocop/usage/basic_usage.html#command-line-flags
