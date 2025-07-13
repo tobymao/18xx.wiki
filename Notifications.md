@@ -35,7 +35,7 @@ Check your [notification settings](https://support.discord.com/hc/en-us/articles
 
 You can also [enable notifications emails from Discord](https://support.discord.com/hc/en-us/articles/4408820335767-How-can-I-manage-my-email-notifications-settings) (Enable <samp>Communication Emails</samp> under Settings). Note: Clicking the <samp>Unsubscribe</samp> link on a Discord notification email will **permanently** disable all emails from Discord which [cannot be undone](https://superuser.com/a/1423882).
 
-(optional) To integrate with your [own server](https://support.discord.com/hc/en-us/articles/204849977-How-do-I-create-a-server-) instead, set a <kbd><samp>Custom</samp><kbd> Webhook in your [user settings page](https://18xx.games/profile), [enable Webhooks on your server](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks) and set the <samp>Webhook URL</samp> and <samp>Webhook User ID</samp> fields to the appropriate values.
+(optional) To integrate with your [own server](https://support.discord.com/hc/en-us/articles/204849977-How-do-I-create-a-server-) instead, set a <kbd><samp>Custom</samp></kbd> Webhook in your [user settings page](https://18xx.games/profile), [enable Webhooks on your server](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks) and set the <samp>Webhook URL</samp> and <samp>Webhook User ID</samp> fields to the appropriate values.
 
 ### Slack Notifications 
 
