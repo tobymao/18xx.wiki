@@ -79,13 +79,18 @@ Poland (Ian Wilson)
 * There is a bonus for running North-South and East-West (see map).
 * If no company is floated during the first stock round, then the game ends immediately at the end of that round.
 
+Britain
+
+Mississippi
+
 # <a name="rules-clarifications">Rules Clarifications</a>  
 
 * None
 
 # <a name="implementation-notes">Implementation Notes</a>
 
-* None
+* Mississippi map: To make the implementation easier, players cannot pass on first player, second player, etc auctions if no-one has bid yet.
+* Mississippi map: Bank breaking end game is not interrupted by purchasing a diesel. This could be fixed with a fair bit of work.
 
 # <a name="open-issues">Open Issues</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+System18)
