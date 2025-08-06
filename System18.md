@@ -79,9 +79,25 @@ Poland (Ian Wilson)
 * There is a bonus for running North-South and East-West (see map).
 * If no company is floated during the first stock round, then the game ends immediately at the end of that round.
 
-Britain
+Britain (Ian Wilson)
 
-Mississippi
+Mississippi (Ian Wilson)
+• Full cap.
+• Extra tiles: grey tile for B (2 slots, 4 exits), two #895, plus three more of #8 and one more #9 tiles.
+• Remove tiles #12, #13, #205 & #206.
+• Trains: 4*2, 3*3, 3*4, 2*5(cost 450), 2*6, 2*8, unlimited D. D rusts 5.
+• Bank size: $8000.
+• Setup: randomly select five out of the nine companies. Place their home tokens and destination tokens on the map.
+• Each company has a destination (see map). Their third token is not available until the company does its ‘destination run’ (see below).
+• At the beginning of the game, after setup but before SR1, there are a series of auctions to determine seating order. Minimum bid $0, bids in multiples of $5. Winning bid money is paid to the Bank.
+• Maximum one new train per company per OR.
+• The 8-trains become available once the first 6 has been bought, Similarly, the D-trains become available once the first 8 has been bought.
+• EMR: a company may buy a more expensive train if more than one kind is available.
+• Once per game, in its operating turn, a corporation may do a ‘destination run’ (after laying track and before laying a token). The run must have one train running a route which includes its home station and its destination hex. The destination hex is doubled (for this train only). Other trains (if any) run as normal. The earnings may either be paid out as dividends or withheld; in either case, the share price does not move.
+• Game end is triggered by the purchase of the first D-train.
+• The final set of rounds is a triple.
+• Alternatively, the game end can be triggered by the bank busting. Finish the current set of operating rounds. Ignore the bank busting if a D-train is bought before the end of the set.
+
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
 
