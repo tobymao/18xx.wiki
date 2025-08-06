@@ -80,6 +80,45 @@ Poland (Ian Wilson)
 * If no company is floated during the first stock round, then the game ends immediately at the end of that round.
 
 Britain (Ian Wilson)
+Common Rules
+* Partial cap.
+* Mine tokens – place these on the relevant hexes during setup.
+* Before each SR there is a PR (Parliament Round). In their turn, a player may start an (upwards) auction for the right to start a company in the subsequent SR. Minimum bid $0, bids in multiples of $5. (Use the charters to show the winners.) The round ends when all players pass. Winning bid money is paid to the Bank.
+* The priority does not change during a PR.
+* A player may only buy the presidents certificate of a company if they acquired the rights in the preceding PR.
+* If a player does not buy the presidents certificate, the rights lapse at the end of the SR.
+* During its token placement step, if the Company is connected to a hex containing a mine token, the Company may take the token – this incurs no extra cost. Maximum one per Company. Mine tokens are permanent. Provided the Company runs at least one train, the Company’s earnings are increased by an amount (see map).
+* Certain hex-sides incur extra build costs: this must be paid when the link is completed.
+* When upgrading a city, use a tile with as many exits as possible.
+* If a route includes a city/red offboard in Wales and a city outside Wales it gains a bonus (see map).
+* If a route includes a city/red offboard in Scotland and a city outside Scotland it gains a bonus (see map).
+* If a route includes London and a red offboard with a port symbol it gains a bonus (see map).
+* If no company is floated during the first stock round, then the game ends immediately at the end of that round.
+
+North
+* Four majors – one of the majors is new (Pegasus).
+* Extra tiles: Two grey OO tiles (two slots, 6-ways, value 70), two each of #8 and #9, and one #448 (brown plain city K-shape).
+* 2-3 player. Start capital 480/320, cert limit 16/11.
+* Trains: 4*2, 3*3, 2*4, 2*5, 1*6, unlimited 8 (no D).
+* When building or upgrading hexes on the southern edge of the map, it is allowed to point track off the edge (towards the other map).
+
+South
+* Four majors.
+* Extra tiles: One grey OO tile (two slots, 6-ways, value 70), two each of #8 and #9, two #448 (brown plain city K-shape), and one #895 (grey plain city, value 50). 
+* Remove tiles #53, #59 & #61.
+* 2-3 player. Start capital 480/320, cert limit 16/11.
+* Trains: 4*2, 3*3, 2*4, 2*5, 1*6, unlimited 8 (no D).
+* When building or upgrading hexes on the northern edge of the map, it is allowed to point track off the edge (towards the other map).
+
+Combined
+* Six majors. Two choose which of two places to place their first token when they first operate – the other place will then be no longer reserved.
+* All majors have 4 tokens – 4th token costs 100.
+* Extra tiles: As North and South together, plus one each of #23, #24, and #25.
+* 3-5 player. Start capital 420/315/250, cert limit 16/12/10.
+* Trains: 6*2, 4*3, 3*4, 3*5, 2*6, unlimited 8 (no D). Also unlimited 4D (cost 1000): these run as a D, count 4 stations (one of which must have a token of the Company) and double income (including all bonuses, except mine); available after purchase of first 8.
+* If a Company wishes to lay a yellow tile which has “run out”, it may – as part of its tile lay action – upgrade a relevant tile to green and then lay the yellow tile. The upgrade must otherwise be legal in all respects.
+
+North Italy (Ian Wilson)
 
 Mississippi (Ian Wilson)
 * Full cap.
