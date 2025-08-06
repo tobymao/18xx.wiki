@@ -99,7 +99,7 @@ North
 * Four majors – one of the majors is new (Pegasus).
 * Extra tiles: Two grey OO tiles (two slots, 6-ways, value 70), two each of #8 and #9, and one #448 (brown plain city K-shape).
 * 2-3 player. Start capital 480/320, cert limit 16/11.
-* Trains: 4*2, 3*3, 2*4, 2*5, 1*6, unlimited 8 (no D).
+* Trains: 4x2, 3x3, 2x4, 2x5, 1x6, unlimited 8 (no D).
 * When building or upgrading hexes on the southern edge of the map, it is allowed to point track off the edge (towards the other map).
 
 South
@@ -107,7 +107,7 @@ South
 * Extra tiles: One grey OO tile (two slots, 6-ways, value 70), two each of #8 and #9, two #448 (brown plain city K-shape), and one #895 (grey plain city, value 50). 
 * Remove tiles #53, #59 & #61.
 * 2-3 player. Start capital 480/320, cert limit 16/11.
-* Trains: 4*2, 3*3, 2*4, 2*5, 1*6, unlimited 8 (no D).
+* Trains: 4x2, 3x3, 2x4, 2x5, 1x6, unlimited 8 (no D).
 * When building or upgrading hexes on the northern edge of the map, it is allowed to point track off the edge (towards the other map).
 
 Combined
@@ -115,7 +115,7 @@ Combined
 * All majors have 4 tokens – 4th token costs 100.
 * Extra tiles: As North and South together, plus one each of #23, #24, and #25.
 * 3-5 player. Start capital 420/315/250, cert limit 16/12/10.
-* Trains: 6*2, 4*3, 3*4, 3*5, 2*6, unlimited 8 (no D). Also unlimited 4D (cost 1000): these run as a D, count 4 stations (one of which must have a token of the Company) and double income (including all bonuses, except mine); available after purchase of first 8.
+* Trains: 6x2, 4x3, 3x4, 3x5, 2x6, unlimited 8 (no D). Also unlimited 4D (cost 1000): these run as a D, count 4 stations (one of which must have a token of the Company) and double income (including all bonuses, except mine); available after purchase of first 8.
 * If a Company wishes to lay a yellow tile which has “run out”, it may – as part of its tile lay action – upgrade a relevant tile to green and then lay the yellow tile. The upgrade must otherwise be legal in all respects.
 
 North Italy (Ian Wilson)
@@ -124,7 +124,7 @@ Mississippi (Ian Wilson)
 * Full cap.
 * Extra tiles: grey tile for B (2 slots, 4 exits), two #895, plus three more of #8 and one more #9 tiles.
 * Remove tiles #12, #13, #205 & #206.
-* Trains: 4*2, 3*3, 3*4, 2*5(cost 450), 2*6, 2*8, unlimited D. D rusts 5.
+* Trains: 4x2, 3x3, 3x4, 2x5(cost 450), 2x6, 2x8, unlimited D. D rusts 5.
 * Bank size: $8000.
 * Setup: randomly select five out of the nine companies. Place their home tokens and destination tokens on the map.
 * Each company has a destination (see map). Their third token is not available until the company does its ‘destination run’ (see below).
