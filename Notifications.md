@@ -7,10 +7,15 @@ Notifications are sent when any of the following happens:
 Notifications can be configured at account creation time or at your [user settings page](https://18xx.games/profile).
 
 You can receive notifications via:
-
-* Webhook (Discord, Slack, Telegram, Google Chat)
-* Email
-* Your web browser
+- [Webhook](#webhook-notifications-preferred)
+- [Discord](#discord-notifications)
+- [Slack](#slack-notifications)
+- [Telegram](#telegram-notifications)
+- [Google Chat](#google-chat)
+- [Ntfy](#ntfy)
+- [Custom webhook notifications](#custom-webhook-notifications)
+- [Email](#email-notifications)
+- [Browser notifications](#browser-notifications-chrome-specific)
 
 ## Webhook Notifications (Preferred)
 
