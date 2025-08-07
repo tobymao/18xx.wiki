@@ -76,6 +76,23 @@ Note: Space webhooks are only available to Google Workspace users.
 3. ~~Open https://get.google.com/albumarchive. A long number will be added to the end of the URL in the address bar. Copy that number into the <samp>Webhook User ID</samp> field~~ **No longer work after 2023 due to Album Archive closing - please review.**
 4. Your notifications will appear in the Space configured above.
 
+### Ntfy
+
+[Ntfy](https://ntfy.sh/) is an open source app that shows Webhook notifications on your Android or Apple phone.
+
+1. Open the app on your phone
+1. Click the **+** icon in the bottom right
+1. In the **Subscribe to Topic** option type a unique identifier e.g. _bobisplaying18xx_.
+1. Open your 18xx.games profile in a browser
+1. In **Turn/Message Notifications** select _Webhook_
+1. In **Webhook** select _Custom_
+1. In **Webhook URL** type _https://ntfy.sh/bobisplaying18xx_
+1. In **Webhook User ID** type _bobisplaying18xx_
+1. Check **Send test notification**
+1. Click **Save Changes** at the bottom of the page
+
+You should receive a test notification.
+
 ## Custom Webhook Notifications
 
 Set a <kbd><samp>Custom</samp></kbd> Webhook in your settings and integrate with any service that accepts inbound webhooks by setting <samp>Webhook URL</samp> to the appropriate endpoint.
