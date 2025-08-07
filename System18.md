@@ -166,7 +166,6 @@ Mississippi (Ian Wilson)
 # <a name="implementation-notes">Implementation Notes</a>
 
 * Mississippi map: To make the implementation easier, players cannot pass on first player, second player, etc auctions if no-one has bid yet.
-* Mississippi map: Bank breaking end game is not interrupted by purchasing a diesel. This could be fixed with a fair bit of work.
 
 # <a name="open-issues">Open Issues</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+System18)
