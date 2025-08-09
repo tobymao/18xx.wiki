@@ -92,7 +92,7 @@ Note: Space webhooks are only available to Google Workspace users.
 1. In **Turn/Message Notifications** select _Webhook_
 1. In **Webhook** select _Custom_
 1. In **Webhook URL** type _https://ntfy.sh/bobisplaying18xx_
-1. In **Webhook User ID** type _bobisplaying18xx_
+1. In **Webhook User ID** can be filled with anything as it is not used.
 1. Check **Send test notification**
 1. Click **Save Changes** at the bottom of the page
 
