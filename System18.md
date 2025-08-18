@@ -137,6 +137,7 @@ North Italy (Ian Wilson)
 * If a player goes bankrupt, they drop out of the game with a score of zero, and the game continues. Their remaining assets are sold to the Pool (in this special case, presidencies and over 50% can be in the Pool); this money is given to the company in EMR and must be used to buy a train if possible. 
 * If bankruptcy causes another player to become director of the company in EMR, the new director must carry on with the EMR process.
 * Cert limit does not change with a bankruptcy.
+* Train limit is 4 in phases 2 & 3.
 * If no company is floated during the first stock round, then the game ends immediately at the end of that round.
 * Game end is triggered by the purchase of the first D-train (not 8).
 
