@@ -153,7 +153,6 @@ Combined
 * At the beginning of the game, after setup but before SR1, there are a series of auctions to determine seating order. Minimum bid $0, bids in multiples of $5. Winning bid money is paid to the Bank.
 * Maximum one new train per company per OR.
 * The D-trains become available once the first 8 has been bought.
-* EMR: a company may buy a more expensive train if more than one kind is available.
 * Once per game, in its operating turn, a corporation may do a ‘destination run’ (after laying track and before laying a token). The run must have one train running a route which includes its home station and its destination hex. The destination hex is doubled (for this train only). Other trains (if any) run as normal. The earnings may either be paid out as dividends or withheld; in either case, the share price does not move.
 * Game end is triggered by the purchase of the first D-train.
 * The final set of rounds is a triple.
