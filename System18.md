@@ -30,16 +30,16 @@
 
 # <a name="map-special-rules">Map Special Rules</a>  
 
-Northeast US (Scott Petersen)
+**Northeast US** (Scott Petersen)
 * Full capitalization rules
 * Add tiles 54, 62, X1-X2
 * Remove tiles 5-6, 12-13, 205-206, 619
 
-France (Scott Petersen)
+**France** (Scott Petersen)
 * Incremental capitalization rules
 * Add tiles X1, X3-X4
 
-UK Limited (Scott Petersen)
+**UK Limited** (Scott Petersen)
 * Full capitalization rules
 * Remove tiles 12-13, 205-206
 * For the cities that are outlined circles with no fill, when tiles are built in these hexes, the player laying the tile may choose to place it as either a city or plain tile and the hex retains that type for the rest of the game, upgrades are as usual.
@@ -49,7 +49,7 @@ UK Limited (Scott Petersen)
 * At the end of the fourth OR, the 3-trains rust.
 * At the end of the fifth OR, the 4-trains rust.
 
-Twisting Tracks (Scott Petersen)
+**Twisting Tracks** (Scott Petersen)
 * Full capitalization rules
 * Use new 5-train and 6-train (revised rusting)
 * Add new D trains in phases Pink, Purple, Orange, Navy
@@ -57,7 +57,7 @@ Twisting Tracks (Scott Petersen)
 * Remove tiles 1-2, 7-9, 12-13, 23-29, 39-47, 53, 55-56, 61, 69, 205-206
 * Each corporation has three extra "ticket counters." When a company's home hex is upgraded to a 14/15/619 tile, the company that upgrades it must immediately place a ticket counter in that hex as their station marker placement. Ticket counters may be placed in the same hex as a company’s own station marker (maximum one ticket counter and one station marker per company per hex). Ticket counters may also be placed following the rules for placing station markers for $25. Ticket Counters function like tokens (including blocking other companies and operating trains), but each route can only pass through ONE of the company's own ticket counters. Ticket counters can be bypassed if there is an open slot in the city or if the city contains the company's own token.
 
-China Rapid Development (Scott Petersen)
+**China Rapid Development** (Scott Petersen)
 * Incremental capitalization rules
 * Add tiles X1-X9
 * Remove tiles 12-13, 53, 61, 205-206
@@ -66,7 +66,7 @@ China Rapid Development (Scott Petersen)
 * If the corporation does not build, its value goes down one space
 * There is no stock price movement for revenue
 
-Poland (Ian Wilson)
+**Poland** (Ian Wilson)
 * Partial cap.
 * Extra tiles: Green ‘D’ tile like #12 for Danzig. ’61 Moscow green & brown for Warsaw, plus grey (three slots, value 100). Also, two more #8 tiles, and two grey B tiles (two slots, value 70).
 * Remove tiles #59, #64, #65, #66, #67, #68, #12, #13, #205 & #206.
@@ -79,7 +79,7 @@ Poland (Ian Wilson)
 * There is a bonus for running North-South and East-West (see map).
 * If no company is floated during the first stock round, then the game ends immediately at the end of that round.
 
-Britain (Ian Wilson)
+**Britain** (Ian Wilson)
 
 Common Rules
 * Partial cap.
@@ -119,7 +119,7 @@ Combined
 * Trains: 6x2, 4x3, 3x4, 3x5, 2x6, unlimited 8 (no D). Also unlimited 4D (cost 1000): these run as a D, count 4 stations (one of which must have a token of the Company) and double income (including all bonuses, except mine); available after purchase of first 8.
 * If a Company wishes to lay a yellow tile which has “run out”, it may – as part of its tile lay action – upgrade a relevant tile to green and then lay the yellow tile. The upgrade must otherwise be legal in all respects.
 
-North Italy (Ian Wilson)
+**North Italy** (Ian Wilson)
 * Partial cap, except use 2D stock chart with full cap share movement rules and special zones.
 * Extra tiles: grey tiles for Turin, Milan & OO, plus one each of #513 and #895. Also, two more #8 tiles.
 * Remove tiles #12, #13, #205 & #206.
@@ -142,7 +142,7 @@ North Italy (Ian Wilson)
 * Game end is triggered by the purchase of the first D-train (not 8).
 
 
-Mississippi (Ian Wilson)
+**Mississippi** (Ian Wilson)
 * Full cap.
 * Extra tiles: grey tile for B (2 slots, 4 exits), two #895, plus three more of #8 and one more #9 tiles.
 * Remove tiles #12, #13, #205 & #206.
@@ -159,6 +159,14 @@ Mississippi (Ian Wilson)
 * The final set of rounds is a triple.
 * Alternatively, the game end can be triggered by the bank busting. Finish the current set of operating rounds. Ignore the bank busting if a D-train is bought before the end of the set.
 
+**Scotland** (Ian Wilson)
+* Full cap.
+* Five majors.
+* Extra tiles: green, brown & grey tiles for Glasgow.
+* Remove tiles #12, #13, #205 & #206.
+* 2-4 player. Start capital 860/575/430, cert limit 16/11/8.
+* Trains: 4*2, 3*3, 2*4, 2*5, 1*6, unlimited D (no 8).
+* A train may not run Glasgow-Glasgow.
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
 
