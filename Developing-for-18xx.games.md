@@ -11,13 +11,7 @@ Directory structure
 
 ### Developing on Macbooks with Apple M1/M2 chip
 
-Some modules don't fully support Apple Silicon chips yet so you need preparations:
-
-1. If you use Docker Desktop, enable `Use Rosetta for x86/amd64 emulation on Apple Silicon` in Docker Desktop / Preferences / Features in development
-1. Edit `Dockerfile`, replacing `FROM` in line 1 with `FROM --platform=linux/amd64`
-1. Edit `db/Dockerfile`, removing [lines 3 to 9](https://github.com/tobymao/18xx/blob/943f42ef2afc23342fa62b2c5e2be94073dde23f/db/Dockerfile#L3-L9)
-1. Create a file named `.rerun` with following line in it `--force-polling`
-1. Follow usual steps on starting the app
+See https://github.com/tobymao/18xx/pull/11930
 
 ### Developing on Windows
 
