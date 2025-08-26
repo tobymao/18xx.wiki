@@ -9,7 +9,7 @@ Directory structure
 * map.rb - Tiles and maps constants needed for the game (just constants)
 * entities.rb - Corporations and companies needed for the game (just constants)
 
-### Developing on Macbooks with Apple M1/M2 chip
+### Developing on Macbooks with Apple Silicon chip
 
 See https://github.com/tobymao/18xx/pull/11930
 
