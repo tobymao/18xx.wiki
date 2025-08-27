@@ -30,6 +30,7 @@ Welcome to the 18xx.games wiki!
 * [[1822MX]]
 * [[1822PNW]]
 * [[1824]] (pre-alpha)
+* [[1824 Cisleithania map]] (pre-alpha)
 * [[1825]]
 * [[1828.Games]]
 * [[1830]]
