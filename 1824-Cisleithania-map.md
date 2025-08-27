@@ -11,10 +11,10 @@
 
 # <a name="general-information">General Information</a>
 * Designed by Leonhard "Lonny" Orgler and Helmut Ohley 
-* [Rules](https://boardgamegeek.com/file/download_redirect/2a2cd29e7f8e625896d42afb51baa9c82e7ff5cadc1a163d/1824_Rules_ENG_web.pdf)  
+* [Rules](https://boardgamegeek.com/file/download_redirect/2a2cd29e7f8e625896d42afb51baa9c82e7ff5cadc1a163d/1824_Rules_ENG_web.pdf)
 * [BoardGameGeek](https://boardgamegeek.com/boardgame/277030/1824-austrian-hungarian-railway-second-edition)  
-* [Map](https://18xx.games/map/1824_cisleithania) for base version when not using Goods Time variant. For the Cisleithania map see below.
-* [Tiles](https://18xx.games/tiles/1824_cisleithania/all) for base version. For the Cisleithania variants some tiles are not used
+* [Map](https://18xx.games/map/1824_cisleithania)
+* [Tiles](https://18xx.games/tiles/1824_cisleithania/all)
 * [Market](https://18xx.games/market/1824_cisleithania)  
 * [Compare 1824 to another 18xx](https://18xx.hcarver.com/?game_1=1824#)
 
@@ -22,7 +22,7 @@
 
 1824 contains an alternate map, Cisleithania. It can be played with 2 or 3 players. It uses base game and then some modifications which is shown in section X (2 player) and XI (3 player).
 
-Refer to [1824 page](https://github.com/tobymao/18xx/wiki/1824) for most information. This page contains information particular to Cisleithania variants.
+Refer to [1824 page](https://github.com/tobymao/18xx/wiki/1824) for most information. The page you are reading now contains information particular to Cisleithania variants.
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
 
