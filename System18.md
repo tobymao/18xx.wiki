@@ -166,6 +166,7 @@ Combined
 * Remove tiles #12, #13, #205 & #206.
 * 2-4 player. Start capital 860/575/430, cert limit 16/11/8.
 * Trains: 4*2, 3*3, 2*4, 2*5, 1*6, unlimited D (no 8).
+* Add a single private, "Aberdeen Ferry" (for all player counts). Face value is $150, revenue is $30. Private is sold in an ISR in an upwards auction. Never closes. When owned by a corporation, increases value of Aberdeen (A11 by 20).
 * A train may not run Glasgow-Glasgow.
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
