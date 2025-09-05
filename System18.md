@@ -152,8 +152,8 @@ Combined
 * Setup: randomly select five out of the nine companies. Place their home tokens and destination tokens on the map.
 * Each company has a destination (see map). Their third token is not available until the company does its ‘destination run’ (see below).
 * At the beginning of the game, after setup but before SR1, there are a series of auctions to determine seating order. Minimum bid $0, bids in multiples of $5. Winning bid money is paid to the Bank.
-* Maximum one new train per company per OR.
 * The D-trains become available once the first 8 has been bought.
+* Each new non-permanent train (2, 3, 4 and 5) comes with a free token (warranty). A train with a token does not rust until it has been removed. The token is removed once the train has run for its first time. This is similar to the warranty rule in 1862 (except that you cannot purchase extra warranties).
 * Once per game, in its operating turn, a corporation may do a ‘destination run’ (after laying track and before laying a token). The run must have one train running a route which includes its home station and its destination hex. The destination hex is doubled (for this train only). Other trains (if any) run as normal. The earnings may either be paid out as dividends or withheld; in either case, the share price does not move.
 * Game end is triggered by the purchase of the first D-train.
 * The final set of rounds is a triple.
@@ -175,7 +175,7 @@ Combined
 
 # <a name="implementation-notes">Implementation Notes</a>
 
-* Mississippi map: To make the implementation easier, players cannot pass on first player, second player, etc auctions if no-one has bid yet.
+* None
 
 # <a name="open-issues">Open Issues</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+System18)
