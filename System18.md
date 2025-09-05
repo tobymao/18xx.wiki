@@ -175,7 +175,7 @@ Combined
 
 # <a name="implementation-notes">Implementation Notes</a>
 
-* None
+* Warranties on trains (Mississippi map) are indicated by an appended `*` on the name of the train.
 
 # <a name="open-issues">Open Issues</a>  
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+System18)
