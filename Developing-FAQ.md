@@ -1,10 +1,10 @@
 ### Running specific tests
 ```
-docker compose exec rack rspec spec/lib/x_spec.rb -e 'desc'
-docker compose exec rack rspec spec/lib/x_spec.rb:5:10
-docker compose exec rack rspec spec/lib/x_spec.rb:134
-docker compose exec rack rspec --only-failures
-docker compose exec rack rspec -e '<fixture_id>'
+docker compose exec rack rspec spec/lib/x_spec.rb -e 'desc'  # run all tests in x_spec.rb with "desc" anywhere in it/describe/context blocks
+docker compose exec rack rspec spec/lib/x_spec.rb:5:10  # run tests between specific lines
+docker compose exec rack rspec spec/lib/x_spec.rb:134  # run test at specific line
+docker compose exec rack rspec --only-failures  # run only tests that failed in the most recent rspec run
+docker compose exec rack rspec -e '<fixture_id>'  # run all tests with <fixture_id> in the test description, good for JSON fixtures
 ```
 
 More RSpec CLI documentation: https://rspec.info/documentation/3.11/rspec-core/
