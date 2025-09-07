@@ -4,6 +4,7 @@ docker compose exec rack rspec spec/lib/x_spec.rb -e 'desc'
 docker compose exec rack rspec spec/lib/x_spec.rb:5:10
 docker compose exec rack rspec spec/lib/x_spec.rb:134
 docker compose exec rack rspec --only-failures
+docker compose exec rack rspec -e '<fixture_id>'
 ```
 
 More RSpec CLI documentation: https://rspec.info/documentation/3.11/rspec-core/
