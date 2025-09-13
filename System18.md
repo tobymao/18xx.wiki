@@ -169,6 +169,28 @@ Combined
 * Add a single private, "Aberdeen Ferry" (for all player counts). Face value is $150, revenue is $30. Private is sold in an ISR in an upwards auction. Never closes. When owned by a corporation, increases value of Aberdeen (A11 by 20).
 * A train may not run Glasgow-Glasgow.
 
+**Russia** (Ian Wilson)
+General:
+• Partial cap.
+• Four majors + State (Sphinx).
+• Three privates: TS (face 20, income 10, no power); MY (face 40, income 20, +10 Moscow); MR (face 50, income 25, +10 Moscow).
+• Eight minors (2-share companies): N, MNN, MK, SPW, KR, KK, KB, RO.
+• Privates are auctioned in order of face value - min bid face, increments of 5, PD to left of purchaser.
+• All privates must be sold before play progresses to the first SR. If all players decline to auction a private, reduce its minimum bid by 5. If, by this process, the minimum falls to zero the player with PD must take it for free.
+• In the Stock Rounds, minors can be auctioned in any order, min bid 100, increments of 5, PD left of purchaser. Bid money goes to the treasury, share price is half the winning bid (round down).
+• As a stock action from phase 3, a player may either merge two of their connected minors, or convert one minor, to form a major. Share price is sum (merger, round down) or same (conversion); player gets president cert, then may buy one share of the new company. Major gets both tokens in a merge, unless both in the same hex (must choose which one to keep).
+• To be connected, two minors may trace a route more than once through Moscow/St-P/Kiev.
+• From phase 4, majors may be started – place its home token immediately in any empty, unreserved slot.
+• EMR: president may not put in from hand. If a company ends its turn trainless it is nationalised: token(s) to Sphinx, cash to Bank, players get current share price per share from Bank (minor = 2 shares).
+• Max one Sphinx token per hex.
+• Sphinx has up to 5 tokens but no shares.
+• Sphinx takes the next new train at the end of each set of ORs.
+• Dots are optional when running trains.
+• Minors run before majors.
+• Minors always split, single jump.
+• Buy-in of privates is between 50% and 150% of face value.
+• A train may not run Moscow to Moscow, St-P to St-P, nor Kiev to Kiev.
+
 # <a name="rules-clarifications">Rules Clarifications</a>  
 
 * None
