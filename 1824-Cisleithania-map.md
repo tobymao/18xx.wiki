@@ -11,11 +11,11 @@
 
 # <a name="general-information">General Information</a>
 * Designed by Leonhard "Lonny" Orgler and Helmut Ohley 
-* [Rules](https://boardgamegeek.com/filepage/188242/1824-english-rules)
-* [BoardGameGeek](https://boardgamegeek.com/boardgame/277030/1824-austrian-hungarian-railway-second-edition)  
-* [Map](https://18xx.games/map/1824_cisleithania)
+* [Rules](https://boardgamegeek.com/filepage/188242/1824-english-rules), chapter X (2 player) and XI (3 player) is the rules specific to Cisleithania map.
+* [BoardGameGeek](https://boardgamegeek.com/boardgame/277030/1824-austrian-hungarian-railway-second-edition) uses the same BGG page as regular 1824.
+* [Map](https://18xx.games/map/1824_cisleithania) Note! When playing 3 player UG1 will have Budapest hex as home.
 * [Tiles](https://18xx.games/tiles/1824_cisleithania/all)
-* [Market](https://18xx.games/market/1824_cisleithania)  
+* [Market](https://18xx.games/market/1824_cisleithania) Note! UG is not present in 2 player variant.
 * [Compare 1824 to another 18xx](https://18xx.hcarver.com/?game_1=1824#)
 
 # Note!
