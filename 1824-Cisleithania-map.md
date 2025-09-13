@@ -29,6 +29,7 @@ Refer to [1824 page](https://github.com/tobymao/18xx/wiki/1824) for most informa
 * Starting capital for 3 player on Cisleithania map is 700 Gulden. See BGG thread: [3 player cisleithania starting treasury error](https://bgg.cc/thread/2342047/3-player-cisleithania-starting-treasury-error).
 * Bukowina bonus applies also for 3 players when using Cisleithania map. See BGG thread: [3p variant in Cislethania: Bukowina bonus?](https://bgg.cc/thread/2379142/3p-variant-cislethania-bukowina-bonus). (Actually, the thread uses Cislethania, instead of Cisleithania.)
 * Some clarifications for 2 player (on Cisleithania map) variant. See BGG thread: [Questions about 2 player variant](https://boardgamegeek.com/thread/2929817/questions-about-2-player-variant). I also recommend anyone playing the 2-player variant to check the rules in the rulebook for the variant, as it is a bit different from other player counts.
+* Player order during SR 1 for 2 player is given in the rule book for the first 4 turns (reverse in turn 1 and 4, regular in turn 2 and 3). For turn 5 (MR selection) and later the player order is regular.
 
 # <a name="variants">Variants and Optional Rules</a>
 
