@@ -107,7 +107,7 @@ Welcome to the 18xx.games wiki!
 * [[18ZOO]]
 * [[21Moon]]
 * [[Rolling Stock and Rolling Stock Stars|Rolling Stock]]
-* [[System18]] (alpha, prototype)
+* [[System18]] (beta, prototype)
 * [[Uncle Lachlan's 18 Christmas Eve]] (alpha, prototype)
 
 ---
