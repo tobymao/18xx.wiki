@@ -211,9 +211,9 @@ Stock Round
 2. Rival Share Roll - Roll die and consult the Rival Share Randomizer.
 3. Sell shares (although no President's Certificates may be sold).
 4. Buy shares
-4.1. Each company floats on 40%, i.e. only the 2-share President's Certificate is required.
-4.2. Which Presiden'ts Certificate you purchase first is free of choice, and without an additional fee if the first company in the queue is chosen. But for each company skipped an additional fee of $X is solicited. When the first company has floated, all following companies need to float according to queue (wrap-around).
-4.3. No limit on number of certificates per company.
+* Each company floats on 40%, i.e. only the 2-share President's Certificate is required.
+* Which Presiden'ts Certificate you purchase first is free of choice, and without an additional fee if the first company in the queue is chosen. But for each company skipped an additional fee of $X is solicited. When the first company has floated, all following companies need to float according to queue (wrap-around).
+* No limit on number of certificates per company.
 5. If no new company floated this SR, export same number of trains as unfloated companies.
 
 Nationalization Round (only in Green and Brown)
