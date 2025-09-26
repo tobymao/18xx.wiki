@@ -191,6 +191,41 @@ Combined
 * Buy-in of privates is between 50% and 150% of face value.
 * A train may not run Moscow to Moscow, St-P to St-P, nor Kiev to Kiev.
 
+**Gotland (Solo)** (Pontus Nilsson)
+
+Setup
+* Incremental Cap
+* Find a D6 and roll it for each D-hex and place the D-tiles accordingly.
+* Shuffle Company Charters and place them in a single queue.
+* Place the President's Certificate and 3 additional shares on each Charter (All companies start as 5-share Minors).
+* Place the additional 5 shares per company next to the map.
+* Place home token for each company on the map.
+* Choose Difficulty Level: Easy (X=10), Normal (X=20), Hard (X=30), #$@! (X=40).
+
+Operating Round
+* Placing a token is yielding instead of costing a company the printed amount.
+* All track placements and upgrades cost $X (dependent upon chosen Difficulty Level).
+
+Stock Round
+1. Game End Check - If phase 8, then Game Over after next OR set.
+2. Rival Share Roll - Roll die and consult the Rival Share Randomizer.
+3. Sell shares (although no President's Certificates may be sold).
+4. Buy shares
+4.1. Each company floats on 40%, i.e. only the 2-share President's Certificate is required.
+4.2. Which Presiden'ts Certificate you purchase first is free of choice, and without an additional fee if the first company in the queue is chosen. But for each company skipped an additional fee of $X is solicited. When the first company has floated, all following companies need to float according to queue (wrap-around).
+4.3. No limit on number of certificates per company.
+5. If no new company floated this SR, export same number of trains as unfloated companies.
+
+Nationalization Round (only in Green and Brown)
+* You may select a company, roll a die and consult the Nationalization Probability Table.
+* If success, then add 5 shares to the Company Charter. Subsequently, SJ (The State Railway) buys one of those shares for market value, place it in the SJ box. This company is now a 10-share Major.
+
+Game End
+* If a company's share value moves below 40 or if you go bankrupt...
+* GAME OVER, YOU LOSE!
+* Otherwise, after positive Game End Check, the game ends after the following OR set, and if you're still in the game...
+* SUCCESS! Your score equals (portfolio value + cash on hand) multiplied by X.
+
 # <a name="rules-clarifications">Rules Clarifications</a>  
 
 * None
