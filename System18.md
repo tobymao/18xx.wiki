@@ -179,9 +179,11 @@ Combined
 * All privates must be sold before play progresses to the first SR. If all players decline to auction a private, reduce its minimum bid by 5. If, by this process, the minimum falls to zero the player with PD must take it for free.
 * In the Stock Rounds, minors can be auctioned in any order, min bid 100, increments of 5, PD left of purchaser. Bid money goes to the treasury, share price is half the winning bid (round down).
 * As a stock action from phase 3, a player may either merge two of their connected minors, or convert one minor, to form a major. Share price is sum (merger, round down) or same (conversion); player gets president cert, then may buy one share of the new company. Major gets both tokens in a merge, unless both in the same hex (must choose which one to keep).
+* Minors which merge or convert may not be restarted.
 * To be connected, two minors may trace a route more than once through Moscow/St-P/Kiev.
 * From phase 4, majors may be started – place its home token immediately in any empty, unreserved slot.
 * EMR: president may not put in from hand. If a company ends its turn trainless it is nationalised: token(s) to Sphinx, cash to Bank, players get current share price per share from Bank (minor = 2 shares).
+* Nationalised majors may be restarted, but minors may not.
 * Max one Sphinx token per hex.
 * Sphinx has up to 5 tokens but no shares.
 * Sphinx takes the next new train at the end of each set of ORs.
