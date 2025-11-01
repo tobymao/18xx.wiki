@@ -1,6 +1,6 @@
 For development/implementation details and future plans, see [Issue #12193](https://github.com/tobymao/18xx/issues/12193).
 
-"Engine V2" is a refactoring of how the game engine deals with identifying the active entities ("Whose turn is it?"), what the current step is in the game flow (stock round turn, track step of operating round, etc) and which `Step` objects should process the game actions. With improved efficiencies, we hope to see better performance, which should be most noticeable late in games on actions dealing with complicated track graphs ([#10331](https://github.com/tobymao/18xx/issues/10331)), or when undoing actions (undoing causes all actions in the game to be re-processed by the web browser).
+"Engine V2" is a refactoring of how the game engine deals with identifying the active entities ("Whose turn is it?"), what the current step is in the game flow (stock round turn, track step of operating round, etc) and which `Step` objects should process the game actions. With improved efficiencies, we hope to see better performance, which should be most noticeable late in games on actions dealing with complicated track graphs ([#10331](https://github.com/tobymao/18xx/issues/10331)), or when undoing actions (undoing causes all actions in the game to be re-processed by the web browser in order to reset to an earlier game state).
 
 While Engine V2 is under development, it can only be activated for a game by selecting the "Use Engine V2" checkbox on game creation, and it is only available for select titles.
 
