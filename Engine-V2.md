@@ -12,7 +12,7 @@ If you opt to use Engine V2 in a game, please be prepared to report bugs. For th
 
 # Current* Changes
 
-*once the initial PR is deployed (current status: not yet created)
+*once the initial few PRs are merged (current status: not yet created)
 
 * actions have a new `step` field
     * when an action is executed for the first time, its `step` will be populated with the name of the `Step` object that processed the action
