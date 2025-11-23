@@ -153,7 +153,8 @@ Extra tiles are:
 - Two extra #5, #6, & #57.
 - Six more #72, six more #73, and two more #74 tiles.
 - Two extra #78 and #79 tiles.
-- One extra #89, #116, & #A10.
+- One extra #89, #116, & #A6.
+- Two grey large city (6-way, 2 slots, value 50).
 - One each #644, #645, #657, #658, and #659.
 - One green plain track, two curves non-crossing, one each gauge.
 
