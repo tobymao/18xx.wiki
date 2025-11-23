@@ -51,6 +51,7 @@ Welcome to the 18xx.games wiki!
 * [[1856]]
 * [[1858]]
 * [[1858 Switzerland]] (alpha, prototype)
+* [[1858 India]] (alpha, prototype)
 * [[1860]]
 * [[1861]]
 * [[1862]]
