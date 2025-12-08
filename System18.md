@@ -237,7 +237,7 @@ General:
 * Remove tiles #12, #13, #205, #206, #53, #59, #61, #64, #65, #66, #67, #68.
 * 2-4 player. Start capital 480/320/240.
 * Cert limits: 2-player 10/12/14/16/18/20; 3-player 7/8/10/11/12/13; 4-player 5/6/7/8/9/10 (for 0/1/2/3/4/5 10-share companies).
-* Trains: 4*2, 3*3, 2*4, 2*5, 1*6, unlimited 8 (no D). 
+* Trains: 4X2, 3X3, 2X4, 2X5, 1X6, unlimited 8 (no D). 
 
 Extras:
 * Set-up: choose 3 privates randomly – these will be auctioned in the ISR.
