@@ -228,6 +228,53 @@ Game End
 * Otherwise, after positive Game End Check, the game ends after the following OR set, and if you're still in the game...
 * SUCCESS! Your score equals (portfolio value + cash on hand) multiplied by X.
 
+**PNW** (Ian Wilson)
+
+General:
+* Partial cap.
+* Five majors. They start as 5-share, with only 2 tokens.
+* Extra tiles: #202, #207, #801 and #248 for Seattle, plus two each of #8 and #9. Also special tile for Victoria.
+* Remove tiles #12, #13, #205, #206, #53, #59, #61, #64, #65, #66, #67, #68.
+* 2-4 player. Start capital 480/320/240.
+* Cert limits: 2-player 10/12/14/16/18/20; 3-player 7/8/10/11/12/13; 4-player 5/6/7/8/9/10 (for 0/1/2/3/4/5 10-share companies).
+* Trains: 4*2, 3*3, 2*4, 2*5, 1*6, unlimited 8 (no D). 
+
+Extras:
+* Set-up: choose 3 privates randomly – these will be auctioned in the ISR.
+* Five lumber markers: place on the indicated spaces at setup.
+* Six privates:
+1. Ski Resort (face 20, income 10): may place the ski token in hex C5, B6 or A7. This gives +10 income for all trains passing through that hex.
+2. Boom Town (face 30, income 15): once per game, may upgrade a yellow double-dot tile to a green city tile. This counts as the Company’s tile action.
+3. Shipping (face 50, income 25): may lay the special V tile in hex B2. This counts as the Company’s tile action.
+4. Lumber Mill (face 40, income 20): the bonus for lumber hexes is doubled.
+5. Mail Contract (face 70, income 35): add 10 per stop on one train.
+6. Mining (face 60, income 30): may open the pass in hex B6 for free. This counts as the Company’s tile action. The Company (only) gets +20 income running through that hex. 
+* All privates are permanent.
+
+Stock rounds:
+* In the Initial SR, only three privates are available. Once these privates have been bought, determine seating order according to ‘least cash first’ (resolve ties by previous order). Then proceed to the first SR.
+* If all three privates are not bought in the ISR, execute two ORs and then resume the ISR.
+* The other three privates become available from phase 3 onwards.
+* Privates are auctioned (in any order) by upwards auctions, min bid face, bids in units of 5.
+* Privates count towards the certificate limit.
+* Maximum holding is three shares in a 5-share company.
+* 5-share companies do not rise for 100% in players hands.
+
+Operating rounds:
+* From phase 3 onwards, privates may be bought in for between 50% and 150% of face value. Privates must be owned by companies to use their special abilities.
+* Each time a train passes through a lumber hex, it adds 10 to its revenue. (This is doubled with the Lumber private.)
+* Track may point towards the blue hex (B2).
+* Each track in hex C5, and the tracks in B6 and A7, cost the indicated amount (to open the mountain pass) – place a blank token to show it has been paid. This counts as the Company’s tile action. 
+* Note: the share price rise is determined by the earnings per share, so it is easier for a 5-share Company to increase in value.
+* 5-share Companies may not double-jump.
+* Train limit in 5-share Companies is one less.
+* A 5-share company may grow to 10-share after laying track (but before placing tokens). However, to be eligible, the company must be able to trace a legal route from one of its tokens to its destination hex (or have a token there). The company receives its third token. The director may then buy more shares, using cash on hand, but must not exceed the share or certificate limits. Destinations are:
+DGN: C11
+GFN: C3
+KKN: F19
+PHX: A11
+SFX: F2
+
 # <a name="rules-clarifications">Rules Clarifications</a>  
 
 * None
