@@ -15,6 +15,6 @@
 * [BoardGameGeek](https://boardgamegeek.com/boardgame/381671/18royalgorge-rails-fremont-county-and-royal-gorge)  
 
 # <a name="rules-clarifications">Rules Clarifications</a>  
-* Selling shares in Stock Round 1
+### Selling shares in Stock Round 1
 After clarification with the designers it is not allowed to sell shares directly in stock round 1.
 # <a name="implementation-notes">Implementation Notes</a>  
