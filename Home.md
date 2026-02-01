@@ -30,7 +30,7 @@ Welcome to the 18xx.games wiki!
 * [[1822MX]]
 * [[1822PNW]]
 * [[1824]] (alpha)
-* [[1824 Cisleithania map]] (pre-alpha)
+* [[1824 Cisleithania map]] (alpha)
 * [[1825]]
 * [[1828.Games]]
 * [[1830]]
@@ -63,7 +63,9 @@ Welcome to the 18xx.games wiki!
 * [[Harzbahn 1873]]
 * [[1877: Venezuela|1877]] (prototype)
 * [[1877: Stockholm Tramways|1877 Stockholm Tramways]]
-* [[1880]]
+* [[1880]]: China
+* [[1880 Romania]] (pre-alpha)
+* [[1880 Romania Transilvania map]] (pre-alpha)
 * [[1882]]
 * [[1888]]
 * [[1889]]
