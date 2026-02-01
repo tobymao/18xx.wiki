@@ -50,7 +50,7 @@ Welcome to the 18xx.games wiki!
 * [[1852: Missouri]] (alpha, prototype)
 * [[1856]]
 * [[1858]]
-* [[1858 Switzerland]] (alpha, prototype)
+* [[1858 Switzerland]] (beta, prototype)
 * [[1858 India]] (alpha, prototype)
 * [[1860]]
 * [[1861]]
