@@ -7,7 +7,7 @@
 
 ***
 
-**This is still under development and is not yet in alpha**. It is estimated to become alpha during **January 2026**.
+**This is in alpha**.
 
 # <a name="general-information">General Information</a>
 * Designed by Leonhard "Lonny" Orgler and Helmut Ohley 
