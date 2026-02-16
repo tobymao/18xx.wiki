@@ -88,7 +88,7 @@ Welcome to the 18xx.games wiki!
 * [[18India]] (alpha)
 * [[18Ireland]]
 * [[18JP-T|18JPT]]
-* [[18LHA: Lower Rhineland Area]] (pre-alpha)
+* [[18LRA: Lower Rhineland Area]] (pre-alpha)
 * [[18 Los Angeles|18LosAngeles]]
 * [[18Mag]]
 * [[18MEX]]
