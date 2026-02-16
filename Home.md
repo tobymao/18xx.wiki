@@ -88,6 +88,7 @@ Welcome to the 18xx.games wiki!
 * [[18India]] (alpha)
 * [[18Ireland]]
 * [[18JP-T|18JPT]]
+* [[18LHA: Lower Rhineland Area]] (pre-alpha)
 * [[18 Los Angeles|18LosAngeles]]
 * [[18Mag]]
 * [[18MEX]]
@@ -100,6 +101,7 @@ Welcome to the 18xx.games wiki!
 * [[18Norway]]
 * [[18NY]]
 * [[18Rhl: Rhineland]]
+* [[18Rhl: Rhineland 2024]] (pre-alpha)
 * [[18RoyalGorge]] (beta)
 * [[18SJ]]
 * [[18Texas]]
