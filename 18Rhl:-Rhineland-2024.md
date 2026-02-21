@@ -22,24 +22,24 @@
 
 # <a name="rules-highlights">Rules Highlights</a>
 * Some changes from previous version:
-# Three changes on the map
-# Different set of variants
-# Tile roster have been updated
-# RhE have a set par of 70 Marks
+1. Three changes on the map
+1. Different set of variants
+1. Tile roster have been updated
+1. RhE have a set par of 70 Marks
 
 # <a name="variants">Variants and Optional Rules</a>
 
 Implemented variants:
-# Optional 2-train
-# Lower Total Starting Capital
+1. Optional 2-train
+1. Lower Total Starting Capital
 
 Not implemented variants:
-# Optional Game End
-# RhE owner choses par
-# Target Cards
-# Destiny Cards
-# Alternative Starting Package
-# Short game
+1. Optional Game End
+1. RhE owner choses par
+1. Target Cards
+1. Destiny Cards
+1. Alternative Starting Package
+1. Short game
 
 # <a name="implementation-notes">Implementation Notes</a>
 
