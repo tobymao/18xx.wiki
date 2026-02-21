@@ -10,14 +10,14 @@
 
 **This game is in pre-alpha**
 
-**This is the 2024 version of 18Rhineland.** For the older version see [18Rhl](https://github.com/tobymao/18xx/wiki/18Rhl%3A-Rhineland).
+**This is the Lower Rhineland Area variant of the 2024 version of 18Rhineland.** For the older version see [18Rhl](https://github.com/tobymao/18xx/wiki/18Rhl%3A-Rhineland).
 
 # <a name="general-information">General Information</a>
 * Designed by Wolfram Janich
 * [Rules](https://boardgamegeek.com/file/download_redirect/qA9xPkLo8a1m91qcTomfgHRJVWRGbU9tZmhuUFpXV0JXMGVNaERzdDBmb3R4d3g3RTZteEE4eDl1d2c9/18Rhl-LRA+-+Rules+BGG+version.pdf)
-* [Map](https://18xx.games/map/18Rhineland)
-* [Tiles](https://18xx.games/tiles/18Rhineland/all)
-* [Market](https://18xx.games/market/18Rhineland) 
+* [Map](https://18xx.games/map/18Lra)
+* [Tiles](https://18xx.games/tiles/18Lra/all)
+* [Market](https://18xx.games/market/18Lra) 
 * [BoardGameGeek](https://boardgamegeek.com/boardgame/29278/18rhl-rhineland)  
 
 # <a name="rules-highlights">Rules Highlights</a>
