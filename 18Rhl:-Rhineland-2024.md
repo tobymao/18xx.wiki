@@ -1,1 +1,46 @@
-TO BE DONE
+# Table of Contents
+
+[General Information](#general-information)   
+[Rules Highlights](#rules-highlights)   
+[Rules Clarifications](#rules-clarifications)   
+[Implementation Notes](#implementation-notes)   
+[Known Problems](#known-problems)   
+
+***
+
+**This game is in pre-alpha**
+
+**This is the 2024 version of 18Rhineland.** For the older version see [18Rhl](https://github.com/tobymao/18xx/wiki/18Rhl%3A-Rhineland).
+
+# <a name="general-information">General Information</a>
+* Designed by Wolfram Janich
+* [Rules](https://boardgamegeek.com/file/download_redirect/qA9xPkLo8a1m91qcTomfgHRJVWRGbU9tZmhuUFpXV0JXMGVNaERzdDBmb3R4d3g3RTZteEE4eDl1d2c9/18Rhl-LRA+-+Rules+BGG+version.pdf)
+* [Map](https://18xx.games/map/18Rhineland)
+* [Tiles](https://18xx.games/tiles/18Rhineland/all)
+* [Market](https://18xx.games/market/18Rhineland) 
+* [BoardGameGeek](https://boardgamegeek.com/boardgame/29278/18rhl-rhineland)  
+
+# <a name="rules-highlights">Rules Highlights</a>
+* Some changes from previous version:
+# Three changes on the map
+# Different set of variants
+# Tile roster have been updated
+# RhE have a set par of 70 Marks
+
+# <a name="variants">Variants and Optional Rules</a>
+
+Implemented variants:
+# Optional 2-train
+# Lower Total Starting Capital
+
+Not implemented variants:
+# Optional Game End
+# RhE owner choses par
+# Target Cards
+# Destiny Cards
+# Alternative Starting Package
+# Short game
+
+# <a name="implementation-notes">Implementation Notes</a>
+
+# <a name="known-problems">Known Problems</a>
