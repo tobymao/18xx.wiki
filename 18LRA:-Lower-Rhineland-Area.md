@@ -30,7 +30,6 @@ Implemented variants:
 
 Not implemented variants:
 1. Optional Game End
-1. RhE owner choses par
 1. 2-player variant
 1. Short game
 
