@@ -8,8 +8,6 @@
 
 ***
 
-**This game is in beta**
-
 # <a name="general-information">General Information</a>
 * Designed by Wolfram Janich
 * [Rules](https://18xx-marflow-games.de/onewebmedia/18Rhl%20-%20Rules%20%20EN.pdf)
