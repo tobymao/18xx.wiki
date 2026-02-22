@@ -36,6 +36,7 @@ Implemented variants:
 Not implemented variants:
 1. Optional Game End
 1. 2-player variant
+1. 2-player variant: Investor Card Variant
 1. Short game
 
 # <a name="implementation-notes">Implementation Notes</a>
