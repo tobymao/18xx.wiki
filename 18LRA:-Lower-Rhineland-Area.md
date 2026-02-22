@@ -21,6 +21,11 @@
 * [BoardGameGeek](https://boardgamegeek.com/boardgame/29278/18rhl-rhineland)  
 
 # <a name="rules-highlights">Rules Highlights</a>
+Some major differences between 18Rhl/18Rhineland and 18Lra:
+1. Harbour tokens. Many corporations do have a special harbour tokens which can be placed in harbours.
+1. Harbour bonus does replace Industrial bonus (bonus for Steel and Coal tokens)
+
+TO BE CONTINUED
 
 # <a name="variants">Variants and Optional Rules</a>
 
@@ -48,3 +53,19 @@ Some implementation choices maybe not matching the actual game.
 1. The rivers does not flow as nice on the board, or on the tiles, as they do in the physical game. Oh well, good enough.
 
 # <a name="known-problems">Known Problems</a>
+
+# <a name="clarifications-needed">Clarifications needed</a>
+
+Here are some things that need to get clarifications on:
+1. [Blank tokens in 18LRA](https://boardgamegeek.com/thread/3552465/lra-3-player-blank-token)
+1. [Price of 2-trains](https://boardgamegeek.com/thread/3531421/price-for-the-2t-trains-80-or-100)
+1. [Errata](https://boardgamegeek.com/thread/3487657/errata)
+1. [Sell/Buy? Share price change at float/end-of-SR](https://boardgamegeek.com/thread/3472786/18rhl-sell-then-buy)
+1. [Counting towns as terminus, non-terminus](https://boardgamegeek.com/thread/3458939/towns-and-train-capacity)
+1. Harzongenrath - see above. Should this be a "neutral city" (non-tokenable) instead?
+1. [RhE trains](https://boardgamegeek.com/thread/3448927/three-questions-tile-2-8rhe-train-route-and-rhine)
+1. [ADR tokens](https://boardgamegeek.com/thread/3439931/station-tokens-for-adr-aachen-duesseldorf-ruhrorte)
+1. [Withhold during 2-player game](https://boardgamegeek.com/thread/3408075/does-investor-company-in-2-player-have-funds-or-no)
+1. [6.2.3.1](https://boardgamegeek.com/thread/3407008/18rhl-6231-crossing-the-rhine)
+1. [6.2.3](https://boardgamegeek.com/thread/3407000/18rhl-623-operating-trains)
+1. [REG should be RGE](https://boardgamegeek.com/thread/3406994/18rhl-alternative-starting-package)
