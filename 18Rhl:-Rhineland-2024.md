@@ -27,6 +27,8 @@
 1. Tile roster have been updated
 1. RhE have a set par of 70 Marks
 
+[Here you can find a more extensive list](https://boardgamegeek.com/thread/3493448/differences-with-the-previous-version)
+
 # <a name="variants">Variants and Optional Rules</a>
 
 Implemented variants:
