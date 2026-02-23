@@ -70,3 +70,4 @@ Here are some things that need to get clarifications on:
 1. [6.2.3.1](https://boardgamegeek.com/thread/3407008/18rhl-6231-crossing-the-rhine)
 1. [6.2.3](https://boardgamegeek.com/thread/3407000/18rhl-623-operating-trains)
 1. [REG should be RGE](https://boardgamegeek.com/thread/3406994/18rhl-alternative-starting-package)
+1. Starting capital, cert limit - is it the same for 2 players as for 3 players?
