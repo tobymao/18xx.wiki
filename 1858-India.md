@@ -123,24 +123,25 @@ Similarly, there are two port tokens available, one on each marked hex on the ma
 
 Running a train to a mine, oil or port is not required to gain the bonus. The bonus is not halved or doubled by wounded or 5D trains.
 
-A Mail train can be attached to a broad-gauge (non-M) train, in which case it adds £10 for each large city/off-map area it visits. If attached to a wounded train, this bonus is also halved; if attached to a 5D the bonus is doubled.
+A Pullman can be attached to a broad-gauge (non-M) train, in which case it adds £10 for each large city/off-map area it visits. If attached to a wounded train, this bonus is also halved; if attached to a 5D the bonus is doubled.
 
 
 ### 9.8: Purchase trains
 
 The train roster is:
 
-| Type  | Quantity  | Cost    | Wounded by | Rusted by      | Tiles available |
-| ----- | --------- | ------- | -----------| -------------- | --------------- |
-| 2H/1M | 8         | 100/70  | 6H/3M      | 6E/5M          | Yellow          |
-| 4H/2M | 7         | 200/140 | 6E/5M      | 7E/6M          | Green           |
-| Mail  | 4         | 100     | Permanent  | Permanent      | —               |
-| 6H/3M | 5         | 300/200 | 7E/6M      | 7th grey train | Green           |
-| 5E/4M | 4         | 500/400 | Permanent  | Permanent      | Brown           |
-| 6E/5M | 3         | 650/550 | Permanent  | Permanent      | Brown           |
-| 7E/6M | Unlimited | 800/700 | Permanent  | Permanent      | Grey            |
-| 5D    | Unlimited | 1100    | Permanent  | Permanent      | Grey            |
+| Type    | Quantity  | Cost    | Wounded by | Rusted by      | Tiles available |
+| ------- | --------- | ------- | -----------| -------------- | --------------- |
+| 2H/1M   | 8         | 100/80  | 6H/3M      | 6E/5M          | Yellow          |
+| 4H/2M   | 7         | 200/150 | 6E/5M      | 7E/6M          | Green           |
+| Pullman | 4         | 100     | Permanent  | Permanent      | —               |
+| 6H/3M   | 5         | 300/240 | 7E/6M      | 7th grey train | Green           |
+| 5E/4M   | 4         | 500/500 | Permanent  | Permanent      | Brown           |
+| 6E/5M   | 3         | 650/650 | Permanent  | Permanent      | Brown           |
+| 7E/6M   | Unlimited | 800/800 | Permanent  | Permanent      | Grey            |
+| 5D      | Unlimited | 1100    | Permanent  | Permanent      | Grey            |
 
+Pullmans cannot be bought between companies.
 
 ### Tile manifest
 
