@@ -167,7 +167,20 @@ None.
 
 # <a name="variants">Variants</a>
 
-None.
+## Quick start
+
+These variants are aimed at those who want a quicker game, and for those who are unfamiliar with the game and want a standard setup. Each player is randomly assigned a set of private railway companies.
+
+There are two different sets of private companies, set A and set B. They are identical when there are three, four or six players, but the sets of companies used with five players are different.
+
+| Number of players | Group one | Group two | Group three | Group four | Group five | Group six |
+| ----------------- | --------- | --------- | ----------- | ---------- | ---------- | --------- |
+| 3 players | HH, PB, AC, BS, AB, CPC, DS + £25 | MA, TN, AD, BT, NA, DA, AJ + £30 | ML, LA, C, MB, KK, MK, LP, LC + £55 | — | — | — |
+| 4 players | HH, PB, DS, AC, DA + £25 | MA, TN, C, LC, MB, LP + £20 | ML, LA, AD, KK, MK + £45 | BT, NA, BS, AB, CPC, AJ + £10 | — | — |
+| 5 players, set A | HH, PB, LP, AD + £25 | MA, TN, C, CPC + £5 | ML, LA, AC, LC + £45 | BT, NA, KK, MK, MB + £15 | BS, AB, DA, AJ, DS + £10 | — |
+| 5 players, set B | HH, PB, DS, AC + £10 | MA, TN, C, AJ, MK + £35 | ML, LA, AD, LP + £40 | BT, NA, CPC, LC, MB + £5 | BS, AB, DA, KK + £10 | — |
+| 6 players | HH, PB, AC + £15 | MA, TN, AD + £15 | ML, LA, C, MB + £35 | BT, NA, DA, AJ + £15 | BS, AB, CPC, DS + £10 | KK, MK, LP, LC + £20 |
+
 
 # <a name="implementation-notes">Implementation notes</a>
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+label%3A1858India)
