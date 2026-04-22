@@ -32,13 +32,13 @@
 
 **Northeast US** (Scott Petersen)
 * Full capitalization rules
-* Add tiles 54, 62, X1-X2
+* Add tiles 54, 62, X1-X3
 * Remove tiles 5-6, 12-13, 205-206, 619
 * Add a single private, "Locomotive Works" (for all player counts). Face value is $150, revenue is $30. Private is sold in an ISR in an upwards auction. If owned by a player when the first 5 train is bought it does not close and the revenue increases to $50. May not be sold to a corporation after that point.
 
 **France** (Scott Petersen)
 * Incremental capitalization rules
-* Add tiles X1, X3-X4
+* Add tiles X3-X5, 895
 
 **UK Limited** (Scott Petersen)
 * Full capitalization rules
