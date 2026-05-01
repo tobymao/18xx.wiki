@@ -28,7 +28,7 @@
 * Corporations are incrementally capitalized
 * Corporations must pre-purchase their tokens for the cost listed on their charter upon floatation. Tokens are thus free to place in the ORs.
 * The Last Certificate of each corporation is a 20% share which must be purchased after any 10% shares present in the same location (i.e. corporation treasury, or bank pool).
-* The SFR (Garibaldi equivalent) can choose any coastal hex that does not have a starting corporation location and has an open space (H8, J18, L12, L20, O1, O9, or P2).
+* The SFR (Garibaldi equivalent) can choose any city hex that does not have a starting corporation location and has an open space (E11, H8, I13, J18, L12, L20, O1, or P2).
 * At the end of the stock round, if there are shares of a corporation in the bank pool, stock prices moves down one step.
 * Terrain costs must be paid when laying yellow tiles _and for upgrades_.  Full price for broad gauge, 1/4 price for narrow gauge.
 * Hex trains count each hex edge crossed and count every revenue center on the route.
