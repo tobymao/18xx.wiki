@@ -64,7 +64,7 @@ Welcome to the 18xx.games wiki!
 * [[1877: Venezuela|1877]] (prototype)
 * [[1877: Stockholm Tramways|1877 Stockholm Tramways]]
 * [[1880]]: China
-* [[1880 Romania]] (pre-alpha)
+* [[1880 Romania]] (alpha)
 * [[1880 Romania Transilvania map]] (pre-alpha)
 * [[1882]]
 * [[1888]]
