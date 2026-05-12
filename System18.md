@@ -22,6 +22,7 @@
 
 **System18 is a format for 18xx microgames.**
 [Playtest Feedback Thread (BGG)](https://boardgamegeek.com/thread/3238633/system18-18xx-microgame-format)
+[Official Rulebook](https://www.dropbox.com/scl/fi/or38t89eczc5eki8e21y7/System18_Rules.pdf?rlkey=n9kblkl7kvnz96oobs6hsatk2&dl=0)
 
 * It is up to the map designer to provide rule differences from the base System18 rules.
 * System18 is expected to be published with two rulesets: Full Capitalization Rules and Incremental Capitalization Rules. These are currently unpublished, but the implementations are generally close to 18Chesapeake and 18Texas. A list of rules differences will be provided later.
