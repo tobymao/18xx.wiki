@@ -75,8 +75,10 @@
 * Extra tiles: Green ‘D’ tile like #12 for Danzig. ’61 Moscow green & brown for Warsaw, plus grey (three slots, value 100). Also, two more #8 tiles, and two grey B tiles (two slots, value 70).
 * Remove tiles #59, #64, #65, #66, #67, #68, #12, #13, #205 & #206.
 * The map is divided into three countries: Russia, Prussia & Austria.
-* Before each SR there is a PR (Parliament Round). In their turn, a player may start an (upwards) auction for the right to start a company in the subsequent SR. Minimum bid $0, bids in multiples of $5. (Use the charters to show the winners.) The round ends when all players pass. Winning bid money is paid to the Bank.
-* The priority does not change during a PR.
+* Before each SR there is a PR (Parliament Round). In their turn, a player may start an (upwards) auction for the right to start a company in the subsequent SR. Minimum bid $0, bids in multiples of $5. (Use the charters to show the winners.) The round ends when all players pass. Winning bid money is paid to the Bank. During the PR, priority goes to the left of the initiator of an auction.
+• At the end of a PR priority reverts to the player who started the round with priority.
+• A player at certificate limit may not bid during a PR.
+
 * A player may only buy the presidents certificate of a company if they acquired the rights in the preceding PR.
 * If a player does not buy the presidents certificate, the rights lapse at the end of the SR.
 * Prior to phase 5, a company may not lay a token outside their home country.
@@ -88,8 +90,10 @@
 Common Rules
 * Partial cap.
 * Mine tokens – place these on the relevant hexes during setup.
-* Before each SR there is a PR (Parliament Round). In their turn, a player may start an (upwards) auction for the right to start a company in the subsequent SR. Minimum bid $0, bids in multiples of $5. (Use the charters to show the winners.) The round ends when all players pass. Winning bid money is paid to the Bank.
-* The priority does not change during a PR.
+* Before each SR there is a PR (Parliament Round). In their turn, a player may start an (upwards) auction for the right to start a company in the subsequent SR. Minimum bid $0, bids in multiples of $5. (Use the charters to show the winners.) The round ends when all players pass. Winning bid money is paid to the Bank. During the PR, priority goes to the left of the initiator of an auction.
+• At the end of a PR priority reverts to the player who started the round with priority.
+• A player at certificate limit may not bid during a PR.
+
 * A player may only buy the presidents certificate of a company if they acquired the rights in the preceding PR.
 * If a player does not buy the presidents certificate, the rights lapse at the end of the SR.
 * During its token placement step, if the Company is connected to a hex containing a mine token, the Company may take the token – this incurs no extra cost. Maximum one per Company. Mine tokens are permanent. Provided the Company runs at least one train, the Company’s earnings are increased by an amount (see map).
@@ -130,8 +134,10 @@ Combined
 * 2-4 player. Start capital 480/320/240, cert limit 20/13/10.
 * Trains: 5x2, 4x3, 3x4, 2x5(cost 450), 1x6, 1x8, unlimited D. 5 rusts 3 & D rusts 5.
 * The map is divided into four regions.
-* Before each SR there is a PR (Parliament Round). In their turn, a player may start an (upwards) auction for the right to start a company in the subsequent SR. Minimum bid $0, bids in multiples of $5. (Use the charters to show the winners.) The round ends when all players pass. Winning bid money is paid to the Bank.
-* The priority does not change during a PR.
+* Before each SR there is a PR (Parliament Round). In their turn, a player may start an (upwards) auction for the right to start a company in the subsequent SR. Minimum bid $0, bids in multiples of $5. (Use the charters to show the winners.) The round ends when all players pass. Winning bid money is paid to the Bank. During the PR, priority goes to the left of the initiator of an auction.
+• At the end of a PR priority reverts to the player who started the round with priority.
+• A player at certificate limit may not bid during a PR.
+
 * A player may only buy the presidents certificate of a company if they acquired the rights in the preceding PR.
 * If a player does not buy the presidents certificate, the rights lapse at the end of the SR.
 * Prior to phase 5, a company may not lay a token outside their home region.
