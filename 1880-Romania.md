@@ -15,7 +15,8 @@
 * [Market](https://18xx.games/market/1880Romania) 
 * [BoardGameGeek](https://boardgamegeek.com/boardgame/458806/1880-romania)  
 
-# <a name="rules-clarifications">Rules Clarifications</a>  
+# <a name="rules-clarifications">Rules Clarifications</a> 
+* Almost all rules are identical to 1880. 
 * The border between the Kingdom of Romania and the Austrian Hungarian monarchy is shown as a yellow
 solid line on the map. During the yellow phase, track construction towards the border (and therefore a
 connection across the border) is NOT permitted (except for the owner of private #2). From green phase on
