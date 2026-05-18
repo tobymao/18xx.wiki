@@ -7,8 +7,9 @@
 ***
 
 # <a name="general-information">General Information</a>
-* Designed by Leonhard "Lonny" Orgler
+* Designed by Leonhard "Lonny" Orgler  
 * Published by [Lonny Games](https://lonnygames.com/)  
+* [Rules](https://www.lonny.at/app/download/10640425384/1880_Romania_Rules_ENG.pdf?t=1778444318)    
 * [Map](https://18xx.games/map/1880Romania)  
 * [Tiles](https://18xx.games/tiles/1880Romania/all)
 * [Market](https://18xx.games/market/1880Romania) 
