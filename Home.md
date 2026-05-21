@@ -100,6 +100,7 @@ Welcome to the 18xx.games wiki!
 * [[18NL]]
 * [[18Norway]]
 * [[18NY]]
+* [[18OE]]
 * [[18Rhl: Rhineland]]
 * [[18Rhl: Rhineland 2024]] (pre-alpha)
 * [[18RoyalGorge]] (beta)
