@@ -91,7 +91,7 @@ Please read the rules.
 * 5S rust 3S, train rust can be dangerous and fast.
 * 3S Long and 4S run once more after they are obsolete.
 * 4S PERM is a special 4S train that is permanent like 5S and move the track set to the brown.
-* J trains are like E trains in 1822: a 2J runs 2 stops and double the revenue
+* J trains are like E trains in 1822: a 2J runs 2 stops and double the revenue; J trains stops on O hex (doubling 10 for the revenue, and getting 1$N into treasury)
 
 
 # <a name="stockmarket">STOCK MARKET</a>  
