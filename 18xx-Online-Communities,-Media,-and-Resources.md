@@ -22,7 +22,6 @@
      * [Online 18xx Friends](https://discord.gg/Ydqy6DT) - very active Discord server
 * [18xx Forum on BoardGameGeek](https://boardgamegeek.com/boardgamefamily/19/series-18xx/forums/0)
 * [18xx subreddit](https://www.reddit.com/r/18XX/)
-* [Tournaments for 18xx.games](https://18xx.tools/)
 
 # <a name="overviews">Overviews of 18xx</a>
 
