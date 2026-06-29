@@ -13,7 +13,7 @@
 # <a name="community">Community</a>
 
 * [18xx groups.io](https://18xx.groups.io/)
-* [18xx Slack](https://join.slack.com/t/18xxgames/shared_invite/zt-8ksy028m-CSZC~G5QtiFv60_jdqqulQ)
+* [18xx Slack](https://join.slack.com/t/18xxgames/shared_invite/zt-2yo9w2x39-PDm18CBJUtkvpjnx1AhHIA)
      * [`#general` 18xx discussion](https://18xxgames.slack.com/archives/C68J3MK2A)
      * [`#18xxgames` discussion of 18xx.games](https://18xxgames.slack.com/archives/CV3R3HPUZ)
      * [`#18xxgamesdev` development of 18xx.games](https://18xxgames.slack.com/archives/C012K0CNY5C)
