@@ -3,6 +3,7 @@
 [General Information](#general-information)  
 [Rules Clarifications](#rules-clarifications)  
 [Implementation Notes](#implementation-notes)
+[Open Issues](#open-issues)
 
 ***
 
@@ -20,3 +21,5 @@
 
 # <a name="implementation-notes">Implementation Notes</a>   
 
+# <a name="open-issues">Open Issues</a>
+* [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+18ESP)
