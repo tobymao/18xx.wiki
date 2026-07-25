@@ -10,7 +10,7 @@
 # <a name="general-information">General Information</a>
 * Designed by Leonhard "Lonny" Orgler and Enrique Trigueros
 * Published by [Lonny Games](https://www.lonnygames.com/)  
-* [Rules](https://boardgamegeek.com/filepage/273359/18espana-18esp-english-draft-rules)  
+* [Rules](https://boardgamegeek.com/filepage/299403/18esp-english-rules)  
 * [Map](https://18xx.games/map/18Esp)  
 * [Tiles](https://18xx.games/tiles/18Espp/all)
 * [Market](https://18xx.games/market/18Esp) 
