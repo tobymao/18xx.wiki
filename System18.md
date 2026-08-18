@@ -154,7 +154,7 @@ Combined
 
 **Mississippi** (Ian Wilson)
 * Full cap.
-* Extra tiles: grey tile for B (2 slots, 4 exits), two #895, plus three more of #8 and one more #9 tiles.
+* Extra tiles: grey tile for B (2 slots, 4 exits), two #895, plus three more of #8 and one more #9 tiles. Also one extra #23 and #24.
 * Remove tiles #12, #13, #205 & #206.
 * Trains: 4x2, 3x3, 3x4, 2x5(cost 450), 1x6, 2x8, unlimited D. D rusts 5.
 * Bank size: $8000.
