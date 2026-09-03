@@ -1,8 +1,9 @@
 Notifications are sent when any of the following happens:
 
-* When a game you've a member of starts or ends
+* When a game you're a member of starts or ends
 * When it's your turn
 * When your username is @-mentioned in your game's chat (_Note:_ This does not apply to the homepage chatbox)
+* When a game you host reaches min or max player count
 
 Notifications can be configured at account creation time or at your [user settings page](https://18xx.games/profile).
 
