@@ -73,7 +73,7 @@ Note: Space webhooks are only available to Google Workspace users.
 
 1. Create a Space or use an existing one where you have Space Manager privileges.
 2. [Create a Webhook](https://developers.google.com/chat/how-tos/webhooks#step_1_register_the_incoming_webhook) and copy the URL into the <samp>Webhook URL</samp> field.
-3. ~~Open https://get.google.com/albumarchive. A long number will be added to the end of the URL in the address bar. Copy that number into the <samp>Webhook User ID</samp> field~~ **No longer work after 2023 due to Album Archive closing - please review.**
+3. Enter your full email address in the User ID field (e.g. myemail@workspacedomain.com). Use the email address for the account that has access to the Space.
 4. Your notifications will appear in the Space configured above.
 
 ### Ntfy
