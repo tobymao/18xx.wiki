@@ -33,6 +33,7 @@
 # <a name="implementation-notes">Implementation Notes</a>
 * The coal (⛏️), ore (⚒️), and oil (🛢️) resource privates do not show up as selectable companies during a corporation's turn. Instead, the player is given the option when laying the tile.
 * On the 18xx.games map, coal is indicated by a mining cart icon, ore by crossed pickaxes, oil as a derrick, and bridges as bridges.
+* On the 18xx.games tiles, oil is indicated by a barrel.
 * The Track Engineers (P7) and Pettibone & Mulliken (P11) privates are used automatically.
 * The American Locomotive Co. (P25) must be activated to receive the 10% discount on trains.
 
