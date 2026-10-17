@@ -55,7 +55,7 @@ Welcome to the 18xx.games wiki!
 * [[1860]]
 * [[1861]]
 * [[1862]]
-* [[1864]] (pre-alpha)
+* [[1864: Forty-Niner]] (pre-alpha)
 * [[1866]] (beta, prototype)
 * [[1867]]
 * [[1868: Wyoming|1868 Wyoming]]
