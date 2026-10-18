@@ -12,6 +12,7 @@
 * 2-6 Players
 * Location: Western United States
 * Based on [[1861]] and [[1867]]
+* [Rules](https://tonyfryer.github.io/1864-forty-niner-rules/)
 * [Map](https://18xx.games/map/1864)
 * [Tiles](https://18xx.games/tiles/1864/all)
 * [Market](https://18xx.games/market/1864)
