@@ -58,11 +58,11 @@ Each phase's card is drawn at random from that phase's eight cards. Consists are
 
 | Phase | Possible consists |
 |:-:|---|
-| 4 | 3 / 3 / 4 / 3 3 / 3 4 / 3 4 / 3 4 / 4 4 |
-| 5 | 4 / 5 / 3 3 / 3 4 / 3 5 / 4 4 / 4 5 / 3 3 4 |
-| 6 | 4 / 5 / 6 / 4 4 / 4 5 / 4 6 / 5 5 / 5 6 |
-| 7 | 6 / 7 / 4 6 / 4 6 / 5 6 / 5 7 / 6 6 / 6 7 |
-| 8 | 7 / 8 / 5+5E / 7 2+2 / 5 7 / 8 2+2 / 6 8 / 7 8 |
+| 4 | 3 / 3 / 4 / 3, 3 / 3, 4 / 3, 4 / 3, 4 / 4, 4 |
+| 5 | 4 / 5 / 3, 3 / 3, 4 / 3, 5 / 4, 4 / 4, 5 / 3, 3, 4 |
+| 6 | 4 / 5 / 6 / 4, 4 / 4, 5 / 4, 6 / 5, 5 / 5, 6 |
+| 7 | 6 / 7 / 4, 6 / 4, 6 / 5, 6 / 5, 7 / 6, 6 / 6, 7 |
+| 8 | 7 / 8 / 5+5E / 7, 2+2 / 5, 7 / 8, 2+2 / 6, 8 / 7, 8 |
 
 # <a name="variants">Variants</a>
 * **Deregulation**: there is no train limit during the final three Operating Rounds
