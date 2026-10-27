@@ -54,15 +54,15 @@
 * Trains exported at the end of each Operating Round in Phases 4-7 are removed from the game
 
 # <a name="up-consist-cards">UP Consist Cards</a>
-Each phase's card is drawn at random from that phase's eight cards. Numbers in parentheses show how many of the eight cards have that consist.
+Each phase's card is drawn at random from that phase's eight cards. Consists are listed from fewest trains to most, then from smallest combined size to largest.
 
 | Phase | Possible consists |
 |:-:|---|
-| 4 | 3, 4 (3)<br>3 (2)<br>4<br>3, 3<br>4, 4 |
+| 4 | 3 (2 of 8 cards)<br>4<br>3, 3<br>3, 4 (3 of 8 cards)<br>4, 4 |
 | 5 | 4<br>5<br>3, 3<br>3, 4<br>3, 5<br>4, 4<br>4, 5<br>3, 3, 4 |
 | 6 | 4<br>5<br>6<br>4, 4<br>4, 5<br>4, 6<br>5, 5<br>5, 6 |
-| 7 | 4, 6 (2)<br>6<br>7<br>5, 6<br>5, 7<br>6, 6<br>6, 7 |
-| 8 | 5+5E<br>7<br>8<br>5, 7<br>6, 8<br>7, 2+2<br>7, 8<br>8, 2+2 |
+| 7 | 6<br>7<br>4, 6 (2 of 8 cards)<br>5, 6<br>5, 7<br>6, 6<br>6, 7 |
+| 8 | 7<br>8<br>5+5E<br>7, 2+2<br>5, 7<br>8, 2+2<br>6, 8<br>7, 8 |
 
 # <a name="variants">Variants</a>
 * **Deregulation**: there is no train limit during the final three Operating Rounds
