@@ -38,21 +38,21 @@ Amarilla (A), Barrizal (B), Campesina (C), Estelar (E), Ferrocarrillera (F), Hij
 
 ## Private Companies
 Fourteen private companies exist; only a random selection of them is used in each game.
-| Private | Value / Revenue | Ability |
+| <sub>Private</sub> | <sub>Value / Rev.</sub> | <sub>Ability</sub> |
 |---|:-:|---|
-| A: Investidores Unidos | $35 / $15 | Once per game, at the start of a Stock Round, fix the par price of a company not yet started |
-| B: Empreiteiros Montoya | $40 / $10 | Once per game, the owning company lays the Laguna tile for free, without a route |
-| C: Misioneros Campesinos | $45 / $10 | The owning company may discard a paramilitary token without choosing a side |
-| D: Ferramenteria Ochoa | $50 / $5 | Once per game, discard a 2- or 3-train and pay only the difference for a train from the bank |
-| E: Casa Ruiz de Assistencia | $55 / $10 | From the first 3-train, may be donated to a company its owner presides over, which gets $150 |
-| F: Ingeniería Real | $60 / $10 | Once per Operating Round, an extra yellow tile lay for $25 plus terrain |
-| G: Expresso Resplandor | $65 / $10 | Towns do not count toward the owning company's train range |
-| H: Gutiérrez y Asociados | $70 / $15 | A high dividend adds 10% of it to the owning company's treasury |
-| I: Orejuela Abogados | $75 / $20 | At the coup, the owning company may discard one alignment token before the tokens cancel out |
-| J: Sanchez Ingeniería | $80 / $20 | $25 discount on mountains and $15 on farms |
-| K: Hernandez Abogados | $85 / $5 | Once per Operating Round, a black token drawn because of the owning company is returned and redrawn |
-| L: Banco de La Nación | $180 / $40 | Can never be bought by a public company |
-| M: Sociedade Caja Negra | $40 / $5 | Once per Stock Round, draw a corruption token and receive $5 times the phase number, without using the turn |
-| N: Emisarios de las Sombras | $60 / $15 | Once per game, remove a paramilitary token; the president takes 2 black corruption tokens |
+| <sub>**A** Investidores Unidos</sub> | <sub>$35 / $15</sub> | <sub>Once per game, at the start of a Stock Round, fix the par price of a company not yet started</sub> |
+| <sub>**B** Empreiteiros Montoya</sub> | <sub>$40 / $10</sub> | <sub>Once per game, lays the Laguna tile for free, without a route</sub> |
+| <sub>**C** Misioneros Campesinos</sub> | <sub>$45 / $10</sub> | <sub>May discard a paramilitary token without choosing a side</sub> |
+| <sub>**D** Ferramenteria Ochoa</sub> | <sub>$50 / $5</sub> | <sub>Once per game, discard a 2- or 3-train and pay only the difference for a train from the bank</sub> |
+| <sub>**E** Casa Ruiz de Assistencia</sub> | <sub>$55 / $10</sub> | <sub>From the first 3-train, may be donated to a company its owner presides over, which gets $150</sub> |
+| <sub>**F** Ingeniería Real</sub> | <sub>$60 / $10</sub> | <sub>Once per Operating Round, an extra yellow tile lay for $25 plus terrain</sub> |
+| <sub>**G** Expresso Resplandor</sub> | <sub>$65 / $10</sub> | <sub>Towns do not count toward the company's train range</sub> |
+| <sub>**H** Gutiérrez y Asociados</sub> | <sub>$70 / $15</sub> | <sub>A high dividend adds 10% of it to the company's treasury</sub> |
+| <sub>**I** Orejuela Abogados</sub> | <sub>$75 / $20</sub> | <sub>At the coup, may discard one alignment token before the tokens cancel out</sub> |
+| <sub>**J** Sanchez Ingeniería</sub> | <sub>$80 / $20</sub> | <sub>$25 discount on mountains and $15 on farms</sub> |
+| <sub>**K** Hernandez Abogados</sub> | <sub>$85 / $5</sub> | <sub>Once per Operating Round, a black token drawn because of the company is returned and redrawn</sub> |
+| <sub>**L** Banco de La Nación</sub> | <sub>$180 / $40</sub> | <sub>Can never be bought by a public company</sub> |
+| <sub>**M** Sociedade Caja Negra</sub> | <sub>$40 / $5</sub> | <sub>Once per Stock Round, draw a corruption token and receive $5 times the phase number, without using the turn</sub> |
+| <sub>**N** Emisarios de las Sombras</sub> | <sub>$60 / $15</sub> | <sub>Once per game, remove a paramilitary token; the president takes 2 black corruption tokens</sub> |
 
 *All private companies close at the coup.
