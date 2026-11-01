@@ -25,6 +25,15 @@ Other changes from 1830 include:
 - Semi-restrictive track placement, farm hexes ($25 terrain, with revenue that grows with the tile colour) and a Laguna tile.
 - The game also ends when a company reaches the $330 or $350 space of the stock market.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img alt="Map" src="https://github.com/user-attachments/assets/06eb62a9-20ff-4c60-9ba0-0bdd8c61b73d" /></td>
+    <td valign="top" width="50%"><img alt="Info page" src="https://github.com/user-attachments/assets/1ae8f8d8-718f-4353-99be-c1cf4712eea3" /></td>
+  </tr>
+</table>
+
 ## Public Companies
 
 Eight public companies, of which one is removed at random before the game (in a 2-player game, Hijos Muñoz is removed first, since the smaller map is used):
