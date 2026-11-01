@@ -1,6 +1,10 @@
-**Designer:** Leandro Pires
-**Players:** 2–4
-**Based on:** 1830
+## 18Junta 
+* Designed by Leandro Pires (prototype)
+* 2-4 Players
+* Location: Junta, a fictional country in Central America
+* Based on [[1830]]
+* [Rules summary: 18Junta Rules for Those Who Know 1830](https://drive.google.com/file/d/1jOIY8pBolF0xH_4p2UAMrJIrXw9O-pbj/view)
+* [Map](https://18xx.games/map/18Junta)
 
 ## Overview
 
@@ -21,16 +25,29 @@ Other changes from 1830 include:
 - Semi-restrictive track placement, farm hexes ($25 terrain, with revenue that grows with the tile colour) and a Laguna tile.
 - The game also ends when a company reaches the $330 or $350 space of the stock market.
 
-## Companies
+## Public Companies
 
 Eight public companies, of which one is removed at random before the game (in a 2-player game, Hijos Muñoz is removed first, since the smaller map is used):
 
 Amarilla (A), Barrizal (B), Campesina (C), Estelar (E), Ferrocarrillera (F), Hijos Muñoz (H), Montañera (M), Valle-verdiana (V).
 
+## Private Companies
 Fourteen private companies exist; only a random selection of them is used in each game.
+| Private | Value / Revenue | Ability |
+|---|:-:|---|
+| A: Investidores Unidos | $35 / $15 | Once per game, at the start of a Stock Round, fix the par price of a company not yet started |
+| B: Empreiteiros Montoya | $40 / $10 | Once per game, the owning company lays the Laguna tile for free, without a route |
+| C: Misioneros Campesinos | $45 / $10 | The owning company may discard a paramilitary token without choosing a side |
+| D: Ferramenteria Ochoa | $50 / $5 | Once per game, discard a 2- or 3-train and pay only the difference for a train from the bank |
+| E: Casa Ruiz de Assistencia | $55 / $10 | From the first 3-train, may be donated to a company its owner presides over, which gets $150 |
+| F: Ingeniería Real | $60 / $10 | Once per Operating Round, an extra yellow tile lay for $25 plus terrain |
+| G: Expresso Resplandor | $65 / $10 | Towns do not count toward the owning company's train range |
+| H: Gutiérrez y Asociados | $70 / $15 | A high dividend adds 10% of it to the owning company's treasury |
+| I: Orejuela Abogados | $75 / $20 | At the coup, the owning company may discard one alignment token before the tokens cancel out |
+| J: Sanchez Ingeniería | $80 / $20 | $25 discount on mountains and $15 on farms |
+| K: Hernandez Abogados | $85 / $5 | Once per Operating Round, a black token drawn because of the owning company is returned and redrawn |
+| L: Banco de La Nación | $180 / $40 | Can never be bought by a public company |
+| M: Sociedade Caja Negra | $40 / $5 | Once per Stock Round, draw a corruption token and receive $5 times the phase number, without using the turn |
+| N: Emisarios de las Sombras | $60 / $15 | Once per game, remove a paramilitary token; the president takes 2 black corruption tokens |
 
-## Rules
-
-A summary of the rules that differ from 1830 is available here: **[18Junta rules summary](ADD-STABLE-LINK-HERE)**.
-
-This summary describes the rules as implemented on 18xx.games, which may differ slightly from the physical game.
+*All private companies close at the coup.
