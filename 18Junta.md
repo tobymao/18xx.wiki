@@ -1,5 +1,3 @@
-# 18Junta
-
 **Designer:** Leandro Pires
 **Players:** 2–4
 **Based on:** 1830
