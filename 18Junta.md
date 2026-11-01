@@ -26,13 +26,9 @@ Other changes from 1830 include:
 - The game also ends when a company reaches the $330 or $350 space of the stock market.
 
 ## Screenshots
+<img width="600" height="450" alt="map" src="https://github.com/user-attachments/assets/b9e68298-05c4-42e9-8486-9c0157d7ffd3" />
+<img width="600" height="550" alt="Info3" src="https://github.com/user-attachments/assets/76086351-2c76-4031-8b3d-65d38cd9087b" />
 
-<table>
-  <tr>
-    <td valign="top" width="50%"><img alt="Map" src="https://github.com/user-attachments/assets/06eb62a9-20ff-4c60-9ba0-0bdd8c61b73d" /></td>
-    <td valign="top" width="50%"><img alt="Info page" src="https://github.com/user-attachments/assets/1ae8f8d8-718f-4353-99be-c1cf4712eea3" /></td>
-  </tr>
-</table>
 
 ## Public Companies
 
