@@ -72,7 +72,7 @@ Each phase's card is drawn at random from that phase's eight cards. Consists are
 
 # <a name="implementation-notes">Implementation Notes</a>
 * [Open Issues](https://github.com/tobymao/18xx/issues?q=is%3Aissue+is%3Aopen+1864)
-* The magazine game uses 1861's Russian corporations. This implementation replaces them with railroads from the map's region, the western United States
+* The magazine game uses 1861's Russian corporations. This implementation replaces them with railroads from the region respresented in the game, the western United States
 * **Local Contract**: the +$10 marker is placed in one city holding a station of the card's company. Every company stopping at that city gets the bonus, which is doubled by 2+2 and 5+5E trains. On a multi-city hex only the marked city pays
 * **Union Station / Central Station**: when a minor holding a placed extra station converts, or finishes choosing minors for a merger, its owner chooses to replace the station with a regular station or keep it as the extra station. A kept station does not count toward the merger station limit and is removed at Phase 6
 * **Pullman Car**: the minor is given a "Pullman" train, and the card closes when the minor starts
