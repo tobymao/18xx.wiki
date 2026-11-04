@@ -18,6 +18,7 @@ Welcome to the 18xx.games wiki!
 * [[Notifications]]
 * [[Individual Statistics]]
 * [[Random Seeds]]
+* [18xx dashboard extension](https://chromewebstore.google.com/detail/18xxgames-desktop-dashboa/cemgiipmchoaoodgehmpefipbnefmifc)
 
 ## Games
 
