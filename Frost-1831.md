@@ -224,7 +224,7 @@ When the first 5-train is bought, a **Blizzard** strikes on every hex marked wit
 
 | Before | After |
 |:-:|:-:|
-| <img width="400" alt="Before the Blizzard" src="https://github.com/user-attachments/assets/1dc28eac-1f7b-401f-bac4-043c9b98ed6a" /> | <img width="400" alt="After the Blizzard" src="https://github.com/user-attachments/assets/a7d9b038-e366-4518-8c8b-c81be504c337" /> |
+| <img width="400" alt="Before the Blizzard" src="https://github.com/user-attachments/assets/1dc28eac-1f7b-401f-bac4-043c9b98ed6a" /> | <img width="400" alt="After the Blizzard" src="https://github.com/user-attachments/assets/31c5458b-29d3-4aa5-9d11-ee9561b45da4" /> |
 
 # <a name="game-end">Game End and Final Resolution</a>
 The game ends when the Bank breaks. If it breaks during a Stock Round, that Stock Round is completed, a Voting Round is held and a full set of Operating Rounds is played; if it breaks during an Operating Round, the current set of Operating Rounds is finished.
