@@ -86,7 +86,7 @@ Note: Space webhooks are only available to Google Workspace users.
 1. Open your 18xx.games profile in a browser
 1. In **Turn/Message Notifications** select _Webhook_
 1. In **Webhook** select _Custom_
-1. In **Webhook URL** type _https://ntfy.sh/bobisplaying18xx_
+1. In **Webhook URL** type `https://ntfy.sh/bobisplaying18xx/publish?t=18xx.games&ta=steam_locomotive&tpl=yes&m={{.text}}` replacing _bobisplaying18xx_ with your own unique identifier from earlier.
 1. In **Webhook User ID** can be filled with anything as it is not used.
 1. Check **Send test notification**
 1. Click **Save Changes** at the bottom of the page
