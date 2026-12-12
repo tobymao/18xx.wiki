@@ -11,6 +11,7 @@ Welcome to the 18xx.games wiki!
 
 * [[FAQ]]
 * [[Power User Features]]
+  * [18xx Zero-Tab Dashboard](https://github.com/sbleeck/18xx-dashboard) (Unofficial): [Chrome extension](https://chromewebstore.google.com/detail/18xxgames-desktop-dashboa/cemgiipmchoaoodgehmpefipbnefmifc), [Firefox add-on](https://addons.mozilla.org/en-US/firefox/addon/18xx-games-desktop-dashboard/)
 * [[Auto actions]]
 * [[Auto Routing]]
 * [[18xx Online Communities, Media, and Resources]]
@@ -18,7 +19,6 @@ Welcome to the 18xx.games wiki!
 * [[Notifications]]
 * [[Individual Statistics]]
 * [[Random Seeds]]
-* 18xx.games Desktop Dashboard (Unofficial) [Chrome Extension](https://chromewebstore.google.com/detail/18xxgames-desktop-dashboa/cemgiipmchoaoodgehmpefipbnefmifc) and [Firefox Add On](https://addons.mozilla.org/en-US/firefox/addon/18xx-games-desktop-dashboard/)
 
 ## Games
 
